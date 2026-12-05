@@ -135,6 +135,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .stat-card h3 { font-size: 1.14rem; margin: 14px 0 4px; line-height: 1.45; }
 .stat-card p { margin: 0; color: var(--muted-foreground); }
 .market-copy { max-width: 790px; margin: 60px auto 0; text-align: center; color: var(--muted-foreground); font-size: 1.05rem; }
+.market-more { display: flex; justify-content: center; margin-top: 42px; }
+.market-more a { display: inline-flex; align-items: center; gap: 8px; color: var(--primary); font-size: 1.05rem; font-weight: 700; }
+.market-more a:hover { color: var(--foreground); }
+.market-more svg { width: 18px; height: 18px; transition: transform .2s ease; }
+.market-more a:hover svg { transform: translateX(3px); }
 .sources { display: flex; flex-direction: column; align-items: center; margin-top: 28px; font-size: .72rem; color: var(--muted-foreground); text-decoration: underline; }
 
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 70px; text-align: center; }

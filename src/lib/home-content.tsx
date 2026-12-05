@@ -1,4 +1,4 @@
-import { consultationPrices, consultationTerms, labourMarket, formatSeekersPerVacancy } from "@/lib/verified-facts";
+import { consultationPrices, consultationTerms } from "@/lib/verified-facts";
 import type { ReactNode } from "react";
 
 export type Lang = "de" | "en";
@@ -23,7 +23,7 @@ export type HomeContent = {
   marketTitle: string;
   marketSub: string;
   stats: [[string, string], [string, string, string], [string, string]];
-  marketCopy: ReactNode;
+  marketMore: string;
   sources: [string];
   diffTitle: string;
   diffSub: string;
@@ -88,14 +88,14 @@ export const homeContent: Record<Lang, HomeContent> = {
     heroLead: <>Wir helfen Ihnen, Ihren besten Lebenslauf zu schreiben — authentisch,<br className="desktop-break" /> überzeugend und menschlich. Keine generischen Phrasen, sondern<br className="desktop-break" /> echte Worte, die Recruiter überzeugen.</>,
     heroCaption: "Standardformulierungen oder ein persönliches Profil: Was macht Ihre Bewerbung aus?",
     marketTitle: "Die Realität des Schweizer Arbeitsmarkts",
-    marketSub: "Ein Blick auf gemeldete Stellensuchende und offene Stellen – Stand Oktober 2026.",
+    marketSub: "Ein Blick auf gemeldete Stellensuchende und offene Stellen – Stand {period}.",
     stats: [
-      ["Registrierte Stellensuchende je gemeldeter Stelle", "Verhältnis der RAV-Bestände im Oktober 2026. Die Zahl entspricht nicht der Anzahl Bewerbungen pro ausgeschriebener Stelle."],
+      ["Arbeitslosenquote: {itSector}", "Nach Wirtschaftszweig des letzten Arbeitgebers, Stand {period}. Die Branchenquote ist laut SECO leicht überschätzt und nicht direkt mit der allgemeinen Arbeitslosenquote vergleichbar."],
       ["KI", "ersetzt kein persönliches Profil", "Standardformulierungen können austauschbar wirken. Konkrete Erfahrungen machen Ihr Profil greifbar."],
-      ["Offene Stellen bei den RAV gemeldet", "Stand Oktober 2026. Gemeldete Stellen bilden nur einen Teil des gesamten Stellenangebots in der Schweiz ab."],
+      ["Offene Stellen bei den RAV gemeldet", "Stand {period}. Gemeldete Stellen bilden nur einen Teil des gesamten Stellenangebots in der Schweiz ab."],
     ],
-    marketCopy: <>Laut SECO waren im Oktober 2026 insgesamt {labourMarket.registeredJobSeekers.toLocaleString("de-CH")} Stellensuchende und {labourMarket.reportedVacancies.toLocaleString("de-CH")} offene Stellen bei den RAV registriert. Das ergibt rechnerisch rund {formatSeekersPerVacancy("de")} Stellensuchende je gemeldeter Stelle.<br /><br />Die gemeldeten offenen Stellen bilden nur einen Teil des gesamten Stellenangebots ab, einschliesslich {labourMarket.reportedVacanciesAbroad} Stellen im grenznahen Ausland. Das Verhältnis zeigt weder, wie viele Personen sich auf eine einzelne Stelle bewerben, noch wie gross der Wettbewerb in einer bestimmten Branche ist.</>,
-    sources: ["Quelle: SECO, Die Lage auf dem Arbeitsmarkt, Oktober 2026 – Tabellen 18 und 24."],
+    marketMore: "Mehr Fakten über den Arbeitsmarkt",
+    sources: ["Quelle: SECO, Die Lage auf dem Arbeitsmarkt, {period} – Tabellen 12 und 24."],
     diffTitle: "So machen Sie den Unterschied",
     diffSub: "Drei Schritte zu einer Bewerbung, die wirklich überzeugt.",
     steps: [
@@ -187,14 +187,14 @@ export const homeContent: Record<Lang, HomeContent> = {
     heroLead: <>We help you write your best CV for the Swiss job market — authentic,<br className="desktop-break" /> convincing and human. No generic phrases, but<br className="desktop-break" /> real words that win over recruiters.</>,
     heroCaption: "Standard phrases or a personal profile: what makes your application yours?",
     marketTitle: "The reality of the Swiss job market",
-    marketSub: "Registered job seekers and reported vacancies – a snapshot from October 2026.",
+    marketSub: "Registered job seekers and reported vacancies – a snapshot from {period}.",
     stats: [
-      ["Registered job seekers per reported vacancy", "Ratio of RAV registers in October 2026. This figure is not the number of applications per advertised job."],
+      ["Unemployment rate: {itSector}", "By economic sector of the last employer, {period}. According to SECO, this sector-specific rate is slightly overestimated and not directly comparable with the general unemployment rate."],
       ["AI", "cannot replace your personal profile", "Standard phrases can sound interchangeable. Concrete experience makes your profile tangible."],
-      ["Vacancies reported to the RAV", "October 2026. Reported vacancies cover only part of the overall job market in Switzerland."],
+      ["Vacancies reported to the RAV", "{period}. Reported vacancies cover only part of the overall job market in Switzerland."],
     ],
-    marketCopy: <>According to SECO, {labourMarket.registeredJobSeekers.toLocaleString("en-GB")} job seekers and {labourMarket.reportedVacancies.toLocaleString("en-GB")} vacancies were registered with the RAV in October 2026. This gives a calculated ratio of roughly {formatSeekersPerVacancy("en")} job seekers per reported vacancy.<br /><br />Reported vacancies cover only part of the overall job market, including {labourMarket.reportedVacanciesAbroad} positions in neighbouring countries close to the Swiss border. This ratio shows neither how many people apply for an individual job nor the level of competition in a particular industry.</>,
-    sources: ["Source: SECO, Die Lage auf dem Arbeitsmarkt, October 2026 – tables 18 and 24 (German)."],
+    marketMore: "More facts about the Swiss job market",
+    sources: ["Source: SECO, Die Lage auf dem Arbeitsmarkt, {period} – tables 12 and 24 (German)."],
     diffTitle: "How you make the difference",
     diffSub: "Three steps to an application that truly convinces.",
     steps: [

@@ -1,8 +1,17 @@
 import { describe, test } from "node:test";
 import assert from "node:assert/strict";
-import { consultationPrices, consultationTerms, labourMarket, registeredSeekersPerReportedVacancy, formatSeekersPerVacancy } from "./verified-facts";
+import {
+  consultationPrices,
+  consultationTerms,
+  labourMarket,
+  registeredSeekersPerReportedVacancy,
+  formatSeekersPerVacancy,
+  formatPercent,
+  formatPeriod,
+  formatItSector,
+} from "./verified-facts";
 
-describe("Verified labour market data, October 2026", () => {
+describe("Verified labour market fallback, October 2026", () => {
   test("SECO reports 230001 registered job seekers", () => {
     assert.equal(labourMarket.registeredJobSeekers, 230001);
   });
@@ -14,6 +23,8 @@ describe("Verified labour market data, October 2026", () => {
   });
   test("figures refer to October 2026", () => {
     assert.equal(labourMarket.period, "2026-10");
+    assert.equal(formatPeriod(labourMarket.period, "de"), "Oktober 2026");
+    assert.equal(formatPeriod(labourMarket.period, "en"), "October 2026");
   });
   test("report was published on November 5, 2026", () => {
     assert.equal(labourMarket.published, "2026-11-05");
@@ -22,6 +33,16 @@ describe("Verified labour market data, October 2026", () => {
     assert.ok(Math.abs(registeredSeekersPerReportedVacancy - 5.6843725) < 0.00001);
     assert.equal(formatSeekersPerVacancy("de"), "5,7");
     assert.equal(formatSeekersPerVacancy("en"), "5.7");
+  });
+  test("the IT-only J62 sector has a 4.1 percent unemployment rate", () => {
+    assert.equal(labourMarket.itSectorCode, "J62");
+    assert.equal(labourMarket.itUnemploymentRate, 4.1);
+    assert.equal(formatPercent(labourMarket.itUnemploymentRate, "de"), "4,1 %");
+    assert.equal(formatPercent(labourMarket.itUnemploymentRate, "en"), "4.1%");
+    assert.equal(formatItSector(labourMarket.itSectorCode, "de"), "Informatik");
+  });
+  test("SECO reports 4052 unemployed people in IT", () => {
+    assert.equal(labourMarket.itUnemployed, 4052);
   });
 });
 

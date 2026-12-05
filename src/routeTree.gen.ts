@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ArbeitsmarktSchweizRouteImport } from './routes/arbeitsmarkt-schweiz'
 import { Route as BewerbungSchreibenLassenRouteImport } from './routes/bewerbung-schreiben-lassen'
 import { Route as LebenslaufSchreibenLassenRouteImport } from './routes/lebenslauf-schreiben-lassen'
 import { Route as MotivationsschreibenSchreibenLassenRouteImport } from './routes/motivationsschreiben-schreiben-lassen'
@@ -19,6 +20,7 @@ import { Route as EnIndexRouteImport } from './routes/en.index'
 import { Route as EnCoverLetterSwitzerlandRouteImport } from './routes/en.cover-letter-switzerland'
 import { Route as EnJobApplicationSwitzerlandRouteImport } from './routes/en.job-application-switzerland'
 import { Route as EnSwissCvWritingRouteImport } from './routes/en.swiss-cv-writing'
+import { Route as EnSwissJobMarketRouteImport } from './routes/en.swiss-job-market'
 import { Route as RatgeberIndexRouteImport } from './routes/ratgeber.index'
 import { Route as RatgeberArbeitszeugnisSchweizRouteImport } from './routes/ratgeber.arbeitszeugnis-schweiz'
 import { Route as RatgeberBewerbenInDerSchweizRouteImport } from './routes/ratgeber.bewerben-in-der-schweiz'
@@ -32,6 +34,11 @@ import { Route as EnGuideSwissReferenceLetterRouteImport } from './routes/en.gui
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArbeitsmarktSchweizRoute = ArbeitsmarktSchweizRouteImport.update({
+  id: '/arbeitsmarkt-schweiz',
+  path: '/arbeitsmarkt-schweiz',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BewerbungSchreibenLassenRoute =
@@ -82,6 +89,11 @@ const EnJobApplicationSwitzerlandRoute =
 const EnSwissCvWritingRoute = EnSwissCvWritingRouteImport.update({
   id: '/en/swiss-cv-writing',
   path: '/en/swiss-cv-writing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnSwissJobMarketRoute = EnSwissJobMarketRouteImport.update({
+  id: '/en/swiss-job-market',
+  path: '/en/swiss-job-market',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RatgeberIndexRoute = RatgeberIndexRouteImport.update({
@@ -139,6 +151,7 @@ const EnGuideSwissReferenceLetterRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
@@ -147,6 +160,7 @@ export interface FileRoutesByFullPath {
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
   '/en/swiss-cv-writing': typeof EnSwissCvWritingRoute
+  '/en/swiss-job-market': typeof EnSwissJobMarketRoute
   '/ratgeber/arbeitszeugnis-schweiz': typeof RatgeberArbeitszeugnisSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
@@ -160,6 +174,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
@@ -168,6 +183,7 @@ export interface FileRoutesByTo {
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
   '/en/swiss-cv-writing': typeof EnSwissCvWritingRoute
+  '/en/swiss-job-market': typeof EnSwissJobMarketRoute
   '/ratgeber/arbeitszeugnis-schweiz': typeof RatgeberArbeitszeugnisSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
@@ -182,6 +198,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
@@ -190,6 +207,7 @@ export interface FileRoutesById {
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
   '/en/swiss-cv-writing': typeof EnSwissCvWritingRoute
+  '/en/swiss-job-market': typeof EnSwissJobMarketRoute
   '/ratgeber/arbeitszeugnis-schweiz': typeof RatgeberArbeitszeugnisSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
@@ -205,6 +223,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
@@ -213,6 +232,7 @@ export interface FileRouteTypes {
     | '/en/cover-letter-switzerland'
     | '/en/job-application-switzerland'
     | '/en/swiss-cv-writing'
+    | '/en/swiss-job-market'
     | '/ratgeber/arbeitszeugnis-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
@@ -226,6 +246,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
@@ -234,6 +255,7 @@ export interface FileRouteTypes {
     | '/en/cover-letter-switzerland'
     | '/en/job-application-switzerland'
     | '/en/swiss-cv-writing'
+    | '/en/swiss-job-market'
     | '/ratgeber/arbeitszeugnis-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
@@ -247,6 +269,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
@@ -255,6 +278,7 @@ export interface FileRouteTypes {
     | '/en/cover-letter-switzerland'
     | '/en/job-application-switzerland'
     | '/en/swiss-cv-writing'
+    | '/en/swiss-job-market'
     | '/ratgeber/arbeitszeugnis-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
@@ -269,6 +293,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ArbeitsmarktSchweizRoute: typeof ArbeitsmarktSchweizRoute
   BewerbungSchreibenLassenRoute: typeof BewerbungSchreibenLassenRoute
   LebenslaufSchreibenLassenRoute: typeof LebenslaufSchreibenLassenRoute
   MotivationsschreibenSchreibenLassenRoute: typeof MotivationsschreibenSchreibenLassenRoute
@@ -277,6 +302,7 @@ export interface RootRouteChildren {
   EnCoverLetterSwitzerlandRoute: typeof EnCoverLetterSwitzerlandRoute
   EnJobApplicationSwitzerlandRoute: typeof EnJobApplicationSwitzerlandRoute
   EnSwissCvWritingRoute: typeof EnSwissCvWritingRoute
+  EnSwissJobMarketRoute: typeof EnSwissJobMarketRoute
   RatgeberArbeitszeugnisSchweizRoute: typeof RatgeberArbeitszeugnisSchweizRoute
   RatgeberBewerbenInDerSchweizRoute: typeof RatgeberBewerbenInDerSchweizRoute
   RatgeberBewerbenInDerSchweizAusDeutschlandRoute: typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
@@ -296,6 +322,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/arbeitsmarkt-schweiz': {
+      id: '/arbeitsmarkt-schweiz'
+      path: '/arbeitsmarkt-schweiz'
+      fullPath: '/arbeitsmarkt-schweiz'
+      preLoaderRoute: typeof ArbeitsmarktSchweizRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/bewerbung-schreiben-lassen': {
@@ -359,6 +392,13 @@ declare module '@tanstack/react-router' {
       path: '/en/swiss-cv-writing'
       fullPath: '/en/swiss-cv-writing'
       preLoaderRoute: typeof EnSwissCvWritingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/swiss-job-market': {
+      id: '/en/swiss-job-market'
+      path: '/en/swiss-job-market'
+      fullPath: '/en/swiss-job-market'
+      preLoaderRoute: typeof EnSwissJobMarketRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ratgeber/': {
@@ -429,6 +469,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ArbeitsmarktSchweizRoute: ArbeitsmarktSchweizRoute,
   BewerbungSchreibenLassenRoute: BewerbungSchreibenLassenRoute,
   LebenslaufSchreibenLassenRoute: LebenslaufSchreibenLassenRoute,
   MotivationsschreibenSchreibenLassenRoute:
@@ -438,6 +479,7 @@ const rootRouteChildren: RootRouteChildren = {
   EnCoverLetterSwitzerlandRoute: EnCoverLetterSwitzerlandRoute,
   EnJobApplicationSwitzerlandRoute: EnJobApplicationSwitzerlandRoute,
   EnSwissCvWritingRoute: EnSwissCvWritingRoute,
+  EnSwissJobMarketRoute: EnSwissJobMarketRoute,
   RatgeberArbeitszeugnisSchweizRoute: RatgeberArbeitszeugnisSchweizRoute,
   RatgeberBewerbenInDerSchweizRoute: RatgeberBewerbenInDerSchweizRoute,
   RatgeberBewerbenInDerSchweizAusDeutschlandRoute:

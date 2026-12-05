@@ -1,5 +1,9 @@
 # Suchoptimierungen
 
+- [ ] SECO-Arbeitsmarktdaten automatisch aus dem jeweils neuesten Monatsreport auslesen; geprüfte Ersatzwerte behalten.
+- [ ] Erste Startseitenkachel auf die IT-Arbeitslosenquote umstellen und Statistiktext auf «Mehr Fakten über den Arbeitsmarkt» kürzen.
+- [ ] Unterseiten /arbeitsmarkt-schweiz und /en/swiss-job-market mit aktuellen SECO-Kennzahlen, Quellen und Metadaten prüfen.
+
 - [x] SEO-Sprachkennzeichnung geprüft: alle 17 Sitemap-Seiten liefern de-CH/en im initialen HTML; DE–EN–DE-Sprachwechsel erfolgreich. Veraltete Scanner-Meldung als behoben dokumentiert, keine Design-/Codekorrektur nötig.
 
 - [x] Ratgeber als kurze DE/EN-Kachelübersicht für Schweizer und internationale Bewerbende angelegt; alle Artikel separat erhalten und Desktop/Mobil-Navigation geprüft.
