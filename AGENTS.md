@@ -13,7 +13,7 @@
 
 - Main Ratgeber/Guides navigation targets bilingual card overviews at `/ratgeber` and `/en/guide`; retain existing article URLs and contextual links to preserve indexed content.
 
-- Render labour-market figures as stable SSR text and source them with consultation prices from `verified-facts.ts`; card reveal animations remain independent so crawlers never capture transient numerical values.
+- Load labour-market figures during SSR from the latest SECO monthly PDF through the server function, with a six-hour cache and the verified fallback in `verified-facts.ts`; keep the figures as stable SSR text and the card reveal animations independent so crawlers never capture transient values, and never move the external PDF fetch into browser code.
 - Source consultation duration and all DE/EN price copy, including SEO descriptions, from `verified-facts.ts` so offer changes stay consistent across pages.
 
 - Keep contextual service/guide links on their relevant section in `seo-pages.ts` and render them with typed router links in `ContentPage`; this preserves existing prose and makes thematic cross-links explicit.

@@ -1,8 +1,8 @@
 # Suchoptimierungen
 
-- [ ] SECO-Arbeitsmarktdaten automatisch aus dem jeweils neuesten Monatsreport auslesen; geprüfte Ersatzwerte behalten.
-- [ ] Erste Startseitenkachel auf die IT-Arbeitslosenquote umstellen und Statistiktext auf «Mehr Fakten über den Arbeitsmarkt» kürzen.
-- [ ] Unterseiten /arbeitsmarkt-schweiz und /en/swiss-job-market mit aktuellen SECO-Kennzahlen, Quellen und Metadaten prüfen.
+- [x] SECO-Arbeitsmarktdaten automatisch aus dem jeweils neuesten Monatsreport auslesen; geprüfte Ersatzwerte behalten. Echter Abruf und 16 Regeltests erfolgreich.
+- [x] Erste Startseitenkachel auf die IT-Arbeitslosenquote (4,1 %, J62 Informatik) umstellen und Statistiktext auf «Mehr Fakten über den Arbeitsmarkt» kürzen.
+- [x] Unterseiten /arbeitsmarkt-schweiz und /en/swiss-job-market mit aktuellen SECO-Kennzahlen, Quellen und Metadaten in Desktop/Mobil und initialem HTML geprüft.
 
 - [x] SEO-Sprachkennzeichnung geprüft: alle 17 Sitemap-Seiten liefern de-CH/en im initialen HTML; DE–EN–DE-Sprachwechsel erfolgreich. Veraltete Scanner-Meldung als behoben dokumentiert, keine Design-/Codekorrektur nötig.
 

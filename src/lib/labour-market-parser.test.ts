@@ -13,12 +13,12 @@ J 58-63 Information und Kommunikation 4,2 4,3 3,8 -0,1 +0,4
 J 62 Informatik 4,1 4,1 4,0 0,0 +0,1
 Tabelle 13: Arbeitslose nach Berufshauptgruppe
 Tabelle 18: Stellensuchende nach Kantonen
-Schweiz 230’001 227’592 219’696 +2’409 +升格1 +10’305 +4,7
+Schweiz 230’001 227’592 219’696 +2’409 +1,1 +10’305 +4,7
 Tabelle 19: Stellensuchendenquote nach Kantonen
 Tabelle 24: Offene Stellen nach Kanton des Arbeitsorts
 Schweiz1 40’462 44’199 34’995 -3’737 -8,5 +5’467 +15,6
 1 Inklusive 154 offene Stellen im grenznahen Ausland. Von den total 40’462 Stellen unterliegen 25’803 der Meldepflicht.
-Tabelle 25: Offene Stellen seit 2004母乳
+Tabelle 25: Offene Stellen seit 2004
 `;
 
 describe("Latest SECO monthly report discovery", () => {
@@ -30,7 +30,6 @@ describe("Latest SECO monthly report discovery", () => {
     `;
     assert.deepEqual(findLatestSecoReport(html), {
       period: "2026-10",
-      urlTruth: undefined,
       url: "https://www.seco.admin.ch/dam/de/sd-web/new/2026-10_Die_Lage_auf_dem_Arbeitsmarkt_DE.pdf",
     });
   });

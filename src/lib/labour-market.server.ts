@@ -11,12 +11,20 @@ let lastAttempt = 0;
 let pending: Promise<LabourMarketData> | null = null;
 
 async function fetchSeco(url: string) {
-  const response = await fetch(url, {
-    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
-    headers: { "User-Agent": "Bewerbungswerkstatt labour-market updater" },
-  });
-  if (!response.ok) throw new Error(`SECO request failed with status ${response.status}`);
-  return response;
+  let lastError: unknown;
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      const response = await fetch(url, {
+        signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+      });
+      if (!response.ok) throw new Error(`SECO request failed with status ${response.status}`);
+      return response;
+    } catch (error) {
+      lastError = error;
+      if (attempt < 2) await new Promise((resolve) => setTimeout(resolve, 250 * (attempt + 1)));
+    }
+  }
+  throw lastError instanceof Error ? lastError : new Error("SECO request failed");
 }
 
 async function downloadLatestLabourMarket(): Promise<LabourMarketData> {
