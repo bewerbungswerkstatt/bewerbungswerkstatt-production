@@ -13,6 +13,9 @@ export type LabourMarketData = {
   itSectorCode: ItSectorCode;
   itUnemployed: number;
   itUnemploymentRate: number;
+  totalUnemployed: number;
+  unemploymentRate: number;
+  vacanciesSubjectToReporting: number;
 };
 
 export const labourMarket: LabourMarketData = {
@@ -25,7 +28,15 @@ export const labourMarket: LabourMarketData = {
   itSectorCode: "J62",
   itUnemployed: 4052,
   itUnemploymentRate: 4.1,
+  totalUnemployed: 141015,
+  unemploymentRate: 3.0,
+  vacanciesSubjectToReporting: 25803,
 };
+
+// Labour force derived from SECO's own rate: unemployed / rate.
+export function estimatedLabourForce(market: LabourMarketData) {
+  return market.unemploymentRate > 0 ? market.totalUnemployed / (market.unemploymentRate / 100) : 0;
+}
 
 export function seekersPerReportedVacancy(market: LabourMarketData) {
   return market.registeredJobSeekers / market.reportedVacancies;

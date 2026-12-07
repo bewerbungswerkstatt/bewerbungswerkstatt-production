@@ -90,6 +90,7 @@ export function parseLabourMarketReport(
   period: string,
 ): LabourMarketData {
   const normalized = text.replace(/\r/g, "").replace(/[\t ]+/g, " ");
+  const table1 = table(normalized, /Tabelle\s*1\s*:/i, /Tabelle\s*2\s*:/i, "table 1");
   const table11 = table(normalized, /Tabelle\s*11\s*:/i, /Tabelle\s*12\s*:/i, "table 11");
   const table12 = table(normalized, /Tabelle\s*12\s*:/i, /Tabelle\s*13\s*:/i, "table 12");
   const table18 = table(normalized, /Tabelle\s*18\s*:/i, /Tabelle\s*19\s*:/i, "table 18");
@@ -102,6 +103,10 @@ export function parseLabourMarketReport(
     /Inklusive\s*([\d’']+)\s*offene\s*Stellen\s*im\s*grenznahen\s*Ausland/i,
     "vacancies abroad",
   ));
+  const totalUnemployed = integer(requiredMatch(table1, /Total\s+Arbeitslose\s+([\d’']+)/i, "total unemployed"));
+  const unemploymentRate = decimal(requiredMatch(table1, /Arbeitslosenquote\s*1?\s+(\d+,\d)/i, "unemployment rate"));
+  const reportingMatch = table24.match(/([\d’']+)\s*der\s*Meldepflicht/i)?.[1];
+  const vacanciesSubjectToReporting = reportingMatch ? integer(reportingMatch) : 0;
   const publishedMatch = normalized.match(/(\d{1,2})\s*\.\s*(Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s+(\d{4})/);
   const day = publishedMatch?.[1];
   const monthName = publishedMatch?.[2];
@@ -116,6 +121,9 @@ export function parseLabourMarketReport(
     reportedVacancies,
     reportedVacanciesAbroad,
     source,
+    totalUnemployed,
+    unemploymentRate,
+    vacanciesSubjectToReporting,
     ...parseItSector(table11, table12),
   };
 
@@ -126,6 +134,11 @@ export function parseLabourMarketReport(
     data.reportedVacanciesAbroad < 0 ||
     data.reportedVacanciesAbroad > data.reportedVacancies ||
     data.itUnemployed < 0 ||
+    data.totalUnemployed <= 0 ||
+    data.totalUnemployed > data.registeredJobSeekers ||
+    data.unemploymentRate <= 0 ||
+    data.unemploymentRate > 100 ||
+    data.vacanciesSubjectToReporting > data.reportedVacancies ||
     data.itUnemploymentRate < 0 ||
     data.itUnemploymentRate > 100
   ) {

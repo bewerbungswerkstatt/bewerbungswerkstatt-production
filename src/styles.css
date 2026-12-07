@@ -374,3 +374,30 @@ footer.site-footer { justify-content: space-between; gap: 24px; flex-wrap: wrap;
 .guide-card .service-more { margin-top: auto; }
 @media (max-width: 980px) { .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .guide-grid { grid-template-columns: 1fr; } .guide-card { min-height: 260px; } }
+
+/* Labour market page */
+.lm-section h3 { margin-top: 32px; }
+.lm-formula { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px; margin: 24px 0 8px; padding: 28px 20px; background: var(--card); border-left: 4px solid var(--primary); border-radius: 8px; box-shadow: 0 2px 8px oklch(0.15 0.02 255 / .05); font-weight: 600; }
+.lm-formula__fraction { display: inline-flex; flex-direction: column; text-align: center; }
+.lm-formula__fraction span:first-child { border-bottom: 2px solid currentColor; padding-bottom: 6px; margin-bottom: 6px; }
+.lm-formula__example, .lm-note { color: var(--muted-foreground); font-size: .95rem; }
+.lm-funnel { display: grid; gap: 18px; margin: 20px 0 8px; }
+.lm-funnel__step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: center; }
+.lm-funnel__bar { min-width: 120px; background: var(--primary); color: var(--primary-foreground); border-radius: 6px; padding: 14px 16px; }
+.lm-funnel__step h4 { margin: 0 0 4px; font-size: 1rem; }
+.lm-funnel__step p { margin: 0; color: var(--muted-foreground); font-size: .95rem; }
+.lm-compare { display: grid; gap: 14px; margin: 20px 0; }
+.lm-compare__row { display: grid; grid-template-columns: 160px minmax(0, 1fr) 64px; gap: 14px; align-items: center; }
+.lm-compare__track { height: 18px; background: var(--muted); border-radius: 999px; overflow: hidden; }
+.lm-compare__bar { height: 100%; background: var(--muted-foreground); border-radius: 999px; }
+.lm-compare__bar--it { background: var(--primary); }
+.lm-compare__row strong { text-align: right; }
+.lm-highlight { display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; padding: 20px 24px; background: var(--card); border-left: 4px solid var(--primary); border-radius: 8px; }
+.lm-highlight strong { font-size: 2rem; color: var(--primary); }
+.lm-links { padding-left: 20px; }
+.lm-sources { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: .9rem; color: var(--muted-foreground); }
+@media (max-width: 640px) {
+  .lm-funnel__step { grid-template-columns: 1fr; gap: 8px; }
+  .lm-compare__row { grid-template-columns: minmax(0, 1fr) 56px; }
+  .lm-compare__track { grid-column: 1 / -1; grid-row: 2; }
+}

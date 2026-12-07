@@ -22,7 +22,7 @@ export type HomeContent = {
   heroCaption: string;
   marketTitle: string;
   marketSub: string;
-  stats: [[string, string], [string, string, string], [string, string]];
+  stats: [[string, string], [string, string, string], [string, string, string]];
   marketMore: string;
   sources: [string];
   diffTitle: string;
@@ -92,10 +92,10 @@ export const homeContent: Record<Lang, HomeContent> = {
     stats: [
       ["Arbeitslosenquote: {itSector}", "Nach Wirtschaftszweig des letzten Arbeitgebers, Stand {period}. Die Branchenquote ist laut SECO leicht überschätzt und nicht direkt mit der allgemeinen Arbeitslosenquote vergleichbar."],
       ["KI", "ersetzt kein persönliches Profil", "Standardformulierungen können austauschbar wirken. Konkrete Erfahrungen machen Ihr Profil greifbar."],
-      ["Offene Stellen bei den RAV gemeldet", "Stand {period}. Gemeldete Stellen bilden nur einen Teil des gesamten Stellenangebots in der Schweiz ab."],
+      ["1’000", "Bewerbende auf eine Entwicklerstelle – im Spitzenfall", "Gemäss unserer eigenen Umfrage. Die meisten Entwicklerstellen erhalten rund 100 Bewerbungen."],
     ],
     marketMore: "Mehr Fakten über den Arbeitsmarkt",
-    sources: ["Quelle: SECO, Die Lage auf dem Arbeitsmarkt, {period} – Tabellen 12 und 24."],
+    sources: ["Quelle: SECO, Die Lage auf dem Arbeitsmarkt, {period} – Tabelle 12 · Bewerbungszahlen: eigene Umfrage."],
     diffTitle: "So machen Sie den Unterschied",
     diffSub: "Drei Schritte zu einer Bewerbung, die wirklich überzeugt.",
     steps: [
@@ -191,10 +191,10 @@ export const homeContent: Record<Lang, HomeContent> = {
     stats: [
       ["Unemployment rate: {itSector}", "By economic sector of the last employer, {period}. According to SECO, this sector-specific rate is slightly overestimated and not directly comparable with the general unemployment rate."],
       ["AI", "cannot replace your personal profile", "Standard phrases can sound interchangeable. Concrete experience makes your profile tangible."],
-      ["Vacancies reported to the RAV", "{period}. Reported vacancies cover only part of the overall job market in Switzerland."],
+      ["1,000", "applicants for a single developer job – at the peak", "According to our own survey. Most developer positions receive around 100 applications."],
     ],
     marketMore: "More facts about the Swiss job market",
-    sources: ["Source: SECO, Die Lage auf dem Arbeitsmarkt, {period} – tables 12 and 24 (German)."],
+    sources: ["Source: SECO, Die Lage auf dem Arbeitsmarkt, {period} – table 12 (German) · Application numbers: our own survey."],
     diffTitle: "How you make the difference",
     diffSub: "Three steps to an application that truly convinces.",
     steps: [

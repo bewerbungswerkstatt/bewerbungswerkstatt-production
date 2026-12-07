@@ -2,7 +2,6 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { HomeContent, Lang } from "@/lib/home-content";
 import {
   formatMarketText,
-  formatNumber,
   formatPercent,
   type LabourMarketData,
 } from "@/lib/verified-facts";
@@ -49,7 +48,7 @@ export function MarketStats({ t, lang, market }: { t: HomeContent; lang: Lang; m
     <div ref={ref} className={`market-grid ${visible ? "market-grid--visible" : ""}`}>
       <MarketStatCard value={formatPercent(market.itUnemploymentRate, lang)} title={text(t.stats[0][0])} text={text(t.stats[0][1])} />
       <MarketStatCard value={t.stats[1][0]} title={t.stats[1][1]} text={t.stats[1][2]} word />
-      <MarketStatCard value={formatNumber(market.reportedVacancies, lang)} title={text(t.stats[2][0])} text={text(t.stats[2][1])} />
+      <MarketStatCard value={t.stats[2][0]} title={t.stats[2][1]} text={t.stats[2][2]} />
     </div>
   );
 }

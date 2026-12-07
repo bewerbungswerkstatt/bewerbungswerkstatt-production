@@ -5,6 +5,8 @@ import { findLatestSecoReport, parseLabourMarketReport } from "./labour-market-p
 const reportText = `
 Die Lage auf dem Arbeitsmarkt Oktober 2026
 5. November 2026
+Tabelle 1: Arbeitslosigkeit, Stellensuchende, offene Stellen Oktober 2026 Total Arbeitslose 141’015 140’480 135’212 +535 +0,4 Saisonbereinigt 145’949 Arbeitslosenquote1 3,0 3,0 2,9 0,0 +0,1
+Tabelle 2: Arbeitslose nach Kantonen
 Tabelle 11: Arbeitslose nach Wirtschaftszweig des letzten Arbeitgebers
 J 58-63 Information und Kommunikation 6’927 6’987 6’271 -60 -0,9 +656 +10,5
 J 62 Informatik 4’052 4’112 4’001 -60 -1,5 +51 +1,3
@@ -45,6 +47,9 @@ describe("SECO PDF table parsing", () => {
     assert.equal(data.reportedVacancies, 40462);
     assert.equal(data.reportedVacanciesAbroad, 154);
     assert.equal(data.published, "2026-11-05");
+    assert.equal(data.totalUnemployed, 141015);
+    assert.equal(data.unemploymentRate, 3.0);
+    assert.equal(data.vacanciesSubjectToReporting, 25803);
   });
 
   test("falls back to information and communication when IT is not reported separately", () => {
