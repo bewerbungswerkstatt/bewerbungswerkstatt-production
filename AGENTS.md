@@ -11,6 +11,8 @@
 
 ## Project architecture
 
+- Scope site-footer styling to `.site-footer`, never the `footer` element, so article source notes retain their own readable layout and light-surface contrast.
+
 - Main Ratgeber/Guides navigation targets bilingual card overviews at `/ratgeber` and `/en/guide`; retain existing article URLs and contextual links to preserve indexed content.
 
 - Load labour-market figures during SSR from the latest SECO monthly PDF through the server function, with a six-hour cache and the verified fallback in `verified-facts.ts`; keep the figures as stable SSR text and the card reveal animations independent so crawlers never capture transient values, and never move the external PDF fetch into browser code.
