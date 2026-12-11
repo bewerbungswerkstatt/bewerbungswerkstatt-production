@@ -52,7 +52,6 @@ export type HomeContent = {
     title: ReactNode;
     text: string;
     email: string;
-    phone: string;
     location: string;
     name: string;
     message: string;
@@ -153,7 +152,6 @@ export const homeContent: Record<Lang, HomeContent> = {
       title: <>Bereit für den nächsten<br />Karriereschritt?</>,
       text: `Der Erstkontakt zur Klärung Ihres Anliegens ist kostenlos und unverbindlich. Die separate Analyse Ihrer Unterlagen im Gespräch (bis zu ${consultationTerms.analysisMaxMinutes} Minuten) kostet CHF ${consultationPrices.analysis} inkl. MWST.`,
       email: "E-Mail",
-      phone: "Telefon",
       location: "Standort",
       name: "Name",
       message: "Nachricht",
@@ -252,7 +250,6 @@ export const homeContent: Record<Lang, HomeContent> = {
       title: <>Ready for your next<br />career step?</>,
       text: `First contact to discuss your needs is free and without obligation, in English or German. The separate document analysis meeting (up to ${consultationTerms.analysisMaxMinutes} minutes) costs CHF ${consultationPrices.analysis} incl. VAT.`,
       email: "Email",
-      phone: "Phone",
       location: "Location",
       name: "Name",
       message: "Message",

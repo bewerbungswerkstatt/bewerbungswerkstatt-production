@@ -40,7 +40,6 @@ export function homeHead(lang: Lang) {
           "@type": "ProfessionalService",
           name: "Bewerbungswerkstatt",
           description: c.description,
-          telephone: "+41 76 629 50 56",
           email: "audelia@bewerbungswerkstatt.ch",
           areaServed: "CH",
           availableLanguage: ["de", "en"],

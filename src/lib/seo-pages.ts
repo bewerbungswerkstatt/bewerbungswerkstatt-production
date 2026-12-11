@@ -659,7 +659,7 @@ export function seoHead(page: SeoPage) {
                 author: { "@type": "Organization", name: "Bewerbungswerkstatt" },
                 ...(page.dates ? { datePublished: page.dates.published, dateModified: page.dates.modified } : {}),
               }
-            : { "@context": "https://schema.org", "@type": "Service", name: page.h1, description: page.description, inLanguage: page.lang, areaServed: "CH", provider: { "@type": "ProfessionalService", name: "Bewerbungswerkstatt", telephone: "+41 76 629 50 56", email: "audelia@bewerbungswerkstatt.ch", address: { "@type": "PostalAddress", postalCode: "6418", addressLocality: "Rothenthurm", addressCountry: "CH" } } },
+            : { "@context": "https://schema.org", "@type": "Service", name: page.h1, description: page.description, inLanguage: page.lang, areaServed: "CH", provider: { "@type": "ProfessionalService", name: "Bewerbungswerkstatt", email: "audelia@bewerbungswerkstatt.ch", address: { "@type": "PostalAddress", postalCode: "6418", addressLocality: "Rothenthurm", addressCountry: "CH" } } },
         ),
       },
     ],

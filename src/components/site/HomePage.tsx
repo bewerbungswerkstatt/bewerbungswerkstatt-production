@@ -9,7 +9,6 @@ import {
   Menu,
   MessageSquare,
   PenLine,
-  Phone,
   Search,
   ShieldCheck,
   Star,
@@ -263,7 +262,6 @@ function ContactSection({ t, lang, id }: { t: HomeContent; lang: Lang; id: strin
           <RevealBlock><p className="eyebrow">{c.eyebrow}</p><h2>{c.title}</h2><p>{c.text}</p></RevealBlock>
           <RevealBlock className="contact-list" delay={1}>
             <a href="mailto:audelia@bewerbungswerkstatt.ch"><Mail /><span><small>{c.email}</small>audelia@bewerbungswerkstatt.ch</span></a>
-            <a href="tel:+41766295056"><Phone /><span><small>{c.phone}</small>+41 76 629 50 56</span></a>
             <div><MapPin /><span><small>{c.location}</small>6418 Rothenthurm{lang === "en" ? ", Switzerland" : ""}</span></div>
           </RevealBlock>
         </div>
