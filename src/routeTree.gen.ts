@@ -37,6 +37,7 @@ import { Route as EnGuideApplyingForJobsInSwitzerlandRouteImport } from './route
 import { Route as EnGuideApplyingToSwitzerlandFromAbroadRouteImport } from './routes/en.guide.applying-to-switzerland-from-abroad'
 import { Route as EnGuideAtsCvSwitzerlandRouteImport } from './routes/en.guide.ats-cv-switzerland'
 import { Route as EnGuideCoverLetterSwitzerlandRouteImport } from './routes/en.guide.cover-letter-switzerland'
+import { Route as EnGuideCvMistakesSwitzerlandRouteImport } from './routes/en.guide.cv-mistakes-switzerland'
 import { Route as EnGuideSwissReferenceLetterRouteImport } from './routes/en.guide.swiss-reference-letter'
 
 const IndexRoute = IndexRouteImport.update({
@@ -194,6 +195,12 @@ const EnGuideCoverLetterSwitzerlandRoute =
     path: '/en/guide/cover-letter-switzerland',
     getParentRoute: () => rootRouteImport,
   } as any)
+const EnGuideCvMistakesSwitzerlandRoute =
+  EnGuideCvMistakesSwitzerlandRouteImport.update({
+    id: '/en/guide/cv-mistakes-switzerland',
+    path: '/en/guide/cv-mistakes-switzerland',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const EnGuideSwissReferenceLetterRoute =
   EnGuideSwissReferenceLetterRouteImport.update({
     id: '/en/guide/swiss-reference-letter',
@@ -229,6 +236,7 @@ export interface FileRoutesByFullPath {
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
   '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
+  '/en/guide/cv-mistakes-switzerland': typeof EnGuideCvMistakesSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide/': typeof EnGuideIndexRoute
 }
@@ -260,6 +268,7 @@ export interface FileRoutesByTo {
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
   '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
+  '/en/guide/cv-mistakes-switzerland': typeof EnGuideCvMistakesSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide': typeof EnGuideIndexRoute
 }
@@ -292,6 +301,7 @@ export interface FileRoutesById {
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
   '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
+  '/en/guide/cv-mistakes-switzerland': typeof EnGuideCvMistakesSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide/': typeof EnGuideIndexRoute
 }
@@ -325,6 +335,7 @@ export interface FileRouteTypes {
     | '/en/guide/applying-to-switzerland-from-abroad'
     | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
+    | '/en/guide/cv-mistakes-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide/'
   fileRoutesByTo: FileRoutesByTo
@@ -356,6 +367,7 @@ export interface FileRouteTypes {
     | '/en/guide/applying-to-switzerland-from-abroad'
     | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
+    | '/en/guide/cv-mistakes-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide'
   id:
@@ -387,6 +399,7 @@ export interface FileRouteTypes {
     | '/en/guide/applying-to-switzerland-from-abroad'
     | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
+    | '/en/guide/cv-mistakes-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide/'
   fileRoutesById: FileRoutesById
@@ -419,6 +432,7 @@ export interface RootRouteChildren {
   EnGuideApplyingToSwitzerlandFromAbroadRoute: typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
   EnGuideAtsCvSwitzerlandRoute: typeof EnGuideAtsCvSwitzerlandRoute
   EnGuideCoverLetterSwitzerlandRoute: typeof EnGuideCoverLetterSwitzerlandRoute
+  EnGuideCvMistakesSwitzerlandRoute: typeof EnGuideCvMistakesSwitzerlandRoute
   EnGuideSwissReferenceLetterRoute: typeof EnGuideSwissReferenceLetterRoute
   EnGuideIndexRoute: typeof EnGuideIndexRoute
 }
@@ -621,6 +635,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnGuideCoverLetterSwitzerlandRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/en/guide/cv-mistakes-switzerland': {
+      id: '/en/guide/cv-mistakes-switzerland'
+      path: '/en/guide/cv-mistakes-switzerland'
+      fullPath: '/en/guide/cv-mistakes-switzerland'
+      preLoaderRoute: typeof EnGuideCvMistakesSwitzerlandRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/guide/swiss-reference-letter': {
       id: '/en/guide/swiss-reference-letter'
       path: '/en/guide/swiss-reference-letter'
@@ -664,6 +685,7 @@ const rootRouteChildren: RootRouteChildren = {
     EnGuideApplyingToSwitzerlandFromAbroadRoute,
   EnGuideAtsCvSwitzerlandRoute: EnGuideAtsCvSwitzerlandRoute,
   EnGuideCoverLetterSwitzerlandRoute: EnGuideCoverLetterSwitzerlandRoute,
+  EnGuideCvMistakesSwitzerlandRoute: EnGuideCvMistakesSwitzerlandRoute,
   EnGuideSwissReferenceLetterRoute: EnGuideSwissReferenceLetterRoute,
   EnGuideIndexRoute: EnGuideIndexRoute,
 }

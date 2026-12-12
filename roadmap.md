@@ -4,8 +4,8 @@
 
 - [x] Freigegebene CV-Check-Seiten DE/EN im bestehenden Stil ergänzt; vollständige Texttreue, Kontaktlinks, FAQs, Canonicals, Service-Daten und automatische Sitemap mit 26 Seiten geprüft. 27 Regeltests bestanden.
 - [x] Zwei Zielgruppenbereiche auf der Startseite DE/EN ergänzt und bei 1280/708/390 px geprüft; vorhandene Expertise mit sechs Oberstufenklassen erhalten. Die kurzen Zielgruppenbeschreibungen sind neu formuliert.
-- [ ] Schulklassen-Seite: Entscheidung zur bestehenden Freigabe abwarten; vorhandene Seite vorerst erhalten.
-- [ ] Vier Ratgeber: Titel und angekündigte freizugebende Neufassungen fehlen; Quellenprüfung und Reihenfolge warten auf diese Angaben.
+- [x] Schulklassen-Seite: Bestehende Seite und ihre Links bleiben gemäss Entscheidung erhalten.
+- [x] Vier Ratgeber in den freigegebenen DE/EN-Neufassungen eingearbeitet; englische CV-Fehler-Version ergänzt, Sprachalternates, Kacheln und automatische Sitemap mit 27 Seiten aktualisiert. Vollständiger Textabgleich, 28 Regeltests sowie Desktop-/Mobilprüfung aller acht Seiten bestanden; zwei veraltete SEM-Quellenadressen korrigiert.
 - [ ] Veröffentlichung und IndexNow erst nach ausdrücklicher Freigabe und Vercel-Deployment.
 
 - [x] SECO-Arbeitsmarktdaten automatisch aus dem jeweils neuesten Monatsreport auslesen; geprüfte Ersatzwerte behalten. Echter Abruf und 16 Regeltests erfolgreich.

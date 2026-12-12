@@ -77,6 +77,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
             <h2>{page.ctaTitle}</h2>
             <p>{page.ctaText}</p>
             {page.ctaParagraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {page.ctaLink ? <p>{page.ctaLink.before}<Link className="contextual-link" to={page.ctaLink.to}>{page.ctaLink.text}</Link>{page.ctaLink.after}</p> : null}
             <a className="button button--primary" href={contact}>{page.ctaButton ?? (de ? "Kontakt aufnehmen" : "Get in touch")} <ArrowRight /></a>
           </aside>
           {page.furtherInformation ? (

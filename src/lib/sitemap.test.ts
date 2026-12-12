@@ -14,10 +14,19 @@ test("new public pages automatically enter the sitemap while redirects and priva
   assert.deepEqual(sitemapStaticPaths(router), ["/new-guide"]);
 });
 
-test("cover letter translations share reciprocal metadata, and German-only guides have no English alternate", () => {
-  const paths = ["/ratgeber/motivationsschreiben-schweiz", "/en/guide/cover-letter-switzerland", "/ratgeber/lebenslauf-fehler-schweiz"];
+test("cover letter translations share reciprocal metadata, and the school offer has no English alternate", () => {
+  const paths = ["/ratgeber/motivationsschreiben-schweiz", "/en/guide/cover-letter-switzerland", "/bewerbungstraining-schulklassen"];
   assert.deepEqual(sitemapPageMetadata(paths[0]!, paths).alternates, sitemapPageMetadata(paths[1]!, paths).alternates);
   assert.equal(sitemapPageMetadata(paths[2]!, paths).alternates?.some((a) => a.hrefLang === "en"), false);
+});
+
+test("CV mistake translations share reciprocal sitemap alternates", () => {
+  const paths = ["/ratgeber/lebenslauf-fehler-schweiz", "/en/guide/cv-mistakes-switzerland"];
+  const german = sitemapPageMetadata(paths[0]!, paths);
+  const english = sitemapPageMetadata(paths[1]!, paths);
+  assert.deepEqual(german.alternates, english.alternates);
+  assert.deepEqual(german.alternates?.map((entry) => new URL(entry.href).pathname), [paths[0], paths[1], paths[0]]);
+  assert.equal(german.lastmod, "2026-12-12");
 });
 
 test("sitemap does not invent lastmod and escapes XML", () => {

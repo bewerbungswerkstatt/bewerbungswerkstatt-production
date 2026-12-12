@@ -9,9 +9,9 @@ export const guidesContent = {
       { page: seoPages.atsDe, category: "ATS & KI", title: "ATS und KI im Bewerbungsprozess", text: "Wie Bewerbungssoftware Ihren Lebenslauf liest – und worauf es bei Layout, Keywords und Dateiformat ankommt." },
       { page: seoPages.cvFehlerDe, category: "Lebenslauf", title: "Lebenslauf Schweiz: 7 typische Fehler", text: "Häufige Schwachstellen erkennen und Ihren Lebenslauf gezielt verbessern." },
       { page: seoPages.motivationDe, category: "Motivationsschreiben", title: "Motivationsschreiben Schweiz: Worauf es wirklich ankommt", text: "Einstieg, Struktur, Stärken und typische Fehler für ein überzeugendes Schreiben." },
-      { page: seoPages.zeugnisDe, category: "Arbeitszeugnis", title: "Arbeitszeugnisse richtig einordnen", text: "Welche Zeugnisse ins Bewerbungsdossier gehören und worauf Sie achten sollten." },
-      { page: seoPages.guideDe, category: "Bewerbungsdossier", title: "Bewerben in der Schweiz", text: "Die wichtigsten Unterlagen, Schweizer Schreibweise und zusätzliche Angaben für Zuzügler." },
-      { page: seoPages.zuzugDe, category: "Bewerben aus dem Ausland", title: "Aus Deutschland oder Österreich bewerben", text: "Unterschiede bei Lebenslauf, Anschreiben und Sprache für Ihren Wechsel in die Schweiz." },
+      { page: seoPages.zeugnisDe, category: "Arbeitszeugnis", title: "Arbeitszeugnis Schweiz", text: "Inhalte prüfen, Formulierungen einordnen und wissen, wann eine Berichtigung sinnvoll ist." },
+      { page: seoPages.guideDe, category: "Bewerbungsdossier", title: "Bewerben in der Schweiz", text: "Lebenslauf, Motivationsschreiben, Arbeitszeugnisse und Nachweise richtig zusammenstellen." },
+      { page: seoPages.zuzugDe, category: "Bewerben aus dem Ausland", title: "Aus Deutschland oder Österreich bewerben", text: "Lebenslauf, Sprache, Zeugnisse, Arbeitsbewilligung und Umzug gut vorbereiten." },
     ],
   },
   en: {
@@ -19,10 +19,11 @@ export const guidesContent = {
     intro: "Practical advice on CVs, application documents and job searching – for Swiss applicants and people applying from abroad.",
     cards: [
       { page: seoPages.atsEn, category: "ATS & AI", title: "ATS and AI in Swiss Job Applications", text: "How recruitment software reads your CV – and what matters for layouts, keywords and file formats." },
+      { page: seoPages.cvFehlerEn, category: "CVs", title: "CV in Switzerland: 7 Common Mistakes", text: "Identify common weaknesses and improve your CV with practical advice and a checklist." },
       { page: seoPages.motivationEn, category: "Cover letters", title: "Cover Letter in Switzerland: What Really Matters", text: "Introductions, structure, relevant strengths and common mistakes – with a practical checklist." },
-      { page: seoPages.zeugnisEn, category: "Reference letters", title: "Understanding Swiss reference letters", text: "Which references belong in your application dossier and what to look out for." },
-      { page: seoPages.guideEn, category: "Application dossier", title: "Applying for jobs in Switzerland", text: "Essential documents, Swiss spelling and additional details for international applicants." },
-      { page: seoPages.zuzugEn, category: "Applying from abroad", title: "Applying to Switzerland from abroad", text: "Key differences in CVs, cover letters and language when moving to Switzerland." },
+      { page: seoPages.zeugnisEn, category: "Reference letters", title: "Swiss Employment Reference Letter", text: "Check the content, understand the wording and know when to request a correction." },
+      { page: seoPages.guideEn, category: "Application dossier", title: "Applying for jobs in Switzerland", text: "Prepare your CV, cover letter, references and certificates for Swiss employers." },
+      { page: seoPages.zuzugEn, category: "Applying from abroad", title: "Applying from Germany or Austria", text: "CV conventions, references, work permits and relocation planning for Switzerland." },
     ],
   },
 };
