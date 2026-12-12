@@ -1,5 +1,9 @@
 # Suchoptimierungen
 
+## Einheitliche Personenbezeichnungen
+
+- [x] Deutsche Beidnennungen und alternative Personenformen vereinheitlicht, inklusive Quellenbeschriftungen. Audelias Titel unverändert; sechs betroffene Seiten sowie Schulklassen bei 708 px in der Vorschau geprüft.
+
 ## Persönlicher CV-Check – Vorschauauftrag
 
 - [x] Freigegebene CV-Check-Seiten DE/EN im bestehenden Stil ergänzt; vollständige Texttreue, Kontaktlinks, FAQs, Canonicals, Service-Daten und automatische Sitemap mit 26 Seiten geprüft. 27 Regeltests bestanden.

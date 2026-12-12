@@ -376,7 +376,7 @@ export const zeugnisDe: SeoPage =
         "Das vollständige Arbeitszeugnis beschreibt die Art und Dauer des Arbeitsverhältnisses sowie die Leistungen und das Verhalten der angestellten Person.",
         "Die Arbeitsbestätigung beschränkt sich auf die Art und Dauer des Arbeitsverhältnisses und enthält keine Leistungs- oder Verhaltensbeurteilung.",
         "Zusätzlich wird zwischen einem Zwischenzeugnis während der laufenden Anstellung und einem Schlusszeugnis nach Beendigung des Arbeitsverhältnisses unterschieden.",
-        "Gemäss Artikel 330a des Schweizer Obligationenrechts können Arbeitnehmende grundsätzlich jederzeit ein Arbeitszeugnis verlangen."
+        "Gemäss Artikel 330a des Schweizer Obligationenrechts können Arbeitnehmer grundsätzlich jederzeit ein Arbeitszeugnis verlangen."
       ]
     },
     {
@@ -484,7 +484,7 @@ export const zeugnisDe: SeoPage =
   "faq": [
     {
       "q": "Habe ich Anspruch auf ein Arbeitszeugnis?",
-      "a": "Ja. Bei privatrechtlichen Arbeitsverhältnissen sieht Artikel 330a OR vor, dass Arbeitnehmende grundsätzlich jederzeit ein Arbeitszeugnis verlangen können."
+      "a": "Ja. Bei privatrechtlichen Arbeitsverhältnissen sieht Artikel 330a OR vor, dass Arbeitnehmer grundsätzlich jederzeit ein Arbeitszeugnis verlangen können."
     },
     {
       "q": "Kann ich während meiner Anstellung ein Zwischenzeugnis verlangen?",
@@ -763,7 +763,7 @@ export const guideDe: SeoPage =
       ]
     },
     {
-      "heading": "6. Zusätzliche Hinweise für Bewerbende aus dem Ausland",
+      "heading": "6. Zusätzliche Hinweise für Bewerber aus dem Ausland",
       "paragraphs": [
         "Wenn Sie sich aus dem Ausland in der Schweiz bewerben, können zusätzliche Informationen hilfreich sein.",
         "Insbesondere bei ausländischen Ausbildungsabschlüssen oder weniger bekannten Arbeitgebern lohnt es sich, auf eine verständliche Darstellung des beruflichen Hintergrunds zu achten.",
@@ -817,7 +817,7 @@ export const guideDe: SeoPage =
           "href": "https://www.berufsberatung.ch/de/jobs-und-weiterbildung/eine-stelle-suchen"
         },
         {
-          "label": "ch.ch – Als Ausländerin oder Ausländer in der Schweiz arbeiten",
+          "label": "ch.ch – Als Ausländer in der Schweiz arbeiten",
           "href": "https://www.ch.ch/de/arbeit/als-auslander-in-der-schweiz-arbeiten/"
         }
       ]
@@ -1168,11 +1168,11 @@ export const zuzugDe: SeoPage =
       "paragraphs": [],
       "sources": [
         {
-          "label": "Staatssekretariat für Migration – EU-/EFTA-Bürgerinnen und -Bürger",
+          "label": "Staatssekretariat für Migration – EU-/EFTA-Bürger",
           "href": "https://www.sem.admin.ch/de/eu-efta-buerger-leben-und-arbeiten-in-der-schweiz"
         },
         {
-          "label": "ch.ch – Als Ausländerin oder Ausländer in der Schweiz arbeiten",
+          "label": "ch.ch – Als Ausländer in der Schweiz arbeiten",
           "href": "https://www.ch.ch/de/arbeit/als-auslander-in-der-schweiz-arbeiten/"
         },
         {

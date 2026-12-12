@@ -897,7 +897,7 @@ export const seoPages = {
     description: "Bewerbungstraining für Oberstufenklassen: Lebenslauf, Motivationsschreiben und eigene Stärken für die Lehrstellensuche – individuell auf Ihre Klasse abgestimmt.",
     eyebrow: "Für Schulen und Oberstufenklassen",
     h1: "Bewerbungstraining für Schulklassen",
-    intro: "Der Einstieg in die Berufswelt beginnt oft mit der ersten Bewerbung. Ich unterstütze Schülerinnen und Schüler dabei, ihre Bewerbungsunterlagen zu erstellen, ihre Stärken zu erkennen und sich auf die Lehrstellensuche vorzubereiten. Mit praktischen Tipps, persönlicher Unterstützung und Erfahrungen aus der Bewerbungsberatung.",
+    intro: "Der Einstieg in die Berufswelt beginnt oft mit der ersten Bewerbung. Ich unterstütze Schüler dabei, ihre Bewerbungsunterlagen zu erstellen, ihre Stärken zu erkennen und sich auf die Lehrstellensuche vorzubereiten. Mit praktischen Tipps, persönlicher Unterstützung und Erfahrungen aus der Bewerbungsberatung.",
     heroCta: "Bewerbungstraining anfragen",
     ctaButton: "Jetzt unverbindlich anfragen",
     sections: [
@@ -905,7 +905,7 @@ export const seoPages = {
         heading: "Die erste Bewerbung ist nicht immer einfach",
         paragraphs: [
           "Für viele Jugendliche ist die Lehrstellensuche der erste Kontakt mit der Berufswelt.",
-          "Einen Lebenslauf erstellen, ein Motivationsschreiben verfassen und die eigenen Stärken beschreiben – das klingt zunächst einfach, ist für viele Schülerinnen und Schüler aber eine Herausforderung.",
+          "Einen Lebenslauf erstellen, ein Motivationsschreiben verfassen und die eigenen Stärken beschreiben – das klingt zunächst einfach, ist für viele Schüler aber eine Herausforderung.",
           "Oft fehlt nicht die Motivation, sondern die Erfahrung, wie man sich bei einem Unternehmen richtig präsentiert.",
           "Genau hier möchte ich unterstützen.",
           "Mir ist wichtig, den Jugendlichen verständlich zu vermitteln, worauf es bei einer Bewerbung ankommt und wie sie ihre persönlichen Fähigkeiten und Interessen überzeugend darstellen können.",
@@ -925,7 +925,7 @@ export const seoPages = {
         heading: "Meine Erfahrung mit Schulklassen",
         paragraphs: [
           "Was ursprünglich mit der Unterstützung von Freunden und Bekannten bei ihren Bewerbungen begann, ist über die Jahre Schritt für Schritt gewachsen.",
-          "Neben der Beratung von Stellensuchenden durfte ich bereits in sechs Oberstufenklassen mein Wissen weitergeben und gemeinsam mit den Schülerinnen und Schülern an ihren Bewerbungsunterlagen arbeiten.",
+          "Neben der Beratung von Stellensuchenden durfte ich bereits in sechs Oberstufenklassen mein Wissen weitergeben und gemeinsam mit den Schülern an ihren Bewerbungsunterlagen arbeiten.",
           "Die Arbeit mit Jugendlichen liegt mir besonders am Herzen.",
           "Es ist mir wichtig, dass sie verstehen, wie sie sich mit ihren eigenen Erfahrungen und Fähigkeiten präsentieren können – ohne austauschbare Standardtexte oder Bewerbungen, die nicht zu ihnen passen.",
           "Diese Erfahrungen möchte ich mit der Bewerbungswerkstatt auch weiteren Schulklassen zugänglich machen.",
@@ -948,7 +948,7 @@ export const seoPages = {
       { q: "Was kostet ein Bewerbungstraining für Schulklassen?", a: "Die Kosten richten sich nach dem vereinbarten Umfang und der Durchführung. Gerne erstelle ich auf Anfrage ein passendes Angebot." },
     ],
     ctaTitle: "Bewerbungstraining für Ihre Schulklasse anfragen",
-    ctaText: "Sie möchten Ihre Schülerinnen und Schüler bei der Lehrstellensuche unterstützen und ihnen praktische Einblicke in die Erstellung von Bewerbungsunterlagen ermöglichen? Ich freue mich, von Ihnen zu hören und gemeinsam zu besprechen, wie ich Ihre Klasse unterstützen kann.",
+    ctaText: "Sie möchten Ihre Schüler bei der Lehrstellensuche unterstützen und ihnen praktische Einblicke in die Erstellung von Bewerbungsunterlagen ermöglichen? Ich freue mich, von Ihnen zu hören und gemeinsam zu besprechen, wie ich Ihre Klasse unterstützen kann.",
   }),
 } satisfies Record<string, SeoPage>;
 

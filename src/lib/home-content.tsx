@@ -96,7 +96,7 @@ export const homeContent: Record<Lang, HomeContent> = {
     stats: [
       ["Arbeitslosenquote: {itSector}", "Nach Wirtschaftszweig des letzten Arbeitgebers, Stand {period}. Die Branchenquote ist laut SECO leicht überschätzt und nicht direkt mit der allgemeinen Arbeitslosenquote vergleichbar."],
       ["{itUnemployed}", "Registrierte Arbeitslose: {itSector}", "Nach Wirtschaftszweig des letzten Arbeitgebers, Stand {period}. Dies ist nicht die Gesamtzahl aller Stellensuchenden in IT-Berufen."],
-      ["1’000", "Bewerbende auf eine Entwicklerstelle – im Spitzenfall", "Gemäss unserer eigenen Umfrage. Die meisten Entwicklerstellen erhalten rund 100 Bewerbungen."],
+      ["1’000", "Bewerber auf eine Entwicklerstelle – im Spitzenfall", "Gemäss unserer eigenen Umfrage. Die meisten Entwicklerstellen erhalten rund 100 Bewerbungen."],
     ],
     marketMore: "Mehr Fakten über den Arbeitsmarkt",
     sources: ["Quelle: SECO, Die Lage auf dem Arbeitsmarkt, {period} – Tabellen 11 und 12 · Bewerbungszahlen: eigene Umfrage."],
@@ -125,13 +125,13 @@ export const homeContent: Record<Lang, HomeContent> = {
     servicesSub: "Massgeschneiderte Unterstützung in Deutsch und Englisch.",
     audiences: [
       { title: "Für Stellensuchende und Berufserfahrene", text: "Persönliche Unterstützung für Ihren nächsten Karriereschritt: Wir prüfen, überarbeiten oder erstellen Ihre Bewerbungsunterlagen – mit Schwerpunkt auf Tech, Finance, Versicherungen und Backoffice.", href: "/lebenslauf-pruefen-lassen", link: "Persönlichen CV-Check entdecken" },
-      { title: "Für Schülerinnen, Schüler und Schulklassen", text: "Praxisnahe Unterstützung bei der Lehrstellensuche: Lebenslauf, Motivationsschreiben und eigene Stärken verständlich darstellen. Audelia hat bereits mit sechs Oberstufenklassen an ihren Bewerbungen gearbeitet.", href: "/bewerbungstraining-schulklassen", link: "Bewerbungstraining für Schulklassen" },
+      { title: "Für Schüler und Schulklassen", text: "Praxisnahe Unterstützung bei der Lehrstellensuche: Lebenslauf, Motivationsschreiben und eigene Stärken verständlich darstellen. Audelia hat bereits mit sechs Oberstufenklassen an ihren Bewerbungen gearbeitet.", href: "/bewerbungstraining-schulklassen", link: "Bewerbungstraining für Schulklassen" },
     ],
     services: [
       ["Einen CV, der beim ersten Eindruck überzeugt.", "Persönliche Analyse Ihres Lebenslaufs mit einem Experten. Wir identifizieren Schwachstellen und erarbeiten gemeinsam eine überzeugende Darstellung Ihrer Laufbahn.", "/lebenslauf-schreiben-lassen"],
       ["Ein Motivationsschreiben, das aus der Masse heraussticht", "Gemeinsam erarbeiten wir ein individuelles Motivationsschreiben, das Ihre Persönlichkeit, Ihre Qualifikationen und Ihre Motivation mit den konkreten Anforderungen der Stelle verbindet.", "/motivationsschreiben-schreiben-lassen"],
       ["Ein überzeugendes Bewerbungsdossier", "Professionelle Überarbeitung oder Neuerstellung Ihres Lebenslaufs und Motivationsschreibens. Beide Dokumente werden aufeinander abgestimmt und jedes Wort wird sorgfältig gewählt.", "/bewerbung-schreiben-lassen"],
-      ["Bewerbungstraining für Schulklassen", "Für Oberstufenklassen: Wir zeigen Schülerinnen und Schülern, wie sie Lebenslauf und Motivationsschreiben erstellen, ihre Stärken erkennen und sich auf die Lehrstellensuche vorbereiten.", "/bewerbungstraining-schulklassen"],
+      ["Bewerbungstraining für Schulklassen", "Für Oberstufenklassen: Wir zeigen Schülern, wie sie Lebenslauf und Motivationsschreiben erstellen, ihre Stärken erkennen und sich auf die Lehrstellensuche vorbereiten.", "/bewerbungstraining-schulklassen"],
     ],
     more: "Mehr erfahren",
     bannerAlt: "Zürich Panorama",

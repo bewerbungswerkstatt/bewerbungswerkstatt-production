@@ -4,7 +4,7 @@ import { seoPages } from "@/lib/seo-pages";
 export const guidesContent = {
   de: {
     title: "Ratgeber für Ihre Bewerbung in der Schweiz",
-    intro: "Tipps zu Lebenslauf, Bewerbungsunterlagen und Stellensuche – für Schweizerinnen und Schweizer sowie Bewerbende aus dem Ausland.",
+    intro: "Tipps zu Lebenslauf, Bewerbungsunterlagen und Stellensuche – für Schweizer sowie Bewerber aus dem Ausland.",
     cards: [
       { page: seoPages.atsDe, category: "ATS & KI", title: "ATS und KI im Bewerbungsprozess", text: "Wie Bewerbungssoftware Ihren Lebenslauf liest – und worauf es bei Layout, Keywords und Dateiformat ankommt." },
       { page: seoPages.cvFehlerDe, category: "Lebenslauf", title: "Lebenslauf Schweiz: 7 typische Fehler", text: "Häufige Schwachstellen erkennen und Ihren Lebenslauf gezielt verbessern." },
@@ -35,7 +35,7 @@ export function guidesHead(lang: Lang) {
     ? "Bewerbungsratgeber Schweiz | Bewerbungswerkstatt"
     : "Swiss Job Application Guides | Bewerbungswerkstatt";
   const description = lang === "de"
-    ? "Ratgeber zu Lebenslauf, Motivationsschreiben, Arbeitszeugnis und Stellensuche in der Schweiz – für Schweizer Bewerbende und Menschen aus dem Ausland."
+    ? "Ratgeber zu Lebenslauf, Motivationsschreiben, Arbeitszeugnis und Stellensuche in der Schweiz – für Schweizer Bewerber und Menschen aus dem Ausland."
     : "Swiss job application guides: practical tips on CVs, cover letters, reference letters and job searching for Swiss applicants and people applying from abroad.";
   return {
     meta: [
