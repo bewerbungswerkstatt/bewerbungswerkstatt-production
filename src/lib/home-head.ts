@@ -3,11 +3,11 @@ import type { Lang } from "@/lib/home-content";
 
 const copy = {
   de: {
-    title: "Bewerbung & Lebenslauf schreiben lassen Schweiz | Bewerbungswerkstatt",
-    description: "Lebenslauf erstellen lassen, Motivationsschreiben und Bewerbungsdossier optimieren – persönliche, authentische Bewerbungsberatung in der Schweiz für Tech, Finance und Back Office.",
+    title: "Bewerbung & Lebenslauf schreiben lassen in der Schweiz",
+    description: "Lebenslauf und Bewerbung schreiben lassen: persönliche Beratung in der Schweiz für IT, Finance und Backoffice. Gratis Erstkontakt, auf Deutsch und Englisch.",
   },
   en: {
-    title: "Swiss CV Writing & Job Application Service | Bewerbungswerkstatt",
+    title: "Swiss CV Writing & Job Applications | Bewerbungswerkstatt",
     description: "Personal CV consulting and convincing cover letters for the Swiss job market – for professionals in tech, finance and back office. In English or German.",
   },
 };
@@ -38,12 +38,14 @@ export function homeHead(lang: Lang) {
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
+          "@id": "https://www.bewerbungswerkstatt.ch/#business",
+          url: "https://www.bewerbungswerkstatt.ch/",
           name: "Bewerbungswerkstatt",
           description: c.description,
           email: "audelia@bewerbungswerkstatt.ch",
           areaServed: "CH",
           availableLanguage: ["de", "en"],
-          priceRange: `CHF ${consultationPrices.editingPerHour}–${consultationPrices.analysis}`,
+          priceRange: `CHF ${consultationPrices.editingPerHour}–${consultationPrices.comprehensiveAnalysis}`,
           address: { "@type": "PostalAddress", postalCode: "6418", addressLocality: "Rothenthurm", addressCountry: "CH" },
         }),
       },

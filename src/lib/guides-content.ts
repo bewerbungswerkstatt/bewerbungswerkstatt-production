@@ -28,20 +28,29 @@ export const guidesContent = {
 };
 
 export function guidesHead(lang: Lang) {
-  const c = guidesContent[lang];
   const base = "https://www.bewerbungswerkstatt.ch";
   const path = lang === "de" ? "/ratgeber" : "/en/guide";
-  const title = `${c.title} | Bewerbungswerkstatt`;
+  const title = lang === "de"
+    ? "Bewerbungsratgeber Schweiz | Bewerbungswerkstatt"
+    : "Swiss Job Application Guides | Bewerbungswerkstatt";
+  const description = lang === "de"
+    ? "Ratgeber zu Lebenslauf, Motivationsschreiben, Arbeitszeugnis und Stellensuche in der Schweiz – für Schweizer Bewerbende und Menschen aus dem Ausland."
+    : "Swiss job application guides: practical tips on CVs, cover letters, reference letters and job searching for Swiss applicants and people applying from abroad.";
   return {
     meta: [
       { title },
-      { name: "description", content: c.intro },
+      { name: "description", content: description },
       { property: "og:title", content: title },
-      { property: "og:description", content: c.intro },
+      { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { property: "og:url", content: base + path },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify({
+      "@context": "https://schema.org", "@type": "CollectionPage",
+      "@id": base + path, url: base + path, name: title, description,
+      inLanguage: lang === "de" ? "de-CH" : "en",
+    }) }],
     links: [
       { rel: "canonical", href: base + path },
       { rel: "alternate", hrefLang: "de-CH", href: base + "/ratgeber" },

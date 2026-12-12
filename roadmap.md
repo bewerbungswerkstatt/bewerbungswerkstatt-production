@@ -20,7 +20,7 @@
 - [x] Vorherige Menü-/Linkänderungen und bestehende Kennzahlen, Metadaten und Canonicals öffentlich geprüft.
 - [ ] Neue sachliche Statistiktexte, stabile Zahlen und klare Gesprächspreise nach Vercel-Deployment live prüfen (neues Deployment erforderlich).
 - [x] Neuen Ratgeberartikel «Lebenslauf Schweiz: 7 typische Fehler» unter /ratgeber/lebenslauf-fehler-schweiz veröffentlicht (DE-only, Sitemap, BlogPosting-JSON-LD, Rücklink auf Lebenslauf-Leistungsseite).
-- [ ] Neuen Artikel nach Vercel-Deployment live prüfen; Live-Schaltung nur mit ausdrücklicher Freigabe des Kunden.
+- [x] Lebenslauf-Fehler-Ratgeber öffentlich mit Status 200, Canonical, Hreflang und JSON-LD geprüft.
 - [x] Hauptmenü um «Herausforderung»/«Lösung» (DE) bzw. «Challenge»/«Solution» (EN) gekürzt; Hamburger-Menü neu auch in der fixierten Leiste nach dem Scrollen – DE/EN bei 390/624/1280 px geprüft.
 - [x] Automatische Sitemap aus öffentlichen Seiten mit Sprachverweisen und geprüften Änderungsdaten eingerichtet; 21 URLs und Ausschlüsse geprüft. Englischen Motivationsschreiben-Ratgeber mit Kachel und DE/EN-Sprachwechsel auf Desktop/Mobil geprüft; 20 Tests erfolgreich.
 - [ ] Automatische Sitemap und englischen Ratgeber nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).
@@ -33,3 +33,10 @@
 - [x] November-SECO-PDF und Parser geprüft: kein vergleichbares IT-Stellenverhältnis vorhanden. Bestätigte zweite Kachel zeigt automatisch registrierte Arbeitslose der Informatik (November: 4’075).
 - [x] DE/EN bei 1280, 708 und 390 px geprüft: Preise, Kontaktlinks, Experten, Feedbackreihenfolge und Bewegungspause; 22 Tests erfolgreich.
 - [ ] Neue Startseitentexte und Preise nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).
+
+## SEO-Abschlussprüfung Dezember 2026
+
+- [x] Öffentliche DE/EN-Seiten und Bing-Crawlingdaten untersuchen.
+- [x] Suchtexte und strukturierte Daten korrigiert; alle 23 Vorschauseiten, beide Bing-Seiten im Browser und 24 Tests erfolgreich geprüft.
+- [x] IndexNow mit öffentlicher Schlüsseldatei, Versandtest und Live-Veröffentlichungskontrolle eingerichtet; noch kein Versand, da Schlüsseldatei öffentlich 404 liefert.
+- [ ] Nach Vercel-Deployment aktualisierte Seiten live kontrollieren und über IndexNow melden (wartet auf Deployment).

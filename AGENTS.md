@@ -28,3 +28,5 @@
 - Generate sitemap URLs from typed router inclusion decisions; derive language alternates and authoritative modification dates from page metadata, never a manual URL inventory or generation date.
 
 - Keep CV-only analysis, comprehensive CV/cover-letter analysis and hourly editing as distinct shared offers; derive localized durations and VAT labels from verified facts so price cards remain consistent.
+
+- Submit IndexNow only after verifying the public ownership key, live sitemap membership and deployed page metadata; keep submissions out of builds and visitor requests so unpublished changes are never reported.

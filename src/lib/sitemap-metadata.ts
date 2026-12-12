@@ -6,13 +6,18 @@ import type { SitemapEntry } from "./sitemap";
 
 // URLs come from the router; language relationships and real content dates come
 // from the same metadata as the pages, never from a second article inventory.
-export function sitemapPageMetadata(path: string, includedPaths: string[]): Omit<SitemapEntry, "path"> {
+export function sitemapHeadForPath(path: string) {
   const page = Object.values(seoPages).find((candidate) => candidate.path === path);
-  const head = page ? seoHead(page)
+  return page ? seoHead(page)
     : path === "/" || path === "/en" ? homeHead(path === "/" ? "de" : "en")
     : path === "/ratgeber" || path === "/en/guide" ? guidesHead(path === "/ratgeber" ? "de" : "en")
     : path === "/arbeitsmarkt-schweiz" || path === "/en/swiss-job-market" ? labourMarketHead(path === "/arbeitsmarkt-schweiz" ? "de" : "en")
     : undefined;
+}
+
+export function sitemapPageMetadata(path: string, includedPaths: string[]): Omit<SitemapEntry, "path"> {
+  const page = Object.values(seoPages).find((candidate) => candidate.path === path);
+  const head = sitemapHeadForPath(path);
   const alternates = head?.links.flatMap((link) => {
     if (link.rel !== "alternate" || !("hrefLang" in link) || typeof link.hrefLang !== "string") return [];
     return includedPaths.includes(new URL(link.href).pathname) ? [{ hrefLang: link.hrefLang, href: link.href }] : [];
