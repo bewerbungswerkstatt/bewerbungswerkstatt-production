@@ -144,7 +144,7 @@ export const homeContent: Record<Lang, HomeContent> = {
       role: "Bewerbungsspezialistin für Finance, Versicherungen & Backoffice",
       lead: `Mit zehn Jahren Berufserfahrung im Backoffice bei verschiedenen Finanzdienstleistern und meiner Mitwirkung an Rekrutierungsprozessen kenne ich beide Seiten des Bewerbungsprozesses. Seit über ${years.audelia} Jahren unterstütze ich Stellensuchende dabei, ihre beruflichen Erfahrungen, Fähigkeiten und persönlichen Stärken authentisch und überzeugend in ihren Bewerbungsunterlagen zur Geltung zu bringen.`,
       texts: [
-        "Auch die Begleitung junger Menschen beim Einstieg in die Berufswelt liegt mir besonders am Herzen. In einigen Oberstufenklassen durfte ich mein Wissen bereits weitergeben und gemeinsam mit den Schülern an ihren Bewerbungen arbeiten.",
+        "Auch die Begleitung junger Menschen beim Einstieg in die Berufswelt liegt mir besonders am Herzen. In sechs Oberstufenklassen durfte ich mein Wissen bereits weitergeben und gemeinsam mit den Schülern an ihren Bewerbungen arbeiten.",
         "Ich schreibe Bewerbungen mit Leidenschaft und bin überzeugt, dass jede Bewerbung die Persönlichkeit des Menschen dahinter widerspiegeln sollte – unabhängig davon, ob es um die erste Lehrstelle oder den nächsten Karriereschritt nach vielen Jahren Berufserfahrung geht.",
       ],
     },
@@ -245,7 +245,7 @@ export const homeContent: Record<Lang, HomeContent> = {
       role: "Application specialist for finance, insurance & back office",
       lead: `With ten years of professional experience in back-office roles at various financial service providers and my involvement in recruitment processes, I know both sides of the application process. For more than ${years.audelia} years, I have been helping job seekers present their professional experience, skills and personal strengths authentically and convincingly in their application documents.`,
       texts: [
-        "Supporting young people as they enter the world of work is also especially close to my heart. I have already shared my knowledge in several lower-secondary school classes and worked with the pupils on their applications.",
+        "Supporting young people as they enter the world of work is also especially close to my heart. I have already shared my knowledge in six lower-secondary school classes and worked with the pupils on their applications.",
         "I write applications with passion and believe that every application should reflect the personality of the person behind it – whether it is for a first apprenticeship or the next career step after many years of experience.",
       ],
     },

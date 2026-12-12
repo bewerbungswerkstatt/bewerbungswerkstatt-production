@@ -30,3 +30,6 @@
 - Keep CV-only analysis, comprehensive CV/cover-letter analysis and hourly editing as distinct shared offers; derive localized durations and VAT labels from verified facts so price cards remain consistent.
 
 - Submit IndexNow only after verifying the public ownership key, live sitemap membership and deployed page metadata; the GitHub workflow `.github/workflows/indexnow.yml` runs it on successful Vercel production `deployment_status` events, never in builds or visitor requests, so unpublished changes are never reported.
+
+- Derive expert experience from shared mid-year start dates in `verified-facts.ts` across DE/EN home and service copy; this keeps annual updates consistent.
+- Render the German school training offer using the shared service page template with optional contact CTA labels and no invented English alternate; this preserves existing pages and metadata.

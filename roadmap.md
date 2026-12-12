@@ -40,3 +40,10 @@
 - [x] Suchtexte und strukturierte Daten korrigiert; alle 23 Vorschauseiten, beide Bing-Seiten im Browser und 24 Tests erfolgreich geprüft.
 - [x] IndexNow mit öffentlicher Schlüsseldatei, Versandtest und Live-Veröffentlichungskontrolle eingerichtet; noch kein Versand, da Schlüsseldatei öffentlich 404 liefert.
 - [ ] Nach Vercel-Deployment aktualisierte Seiten live kontrollieren und über IndexNow melden (wartet auf Deployment).
+
+## Schulklassen-Angebot
+
+- [x] Neue deutsche Leistungsseite im bestehenden Stil, Angebotskachel und Desktop-/Mobilnavigation ergänzt.
+- [x] Audelias freigegebenes Profil DE/EN ersetzt, sechs Oberstufenklassen genannt; Erfahrungsjahre ab Juli 2020 / Juli 2016 automatisch berechnet.
+- [x] Beide Kontaktbuttons, Canonical, DE-only-Hreflang, Sitemap (24 URLs), Desktop/Mobil (1280/708/390 px) und 26 Regeltests erfolgreich geprüft. Bestehende /schulen-Weiterleitung auf die Startseite unverändert.
+- [ ] Neue Schulklassen-Seite nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).
