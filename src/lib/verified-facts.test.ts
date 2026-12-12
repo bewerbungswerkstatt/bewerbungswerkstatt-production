@@ -49,9 +49,11 @@ describe("Verified labour market fallback, October 2026", () => {
 describe("Contact and paid analysis are separate", () => {
   test("first contact is free", () => assert.equal(consultationPrices.firstContact, 0));
   test("analysis costs CHF 105", () => assert.equal(consultationPrices.analysis, 105));
+  test("comprehensive CV and cover letter analysis costs CHF 165", () => assert.equal(consultationPrices.comprehensiveAnalysis, 165));
   test("further editing costs CHF 85 per hour", () => assert.equal(consultationPrices.editingPerHour, 85));
 });
 describe("Consultation terms", () => {
   test("online analysis lasts up to 30 minutes", () => assert.equal(consultationTerms.analysisMaxMinutes, 30));
+  test("comprehensive analysis lasts up to 45 minutes", () => assert.equal(consultationTerms.comprehensiveAnalysisMaxMinutes, 45));
   test("both prices include VAT", () => assert.equal(consultationTerms.vatIncluded, true));
 });

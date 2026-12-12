@@ -27,3 +27,9 @@
 
 - [x] ATS-/KI-Ratgeber unter /ratgeber/ats-lebenslauf-schweiz und /en/guide/ats-cv-switzerland ergänzt; DE/EN-Kacheln, Sprachwechsel, Canonicals, Checklisten, FAQs und automatische Sitemap mit 23 URLs auf Desktop/Mobil geprüft. Sechs Quellenadressen erreichbar; Kanton-Bern-Adresse beim Abruf nicht erreichbar.
 - [ ] ATS-/KI-Ratgeber nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).
+
+- [x] Gelieferte Startseitentexte, drei Preiskacheln (105/165/85 CHF), Experten und Kontakt DE/EN aktualisiert; kein Button auf Stundenkachel.
+- [x] Toni S. ergänzt; gewünschte Reihenfolge beibehalten und Toni anschliessend eingefügt.
+- [x] November-SECO-PDF und Parser geprüft: kein vergleichbares IT-Stellenverhältnis vorhanden. Bestätigte zweite Kachel zeigt automatisch registrierte Arbeitslose der Informatik (November: 4’075).
+- [x] DE/EN bei 1280, 708 und 390 px geprüft: Preise, Kontaktlinks, Experten, Feedbackreihenfolge und Bewegungspause; 22 Tests erfolgreich.
+- [ ] Neue Startseitentexte und Preise nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).

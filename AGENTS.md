@@ -26,3 +26,5 @@
 - `vite.config.ts` sets `nitro.preset` to `"vercel"` whenever `VERCEL=1` is present, because the Lovable build default targets `cloudflare-module` and Vercel could not deploy that output; the Lovable sandbox still forces its own target, so the preview is unaffected.
 
 - Generate sitemap URLs from typed router inclusion decisions; derive language alternates and authoritative modification dates from page metadata, never a manual URL inventory or generation date.
+
+- Keep CV-only analysis, comprehensive CV/cover-letter analysis and hourly editing as distinct shared offers; derive localized durations and VAT labels from verified facts so price cards remain consistent.

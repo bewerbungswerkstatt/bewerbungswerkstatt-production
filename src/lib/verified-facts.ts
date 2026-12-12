@@ -86,9 +86,17 @@ export function formatMarketText(text: string, lang: "de" | "en", market: Labour
 export const consultationPrices = {
   firstContact: 0,
   analysis: 105,
+  comprehensiveAnalysis: 165,
   editingPerHour: 85,
 } as const;
 export const consultationTerms = {
   analysisMaxMinutes: 30,
+  comprehensiveAnalysisMaxMinutes: 45,
   vatIncluded: true,
 } as const;
+
+export function formatVat(lang: "de" | "en") {
+  return consultationTerms.vatIncluded
+    ? (lang === "de" ? "inkl. MWST" : "including VAT")
+    : (lang === "de" ? "exkl. MWST" : "excluding VAT");
+}

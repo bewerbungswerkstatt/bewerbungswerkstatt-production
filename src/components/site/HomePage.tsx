@@ -30,15 +30,15 @@ const logoAsset = { url: "/images/logo.png" };
 const zurichAsset = { url: "/images/zurich-panorama.jpeg" };
 
 const reviews = [
-  ["«Ich habe die Beratung und die Dossier-Updates sehr geschätzt. Das Team kennt ihr Businessbereich sehr gut.»", "Emilie H."],
-  ["«Ich bin sehr dankbar für das Upgrade meines Lebenslaufes und Motivationsschreiben.»", "Alessia A."],
+  ["«Ich bin sehr zufrieden mit unserer Zusammenarbeit und finde, dass du die CVs und Motivationsschreiben sehr professionell erstellst. Was ich auch sehr gut finde, ist, dass deine Bewerbungsunterlagen trotz all den KI-Technologien, die es gibt, menschlich und authentisch aufgebaut sind, das merkt man!»", "Wladimir F."],
   ["«Ich bin absolut fasziniert von dem Motivationsschreiben von Audelia. Ich hatte sogar mein erstes Interview meiner jetzigen Stelle Dank ihr!»", "Basil N."],
   ["«Ich bin schon mehrere Jahre Kundin von Bewerbungswerkstatt und habe bereits einige Interviews ergattert dank ihren Bewerbungsdossiers. :) »", "Melissa H."],
+  ["«Ich habe die Beratung und die Dossier-Updates sehr geschätzt. Das Team kennt ihr Businessbereich sehr gut.»", "Emilie H."],
   ["«Ich bin absolut zufrieden mit den Ratschlägen und natürlich mit meinen neuen Bewerbungsunterlagen, mit denen ich sofort erste Interviews ergattert habe.»", "Sarah M."],
-  ["«Das Team hat mir geholfen meine Bewerbungsunterlagen professionell zu erstellen und ich wurde zu mehreren ersten Interviews eingeladen!»", "Raphael P."],
   ["«Sehr speditiv, setzt eigene und Kundenmeinung effizient und präzise um. Sehr netter Kontakt. Danke💪»", "Belinda S."],
-  ["«Ich bin sehr zufrieden mit unserer Zusammenarbeit und finde, dass du die CVs und Motivationsschreiben sehr professionell erstellst. Was ich auch sehr gut finde, ist, dass deine Bewerbungsunterlagen trotz all den KI-Technologien, die es gibt, menschlich und authentisch aufgebaut sind, das merkt man!»", "Wladimir F."],
-
+  ["«Das Team hat mir geholfen meine Bewerbungsunterlagen professionell zu erstellen und ich wurde zu mehreren ersten Interviews eingeladen!»", "Raphael P."],
+  ["«Ich bin sehr dankbar für das Upgrade meines Lebenslaufes und Motivationsschreiben.»", "Alessia A."],
+  ["«Vielen Dank für das tolle Gespräch und die Analyse meiner Bewerbungsunterlagen. Diese Informationen helfen mir definitiv weiter!»", "Toni S."],
 ];
 
 function BrandLogo({ dark = false }: { dark?: boolean }) {
@@ -292,6 +292,10 @@ const stepIcons = [<Search key="a" />, <Star key="b" />, <PenLine key="c" />];
 
 export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketData }) {
   const t = homeContent[lang];
+  const [reviewsPlaying, setReviewsPlaying] = useState(false);
+  useEffect(() => {
+    setReviewsPlaying(!window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }, []);
   const id = (n: 0 | 1 | 2 | 3 | 4 | 5) => t.sectionIds[n];
   const contactHref = `#${t.sectionIds[5]}`;
   const marketText = (value: string) => formatMarketText(value, lang, market);
@@ -362,9 +366,9 @@ export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketDat
       </section>
 
       <section className="reviews section-light" aria-labelledby="reviews-title">
-        <RevealBlock className="reviews-heading"><h2 id="reviews-title">{t.reviewsTitle}</h2></RevealBlock>
+        <RevealBlock className="reviews-heading"><h2 id="reviews-title">{t.reviewsTitle}</h2><button type="button" className="review-control" onClick={() => setReviewsPlaying((playing) => !playing)}>{lang === "de" ? (reviewsPlaying ? "Bewertungen pausieren" : "Bewertungen abspielen") : (reviewsPlaying ? "Pause reviews" : "Play reviews")}</button></RevealBlock>
         <div className="review-marquee">
-          <div className="review-track">
+          <div className="review-track" style={{ animationPlayState: reviewsPlaying ? "running" : "paused" }}>
             {[...reviews, ...reviews].map(([quote, name], index) => <article className="review-card" key={`${name}-${index}`}><p>{quote}</p><strong>{name}</strong></article>)}
           </div>
         </div>
@@ -374,8 +378,10 @@ export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketDat
         <div className="container container--pricing">
           <SectionHeading subline={t.pricingSub}>{t.pricingTitle}</SectionHeading>
           <div className="pricing-grid">
-            <RevealBlock className="price-card price-card--featured"><span className="pill">{t.price1.pill}</span><h3>{t.price1.title}</h3><div className="price">{consultationPrices.analysis} <small>CHF</small></div><p>{t.price1.unit}</p><ul>{t.price1.items.map(item => <li key={item}><Check />{item}</li>)}</ul><a className="button button--primary button--wide" href={contactHref}>{t.price1.button}</a><small className="refund"><ShieldCheck /> {t.price1.refund}</small></RevealBlock>
-            <RevealBlock className="price-card" delay={1}><span className="pill pill--muted">{t.price2.pill}</span><h3>{t.price2.title}</h3><div className="price">{consultationPrices.editingPerHour} <small>CHF</small></div><p>{t.price2.unit}</p><ul>{t.price2.items.map(item => <li key={item}><Check />{item}</li>)}</ul><a className="button button--outline button--wide" href={contactHref}>{t.price2.button}</a></RevealBlock>
+            {[{ offer: t.price1, amount: consultationPrices.analysis }, { offer: t.price3, amount: consultationPrices.comprehensiveAnalysis }].map(({ offer, amount }, i) => (
+              <RevealBlock className={`price-card${i === 0 ? " price-card--featured" : ""}`} delay={i} key={offer.title}><span className="pill">{offer.pill}</span><h3>{offer.title}</h3><div className="price"><small>CHF</small> {amount}</div><p>{offer.unit}</p><ul>{offer.items.map(item => <li key={item}><Check />{item}</li>)}</ul><a className="button button--primary button--wide" href={contactHref}>{offer.button}</a><small className="refund"><ShieldCheck /> {offer.refund}</small></RevealBlock>
+            ))}
+            <RevealBlock className="price-card" delay={2}><span className="pill pill--muted">{t.price2.pill}</span><h3>{t.price2.title}</h3><div className="price"><small>CHF</small> {consultationPrices.editingPerHour}</div><p>{t.price2.unit}</p><ul>{t.price2.items.map(item => <li key={item}><Check />{item}</li>)}</ul></RevealBlock>
           </div>
         </div>
       </section>
