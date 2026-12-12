@@ -24,3 +24,6 @@
 - [x] Hauptmenü um «Herausforderung»/«Lösung» (DE) bzw. «Challenge»/«Solution» (EN) gekürzt; Hamburger-Menü neu auch in der fixierten Leiste nach dem Scrollen – DE/EN bei 390/624/1280 px geprüft.
 - [x] Automatische Sitemap aus öffentlichen Seiten mit Sprachverweisen und geprüften Änderungsdaten eingerichtet; 21 URLs und Ausschlüsse geprüft. Englischen Motivationsschreiben-Ratgeber mit Kachel und DE/EN-Sprachwechsel auf Desktop/Mobil geprüft; 20 Tests erfolgreich.
 - [ ] Automatische Sitemap und englischen Ratgeber nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).
+
+- [x] ATS-/KI-Ratgeber unter /ratgeber/ats-lebenslauf-schweiz und /en/guide/ats-cv-switzerland ergänzt; DE/EN-Kacheln, Sprachwechsel, Canonicals, Checklisten, FAQs und automatische Sitemap mit 23 URLs auf Desktop/Mobil geprüft. Sechs Quellenadressen erreichbar; Kanton-Bern-Adresse beim Abruf nicht erreichbar.
+- [ ] ATS-/KI-Ratgeber nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).

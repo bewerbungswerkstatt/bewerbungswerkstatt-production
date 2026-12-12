@@ -24,6 +24,7 @@ import { Route as EnSwissCvWritingRouteImport } from './routes/en.swiss-cv-writi
 import { Route as EnSwissJobMarketRouteImport } from './routes/en.swiss-job-market'
 import { Route as RatgeberIndexRouteImport } from './routes/ratgeber.index'
 import { Route as RatgeberArbeitszeugnisSchweizRouteImport } from './routes/ratgeber.arbeitszeugnis-schweiz'
+import { Route as RatgeberAtsLebenslaufSchweizRouteImport } from './routes/ratgeber.ats-lebenslauf-schweiz'
 import { Route as RatgeberBewerbenInDerSchweizRouteImport } from './routes/ratgeber.bewerben-in-der-schweiz'
 import { Route as RatgeberBewerbenInDerSchweizAusDeutschlandRouteImport } from './routes/ratgeber.bewerben-in-der-schweiz-aus-deutschland'
 import { Route as RatgeberLebenslaufFehlerSchweizRouteImport } from './routes/ratgeber.lebenslauf-fehler-schweiz'
@@ -31,6 +32,7 @@ import { Route as RatgeberMotivationsschreibenSchweizRouteImport } from './route
 import { Route as EnGuideIndexRouteImport } from './routes/en.guide.index'
 import { Route as EnGuideApplyingForJobsInSwitzerlandRouteImport } from './routes/en.guide.applying-for-jobs-in-switzerland'
 import { Route as EnGuideApplyingToSwitzerlandFromAbroadRouteImport } from './routes/en.guide.applying-to-switzerland-from-abroad'
+import { Route as EnGuideAtsCvSwitzerlandRouteImport } from './routes/en.guide.ats-cv-switzerland'
 import { Route as EnGuideCoverLetterSwitzerlandRouteImport } from './routes/en.guide.cover-letter-switzerland'
 import { Route as EnGuideSwissReferenceLetterRouteImport } from './routes/en.guide.swiss-reference-letter'
 
@@ -115,6 +117,12 @@ const RatgeberArbeitszeugnisSchweizRoute =
     path: '/ratgeber/arbeitszeugnis-schweiz',
     getParentRoute: () => rootRouteImport,
   } as any)
+const RatgeberAtsLebenslaufSchweizRoute =
+  RatgeberAtsLebenslaufSchweizRouteImport.update({
+    id: '/ratgeber/ats-lebenslauf-schweiz',
+    path: '/ratgeber/ats-lebenslauf-schweiz',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const RatgeberBewerbenInDerSchweizRoute =
   RatgeberBewerbenInDerSchweizRouteImport.update({
     id: '/ratgeber/bewerben-in-der-schweiz',
@@ -156,6 +164,11 @@ const EnGuideApplyingToSwitzerlandFromAbroadRoute =
     path: '/en/guide/applying-to-switzerland-from-abroad',
     getParentRoute: () => rootRouteImport,
   } as any)
+const EnGuideAtsCvSwitzerlandRoute = EnGuideAtsCvSwitzerlandRouteImport.update({
+  id: '/en/guide/ats-cv-switzerland',
+  path: '/en/guide/ats-cv-switzerland',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EnGuideCoverLetterSwitzerlandRoute =
   EnGuideCoverLetterSwitzerlandRouteImport.update({
     id: '/en/guide/cover-letter-switzerland',
@@ -183,6 +196,7 @@ export interface FileRoutesByFullPath {
   '/en/swiss-cv-writing': typeof EnSwissCvWritingRoute
   '/en/swiss-job-market': typeof EnSwissJobMarketRoute
   '/ratgeber/arbeitszeugnis-schweiz': typeof RatgeberArbeitszeugnisSchweizRoute
+  '/ratgeber/ats-lebenslauf-schweiz': typeof RatgeberAtsLebenslaufSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
@@ -191,6 +205,7 @@ export interface FileRoutesByFullPath {
   '/ratgeber/': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
+  '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide/': typeof EnGuideIndexRoute
@@ -209,6 +224,7 @@ export interface FileRoutesByTo {
   '/en/swiss-cv-writing': typeof EnSwissCvWritingRoute
   '/en/swiss-job-market': typeof EnSwissJobMarketRoute
   '/ratgeber/arbeitszeugnis-schweiz': typeof RatgeberArbeitszeugnisSchweizRoute
+  '/ratgeber/ats-lebenslauf-schweiz': typeof RatgeberAtsLebenslaufSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
@@ -217,6 +233,7 @@ export interface FileRoutesByTo {
   '/ratgeber': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
+  '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide': typeof EnGuideIndexRoute
@@ -236,6 +253,7 @@ export interface FileRoutesById {
   '/en/swiss-cv-writing': typeof EnSwissCvWritingRoute
   '/en/swiss-job-market': typeof EnSwissJobMarketRoute
   '/ratgeber/arbeitszeugnis-schweiz': typeof RatgeberArbeitszeugnisSchweizRoute
+  '/ratgeber/ats-lebenslauf-schweiz': typeof RatgeberAtsLebenslaufSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
@@ -244,6 +262,7 @@ export interface FileRoutesById {
   '/ratgeber/': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
+  '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide/': typeof EnGuideIndexRoute
@@ -264,6 +283,7 @@ export interface FileRouteTypes {
     | '/en/swiss-cv-writing'
     | '/en/swiss-job-market'
     | '/ratgeber/arbeitszeugnis-schweiz'
+    | '/ratgeber/ats-lebenslauf-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
     | '/ratgeber/lebenslauf-fehler-schweiz'
@@ -272,6 +292,7 @@ export interface FileRouteTypes {
     | '/ratgeber/'
     | '/en/guide/applying-for-jobs-in-switzerland'
     | '/en/guide/applying-to-switzerland-from-abroad'
+    | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide/'
@@ -290,6 +311,7 @@ export interface FileRouteTypes {
     | '/en/swiss-cv-writing'
     | '/en/swiss-job-market'
     | '/ratgeber/arbeitszeugnis-schweiz'
+    | '/ratgeber/ats-lebenslauf-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
     | '/ratgeber/lebenslauf-fehler-schweiz'
@@ -298,6 +320,7 @@ export interface FileRouteTypes {
     | '/ratgeber'
     | '/en/guide/applying-for-jobs-in-switzerland'
     | '/en/guide/applying-to-switzerland-from-abroad'
+    | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide'
@@ -316,6 +339,7 @@ export interface FileRouteTypes {
     | '/en/swiss-cv-writing'
     | '/en/swiss-job-market'
     | '/ratgeber/arbeitszeugnis-schweiz'
+    | '/ratgeber/ats-lebenslauf-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
     | '/ratgeber/lebenslauf-fehler-schweiz'
@@ -324,6 +348,7 @@ export interface FileRouteTypes {
     | '/ratgeber/'
     | '/en/guide/applying-for-jobs-in-switzerland'
     | '/en/guide/applying-to-switzerland-from-abroad'
+    | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide/'
@@ -343,6 +368,7 @@ export interface RootRouteChildren {
   EnSwissCvWritingRoute: typeof EnSwissCvWritingRoute
   EnSwissJobMarketRoute: typeof EnSwissJobMarketRoute
   RatgeberArbeitszeugnisSchweizRoute: typeof RatgeberArbeitszeugnisSchweizRoute
+  RatgeberAtsLebenslaufSchweizRoute: typeof RatgeberAtsLebenslaufSchweizRoute
   RatgeberBewerbenInDerSchweizRoute: typeof RatgeberBewerbenInDerSchweizRoute
   RatgeberBewerbenInDerSchweizAusDeutschlandRoute: typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
   RatgeberLebenslaufFehlerSchweizRoute: typeof RatgeberLebenslaufFehlerSchweizRoute
@@ -351,6 +377,7 @@ export interface RootRouteChildren {
   RatgeberIndexRoute: typeof RatgeberIndexRoute
   EnGuideApplyingForJobsInSwitzerlandRoute: typeof EnGuideApplyingForJobsInSwitzerlandRoute
   EnGuideApplyingToSwitzerlandFromAbroadRoute: typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
+  EnGuideAtsCvSwitzerlandRoute: typeof EnGuideAtsCvSwitzerlandRoute
   EnGuideCoverLetterSwitzerlandRoute: typeof EnGuideCoverLetterSwitzerlandRoute
   EnGuideSwissReferenceLetterRoute: typeof EnGuideSwissReferenceLetterRoute
   EnGuideIndexRoute: typeof EnGuideIndexRoute
@@ -463,6 +490,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RatgeberArbeitszeugnisSchweizRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ratgeber/ats-lebenslauf-schweiz': {
+      id: '/ratgeber/ats-lebenslauf-schweiz'
+      path: '/ratgeber/ats-lebenslauf-schweiz'
+      fullPath: '/ratgeber/ats-lebenslauf-schweiz'
+      preLoaderRoute: typeof RatgeberAtsLebenslaufSchweizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ratgeber/bewerben-in-der-schweiz': {
       id: '/ratgeber/bewerben-in-der-schweiz'
       path: '/ratgeber/bewerben-in-der-schweiz'
@@ -512,6 +546,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnGuideApplyingToSwitzerlandFromAbroadRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/en/guide/ats-cv-switzerland': {
+      id: '/en/guide/ats-cv-switzerland'
+      path: '/en/guide/ats-cv-switzerland'
+      fullPath: '/en/guide/ats-cv-switzerland'
+      preLoaderRoute: typeof EnGuideAtsCvSwitzerlandRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/guide/cover-letter-switzerland': {
       id: '/en/guide/cover-letter-switzerland'
       path: '/en/guide/cover-letter-switzerland'
@@ -544,6 +585,7 @@ const rootRouteChildren: RootRouteChildren = {
   EnSwissCvWritingRoute: EnSwissCvWritingRoute,
   EnSwissJobMarketRoute: EnSwissJobMarketRoute,
   RatgeberArbeitszeugnisSchweizRoute: RatgeberArbeitszeugnisSchweizRoute,
+  RatgeberAtsLebenslaufSchweizRoute: RatgeberAtsLebenslaufSchweizRoute,
   RatgeberBewerbenInDerSchweizRoute: RatgeberBewerbenInDerSchweizRoute,
   RatgeberBewerbenInDerSchweizAusDeutschlandRoute:
     RatgeberBewerbenInDerSchweizAusDeutschlandRoute,
@@ -556,6 +598,7 @@ const rootRouteChildren: RootRouteChildren = {
     EnGuideApplyingForJobsInSwitzerlandRoute,
   EnGuideApplyingToSwitzerlandFromAbroadRoute:
     EnGuideApplyingToSwitzerlandFromAbroadRoute,
+  EnGuideAtsCvSwitzerlandRoute: EnGuideAtsCvSwitzerlandRoute,
   EnGuideCoverLetterSwitzerlandRoute: EnGuideCoverLetterSwitzerlandRoute,
   EnGuideSwissReferenceLetterRoute: EnGuideSwissReferenceLetterRoute,
   EnGuideIndexRoute: EnGuideIndexRoute,

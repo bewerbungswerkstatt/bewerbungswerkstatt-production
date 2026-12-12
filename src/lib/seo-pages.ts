@@ -46,7 +46,7 @@ export const seoPages = {
     sections: [
       {
         heading: "Was ein guter Schweizer Lebenslauf braucht",
-        links: [{"before": "Welche Unterlagen dazugehören, zeigt unser ", "text": "Ratgeber zum Bewerben in der Schweiz", "to": "/ratgeber/bewerben-in-der-schweiz", "after": "."}, {"before": "Die häufigsten Schwachstellen zeigt unser Ratgeber zu den ", "text": "7 typischen Fehlern im Schweizer Lebenslauf", "to": "/ratgeber/lebenslauf-fehler-schweiz", "after": "."}],
+        links: [{"before": "Hinweise zur technischen Lesbarkeit finden Sie im ", "text": "Ratgeber zu ATS und KI im Bewerbungsprozess", "to": "/ratgeber/ats-lebenslauf-schweiz", "after": "."}, {"before": "Welche Unterlagen dazugehören, zeigt unser ", "text": "Ratgeber zum Bewerben in der Schweiz", "to": "/ratgeber/bewerben-in-der-schweiz", "after": "."}, {"before": "Die häufigsten Schwachstellen zeigt unser Ratgeber zu den ", "text": "7 typischen Fehlern im Schweizer Lebenslauf", "to": "/ratgeber/lebenslauf-fehler-schweiz", "after": "."}],
         paragraphs: ["Ein Schweizer CV ist übersichtlich, vollständig und auf die Zielstelle ausgerichtet. Fliesstext wird selten gelesen – entscheidend sind klare Abschnitte und prägnante Stichworte."],
         list: [
           "Eine «Das bringe ich mit»-Übersicht mit Ihren wichtigsten Stärken",
@@ -189,7 +189,7 @@ export const seoPages = {
     sections: [
       {
         heading: "What a Swiss CV needs",
-        links: [{"before": "For the complete set of documents, read our ", "text": "guide to applying for jobs in Switzerland", "to": "/en/guide/applying-for-jobs-in-switzerland", "after": "."}],
+        links: [{"before": "For guidance on technical readability, see our ", "text": "guide to ATS and AI in Swiss job applications", "to": "/en/guide/ats-cv-switzerland", "after": "."}, {"before": "For the complete set of documents, read our ", "text": "guide to applying for jobs in Switzerland", "to": "/en/guide/applying-for-jobs-in-switzerland", "after": "."}],
         paragraphs: ["A Swiss CV is clear, complete and focused on the target role. Long paragraphs are rarely read – clear sections and concise bullet points are what count."],
         list: ["A “what I bring” summary of your key strengths", "Complete work experience in reverse chronological order", "Education, further training and language skills with levels", "A professional photo facing towards the text", "Your residence or work permit status, if you are moving from abroad"],
       },
@@ -763,6 +763,493 @@ export const seoPages = {
     sections: [{"heading": "1. Start with an Introduction That Captures Attention", "paragraphs": ["The opening sentence should immediately give the reader a reason to continue reading.", "Avoid generic introductions that simply state you are applying for the advertised position. The recruiter already knows that.", "Instead, use the opening to highlight your motivation or a particularly relevant aspect of your professional background.", "Consider what interests you about the position and what makes your experience relevant to the employer.", "A good introduction should create interest while remaining credible and professional.", "There is no need for exaggerated enthusiasm or unnecessarily creative language."]}, {"heading": "2. Do Not Simply Repeat Your CV", "paragraphs": ["One common weakness of cover letters is that they mainly summarise the applicant’s professional history.", "That is already the purpose of the CV.", "Your cover letter should complement your CV by explaining why your previous experience is relevant to the position you are applying for.", "Focus on the qualifications and professional experiences that directly relate to the job requirements.", "Not every previous responsibility needs to be mentioned.", "What matters is that the reader understands why your background makes you a suitable candidate."], "links": [{"before": "For help presenting your experience clearly, explore our ", "text": "Swiss CV writing service", "to": "/en/swiss-cv-writing", "after": "."}]}, {"heading": "3. Make a Clear Connection to the Position", "paragraphs": ["A good cover letter should demonstrate that you have carefully considered the advertised position.", "Read the job description and identify the responsibilities and qualifications that are particularly important.", "Then consider which of your existing skills and experiences relate to these requirements.", "The aim is not to repeat the entire job advertisement.", "Instead, highlight the qualifications you genuinely possess and explain their relevance to the position.", "A cover letter tailored to a specific role is generally more informative than a standard text that could be sent to numerous employers."]}, {"heading": "4. Make Your Strengths Understandable", "paragraphs": ["Teamwork, reliability, flexibility and motivation are frequently mentioned in job applications.", "However, simply listing positive characteristics tells the reader relatively little about how someone actually works.", "Consider which personal and professional strengths are particularly relevant to the position.", "Think about how these strengths have been reflected in your previous professional experience.", "You do not need to present yourself as more experienced or qualified than you really are.", "An effective cover letter should provide a credible and individual impression of your abilities rather than rely on an extensive list of positive characteristics."]}, {"heading": "5. Avoid Generic AI-Generated Language", "paragraphs": ["Artificial intelligence can be helpful when preparing a cover letter.", "AI tools can support the writing process by organising ideas, improving clarity or identifying language errors.", "However, using AI-generated text without carefully reviewing it can result in a cover letter that feels generic or impersonal.", "Overly enthusiastic statements, exaggerated descriptions and complicated language often reveal little about the applicant’s actual experience.", "Make sure that the wording reflects your professional background and that you feel comfortable with the way you are presenting yourself.", "Your cover letter should sound professional while maintaining your personal voice."]}, {"heading": "6. Keep the Structure Clear and Easy to Read", "paragraphs": ["A cover letter should be well organised and easy to follow.", "As a general guideline, one A4 page is sufficient for most applications. If an employer uses an online application form, follow the instructions provided.", "A clear structure typically includes:", "Use clearly separated paragraphs and avoid unnecessary repetition.", "Long, complicated sentences can make a cover letter difficult to read.", "A well-structured document helps the reader identify the most relevant information without unnecessary effort."], "list": ["An introduction that establishes a relevant connection to the position", "Your most important professional qualifications", "The connection between your experience and the job requirements", "A short, professional conclusion"]}, {"heading": "7. End Your Cover Letter Confidently and Professionally", "paragraphs": ["The final paragraph deserves just as much attention as the introduction.", "Avoid ending your letter in an overly apologetic or uncertain tone.", "You have presented your experience, qualifications and motivation. The conclusion should reinforce this professional impression.", "Express your interest in discussing the opportunity further without excessive gratitude or exaggerated statements.", "A short, polite conclusion is sufficient.", "When applying to a Swiss company, pay attention to the language and conventions of the job advertisement. English-language applications should use an appropriate English closing."]}, {"heading": "Checklist: Is Your Cover Letter Effective?", "paragraphs": ["Before submitting your application, ask yourself:"], "checklist": ["Does my introduction create interest without relying on generic phrases?", "Is it clear why I am interested in this position?", "Does my cover letter complement rather than repeat my CV?", "Are my most relevant skills and experiences clearly presented?", "Have I established a meaningful connection to the job requirements?", "Does the text sound personal and authentic?", "Is the document clearly structured and easy to read?", "Have I checked all details, spelling and formatting?"]}, {"heading": "Conclusion: A Good Cover Letter Should Reflect Who You Are", "paragraphs": ["An effective cover letter does not need to sound extraordinary.", "What matters is that your motivation is understandable and your professional experience is meaningfully connected to the position.", "Avoid unnecessary clichés, exaggerated descriptions and generic wording.", "A personal, clearly structured letter often communicates more effectively than an unnecessarily complicated one."]}, {"heading": "Professional Support with Your Swiss Cover Letter", "paragraphs": ["Are you unsure whether your cover letter presents your strengths clearly or addresses the requirements of the position?", "At Bewerbungswerkstatt, we help job seekers review, improve and prepare individual cover letters tailored to positions in Switzerland.", "Our approach focuses on your actual experience, professional goals and the requirements of your desired role."], "links": [{"before": "", "text": "Learn more about our cover letter service in Switzerland", "to": "/en/cover-letter-switzerland", "after": "."}]}, {"heading": "Sources and Further Reading", "paragraphs": [], "sources": [{"label": "arbeit.swiss – Official Swiss Job Application Guidance", "href": "https://www.arbeit.swiss/de/stellensuchende/bewerbungstipps"}, {"label": "University of Zurich – Cover Letter Guidance", "href": "https://www.careerservices.uzh.ch/de/ratgeber/bewerbung.html"}, {"label": "ZHAW – Motivation Letter Guidance", "href": "https://www.zhaw.ch/de/studium/nach-dem-studium/career-services/bewerbungsunterlagen"}, {"label": "Bewerbungswerkstatt – Applying for Jobs in Switzerland", "href": "/en/guide/applying-for-jobs-in-switzerland"}]}],
     faq: [{"q": "How long should a cover letter be in Switzerland?", "a": "One A4 page is generally a useful guideline. The most important factor is presenting your motivation and relevant qualifications clearly and concisely."}, {"q": "Do I need a new cover letter for every application?", "a": "You can reuse an existing structure, but your motivation and the connection to the position should be adapted to each application."}, {"q": "Is a cover letter mandatory in Switzerland?", "a": "Not for every application. Whether a cover letter is required depends on the employer and the application process. Always follow the instructions in the job advertisement."}, {"q": "Can I use ChatGPT to write my cover letter?", "a": "AI can help you structure, edit and review your text. However, the final letter should accurately reflect your experience and avoid generic or exaggerated statements."}, {"q": "What is more important: the CV or the cover letter?", "a": "Both documents serve different purposes. Your CV provides an overview of your professional experience and qualifications. The cover letter explains your motivation and connects your background to the position."}],
     ctaTitle: "Would you like professional feedback on your cover letter?",
+    ctaText: `First contact is free and non-binding; the separate analysis meeting costs CHF ${consultationPrices.analysis} including VAT.`,
+  }),
+  atsDe: de({
+    "path": "/ratgeber/ats-lebenslauf-schweiz",
+      "alternate": "/en/guide/ats-cv-switzerland",
+      "navLabel": "Ratgeber: ATS und KI",
+      "type": "article",
+      "title": "ATS und KI im Bewerbungsprozess: Worauf es beim Lebenslauf wirklich ankommt | Bewerbungswerkstatt",
+      "description": "ATS-Lebenslauf Schweiz: Wie Bewerbungssoftware und KI funktionieren und worauf es bei Layout, Keywords und Dateiformaten ankommt – mit Checkliste und FAQ.",
+      "eyebrow": "Ratgeber / Lebenslauf & KI",
+      "h1": "ATS und KI im Bewerbungsprozess: Worauf es beim Lebenslauf wirklich ankommt",
+      "intro": "Ein Lebenslauf soll übersichtlich, professionell und optisch ansprechend sein. Doch bei Online-Bewerbungen gibt es einen weiteren Punkt, der zunehmend Aufmerksamkeit verdient: die technische Lesbarkeit. Viele Unternehmen nutzen Bewerbermanagementsysteme, um eingehende Bewerbungen zu erfassen und zu verwalten. Einige dieser Systeme können Informationen aus Lebensläufen automatisch auslesen, nach bestimmten Kriterien suchen oder mithilfe künstlicher Intelligenz mit Stellenanforderungen vergleichen. Das bedeutet allerdings nicht, dass jede Bewerbung automatisch von einer KI beurteilt oder aussortiert wird. Was steckt hinter diesen Systemen? Welche Rolle spielen Design und Formulierungen? Und wie lässt sich ein Lebenslauf gestalten, der sowohl Menschen als auch Bewerbungssoftware überzeugt?",
+      "dates": {
+        "published": "2026-12-12",
+        "modified": "2026-12-12"
+      },
+      "sections": [
+        {
+          "heading": "1. Was ist ein ATS und wie funktioniert es?",
+          "paragraphs": [
+            "ATS steht für Applicant Tracking System. Dabei handelt es sich um eine Software, mit der Unternehmen Bewerbungen erfassen, organisieren und während des Rekrutierungsprozesses verwalten.",
+            "Je nach System stehen unterschiedliche Funktionen zur Verfügung.",
+            "Eine davon ist das sogenannte CV-Parsing. Dabei versucht die Software, Informationen aus einem Lebenslauf automatisch zu erkennen und bestimmten Feldern zuzuordnen.",
+            "Dazu können beispielsweise persönliche Kontaktdaten, berufliche Stationen, Ausbildungsabschlüsse und Fachkenntnisse gehören.",
+            "Andere Funktionen ermöglichen es Personalverantwortlichen, Bewerbungen nach bestimmten Kriterien zu durchsuchen oder miteinander zu vergleichen.",
+            "Ein ATS ist jedoch nicht automatisch ein KI-System. Und nicht jede eingesetzte Software bewertet die Eignung einer Person selbstständig.",
+            "Welche Funktionen ein Unternehmen verwendet, hängt vom jeweiligen System und dessen Konfiguration ab."
+          ]
+        },
+        {
+          "heading": "2. Werden Bewerbungen automatisch von KI aussortiert?",
+          "paragraphs": [
+            "Diese Frage lässt sich nicht pauschal mit Ja oder Nein beantworten.",
+            "Einige moderne Bewerbermanagementsysteme verfügen über KI-Funktionen, die den Inhalt eines Lebenslaufs analysieren und mit den Anforderungen einer Stelle vergleichen.",
+            "Greenhouse bietet beispielsweise eine KI-gestützte Talent-Matching-Funktion. Diese kann Berufserfahrung, Fachkenntnisse und weitere Qualifikationen aus einem Lebenslauf berücksichtigen.",
+            "Gemäss der offiziellen Produktdokumentation trifft diese Funktion jedoch keine automatischen Zu- oder Absageentscheidungen.",
+            "Auch Workday bietet mit HiredScore eine Funktion, die Qualifikationen aus Bewerbungen mit Stellenanforderungen vergleicht und Personalverantwortlichen entsprechende Auswertungen bereitstellt.",
+            "Daneben gibt es Systeme, bei denen Bewerbungen aufgrund bestimmter Antworten in Online-Formularen automatisch ausgeschlossen werden können.",
+            "Entscheidend ist deshalb die Unterscheidung zwischen dem automatischen Auslesen eines Lebenslaufs, einer softwaregestützten Eignungsbewertung und einer tatsächlichen Bewerbungsentscheidung.",
+            "Nicht jeder dieser Schritte findet bei jedem Arbeitgeber statt."
+          ]
+        },
+        {
+          "heading": "3. Kann ein aufwendiges CV-Design problematisch sein?",
+          "paragraphs": [
+            "Ein modernes Design kann einen Lebenslauf optisch aufwerten und dafür sorgen, dass wichtige Informationen besser zur Geltung kommen.",
+            "Problematisch wird es, wenn die Gestaltung die Lesbarkeit beeinträchtigt.",
+            "Der ATS-Anbieter Greenhouse weist in seiner technischen Dokumentation ausdrücklich darauf hin, dass bestimmte Formatierungen das automatische Auslesen erschweren können.",
+            "Dazu gehören insbesondere:",
+            "Auch die Berufs-, Studien- und Laufbahnberatung des Kantons Bern empfiehlt für Online-Bewerbungen ein einfaches Layout ohne komplexe Grafiken.",
+            "Das bedeutet nicht, dass ein Lebenslauf auf Design verzichten muss.",
+            "Eine klare Typografie, dezente Farben, sinnvolle Abstände und ein einheitlicher Aufbau können einen professionellen Eindruck vermitteln, ohne die technische Lesbarkeit unnötig zu erschweren.",
+            "Wer auf eine möglichst robuste Darstellung Wert legt, ist mit einer klar strukturierten, einspaltigen Gestaltung gut beraten.",
+            "Mehrspaltige Lebensläufe funktionieren bei manchen Systemen ebenfalls. Eine einwandfreie Verarbeitung lässt sich jedoch nicht für jede Software garantieren."
+          ],
+          "list": [
+            "Komplexe Tabellen und mehrspaltige Layouts",
+            "Grafische Elemente, die wichtige Textinformationen enthalten",
+            "Textfelder mit persönlichen Angaben",
+            "Ungewöhnliche Anordnungen von Überschriften und Inhalten",
+            "Dokumente, die hauptsächlich aus Bildern bestehen"
+          ]
+        },
+        {
+          "heading": "4. Welche Rolle spielen Keywords im Lebenslauf?",
+          "paragraphs": [
+            "Neben dem Layout ist auch der tatsächliche Inhalt des Lebenslaufs wichtig.",
+            "Manche Bewerbermanagementsysteme ermöglichen es Personalverantwortlichen, gezielt nach Berufsbezeichnungen, Fachkenntnissen oder anderen Begriffen zu suchen.",
+            "Greenhouse dokumentiert beispielsweise eine Suchfunktion, bei der bestimmte Suchbegriffe exakt mit dem Bewerbungstext übereinstimmen müssen.",
+            "Andere Systeme können mithilfe von KI auch inhaltliche Zusammenhänge zwischen unterschiedlichen Begriffen erkennen.",
+            "Deshalb ist es sinnvoll, die eigene Berufserfahrung und die vorhandenen Fachkenntnisse möglichst klar und verständlich darzustellen.",
+            "Achten Sie insbesondere darauf, dass:",
+            "Verwenden Sie dabei die üblichen Fachbegriffe Ihrer Branche und berücksichtigen Sie die Sprache der Stellenausschreibung.",
+            "Es gibt allerdings keine allgemeingültige Liste von Wörtern, die in jedem Lebenslauf vorkommen müssen.",
+            "Auch das wiederholte Einfügen möglichst vieler Keywords macht einen Lebenslauf nicht automatisch besser.",
+            "Entscheidend ist, dass die genannten Kenntnisse tatsächlich vorhanden sind und sinnvoll in den beruflichen Werdegang eingeordnet werden."
+          ],
+          "list": [
+            "Ihre beruflichen Funktionen nachvollziehbar bezeichnet sind.",
+            "Relevante Fachkenntnisse ausdrücklich erkennbar werden.",
+            "Tatsächlich beherrschte Programme und Technologien korrekt benannt sind.",
+            "Wichtige Ausbildungen und Zertifizierungen vollständig aufgeführt werden.",
+            "Ihre Erfahrungen einen Bezug zur gewünschten Stelle erkennen lassen."
+          ]
+        },
+        {
+          "heading": "5. Wie wichtig ist das Dateiformat?",
+          "paragraphs": [
+            "Bei Online-Bewerbungen spielt auch das verwendete Dateiformat eine Rolle.",
+            "Viele Unternehmen verlangen Lebensläufe als PDF. Andere akzeptieren oder bevorzugen Word-Dokumente.",
+            "Das Bewerbermanagementsystem Greenhouse unterstützt beispielsweise sowohl PDF als auch DOCX und weitere Textformate.",
+            "Wichtiger als die alleinige Wahl des Formats ist, dass der enthaltene Text technisch verarbeitet werden kann.",
+            "Ein Lebenslauf, der lediglich als Bild gespeichert wurde, kann beim automatischen Auslesen Schwierigkeiten verursachen.",
+            "Achten Sie deshalb darauf, dass der Text Ihres Dokuments tatsächlich auswählbar und kopierbar bleibt.",
+            "Bevor Sie Ihre Bewerbung versenden, sollten Sie zudem überprüfen, ob beim PDF-Export sämtliche Informationen vollständig erhalten bleiben und die Reihenfolge der Inhalte nachvollziehbar ist.",
+            "Eine solche Kontrolle kann technische Probleme sichtbar machen. Sie ersetzt jedoch keinen Test mit der tatsächlich eingesetzten Bewerbungssoftware.",
+            "Massgebend bleiben immer die Dateivorgaben des jeweiligen Arbeitgebers."
+          ]
+        },
+        {
+          "heading": "6. Muss auch das Motivationsschreiben für KI optimiert werden?",
+          "paragraphs": [
+            "Beim Motivationsschreiben steht weiterhin die persönliche und fachliche Motivation für eine Stelle im Vordergrund.",
+            "Es sollte verständlich erklären, weshalb Sie sich für die Position interessieren und welche Erfahrungen Sie dafür mitbringen.",
+            "Ob und wie ein Motivationsschreiben von Bewerbungssoftware analysiert wird, hängt vom jeweiligen System ab.",
+            "Bei manchen KI-Matching-Funktionen stehen vor allem die Informationen aus dem Lebenslauf im Mittelpunkt.",
+            "Deshalb sollten wichtige Qualifikationen nicht ausschliesslich im Motivationsschreiben erwähnt werden.",
+            "Achten Sie auch hier auf eine klare Struktur, ein gut lesbares Dateiformat und einen nachvollziehbaren Bezug zur Stellenausschreibung.",
+            "Ein Motivationsschreiben muss nicht für einen Algorithmus formuliert werden. Es sollte vor allem persönlich, glaubwürdig und verständlich bleiben."
+          ],
+          "links": [
+            {
+              "before": "Weitere Hinweise finden Sie in unserem ",
+              "text": "Ratgeber zum Motivationsschreiben",
+              "to": "/ratgeber/motivationsschreiben-schweiz",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "heading": "7. Was bedeutet das für Bewerbungen in der Schweiz?",
+          "paragraphs": [
+            "Die grundlegenden Empfehlungen zur technischen Lesbarkeit gelten auch für Bewerbungen in der Schweiz.",
+            "Gleichzeitig sollten Sie die hiesigen Bewerbungsgewohnheiten berücksichtigen.",
+            "Dazu gehören eine übersichtliche Darstellung des beruflichen Werdegangs, nachvollziehbare Zeitangaben und eine verständliche Beschreibung der bisherigen Tätigkeiten.",
+            "Auch die verwendete Sprache sollte zur ausgeschriebenen Stelle passen.",
+            "Bei Bewerbungen in der Deutschschweiz empfiehlt sich die Schweizer Rechtschreibung mit «ss» anstelle von «ß».",
+            "Die ZHAW weist ausserdem darauf hin, dass KI-generierte Texte nicht ungeprüft übernommen werden sollten. Gerade übertriebene oder stark standardisierte Formulierungen können unpersönlich wirken.",
+            "Ein technisch gut lesbarer CV sollte deshalb weiterhin individuell auf den beruflichen Werdegang und die angestrebte Position abgestimmt sein.",
+            "Technische Optimierung und authentische Darstellung schliessen sich nicht aus."
+          ]
+        },
+        {
+          "heading": "Checkliste: Ist Ihr Lebenslauf gut lesbar?",
+          "paragraphs": [
+            "Bevor Sie Ihren Lebenslauf für eine Online-Bewerbung verwenden, sollten Sie folgende Punkte überprüfen:"
+          ],
+          "checklist": [
+            "Ist mein Lebenslauf übersichtlich und klar strukturiert?",
+            "Sind alle wichtigen Angaben als normaler Text vorhanden?",
+            "Vermeide ich unnötig komplexe Tabellen und grafische Elemente?",
+            "Bleiben beim PDF-Export alle Informationen erhalten?",
+            "Lassen sich die Inhalte im PDF markieren und kopieren?",
+            "Sind meine beruflichen Funktionen und Fachkenntnisse eindeutig erkennbar?",
+            "Berücksichtigt mein CV die wichtigsten Anforderungen der gewünschten Stelle?",
+            "Habe ich die Vorgaben des Bewerbungsportals überprüft?"
+          ]
+        },
+        {
+          "heading": "Fazit: Ein guter Lebenslauf sollte Menschen und Software überzeugen",
+          "paragraphs": [
+            "Ein professioneller Lebenslauf muss nicht zwischen einer ansprechenden Gestaltung und technischer Lesbarkeit wählen.",
+            "Entscheidend ist, dass der Inhalt verständlich, klar strukturiert und individuell auf die angestrebte Stelle ausgerichtet ist.",
+            "Ein aufwendiges Design allein macht einen CV nicht besser. Genauso wenig garantiert eine hohe Keyword-Dichte eine erfolgreiche Bewerbung.",
+            "Am wichtigsten bleibt, dass Ihre tatsächlichen Erfahrungen und Qualifikationen erkennbar sind."
+          ]
+        },
+        {
+          "heading": "Ihren Lebenslauf professionell überprüfen lassen",
+          "paragraphs": [
+            "Sie möchten Ihren Lebenslauf modern gestalten und gleichzeitig auf eine übersichtliche, technisch gut lesbare Struktur achten?",
+            "Die Bewerbungswerkstatt unterstützt Sie dabei, Ihre beruflichen Erfahrungen und Fachkenntnisse verständlich, individuell und professionell darzustellen."
+          ],
+          "links": [
+            {
+              "before": "",
+              "text": "Mehr zur persönlichen Lebenslauf-Beratung erfahren",
+              "to": "/lebenslauf-schreiben-lassen",
+              "after": "."
+            },
+            {
+              "before": "Weitere Hinweise finden Sie in unserem ",
+              "text": "Ratgeber über die sieben typischen Lebenslauf-Fehler",
+              "to": "/ratgeber/lebenslauf-fehler-schweiz",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "heading": "Quellen und weiterführende Informationen",
+          "paragraphs": [
+            "Die technischen Aussagen dieses Artikels basieren insbesondere auf folgenden Originalquellen:",
+            "Recherche- und Quellenstand: Dezember 2026. Die beschriebenen Softwarefunktionen können je nach Produktversion und Konfiguration variieren."
+          ],
+          "sources": [
+            {
+              "label": "Greenhouse – Unsuccessful Resume Parse",
+              "href": "https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse"
+            },
+            {
+              "label": "Greenhouse – Talent Filtering",
+              "href": "https://support.greenhouse.io/hc/en-us/articles/27104809835291-Talent-Filtering"
+            },
+            {
+              "label": "Greenhouse – Talent Matching, Data Processing FAQ",
+              "href": "https://support.greenhouse.io/hc/en-us/articles/41131616864283-Talent-Matching-Data-Processing-FAQ"
+            },
+            {
+              "label": "Workday – HiredScore Fit & Gap",
+              "href": "https://doc.workday.com/hiredscore/en-us/workday-hiredscore/recruiter-productivity-/concept--fit---gap.html"
+            },
+            {
+              "label": "Workable – Automatische Ausschlussfragen im Bewerbungsformular",
+              "href": "https://help.workable.com/hc/en-us/articles/115012238688-Auto-disqualify-candidates-using-application-form-questions"
+            },
+            {
+              "label": "Kanton Bern – Bewerbung",
+              "href": "https://www.bst.bkd.be.ch/de/start/themen/berufseinstieg-laufbahn/berufseinstieg/bewerbung.html"
+            },
+            {
+              "label": "ZHAW – KI und dein CV",
+              "href": "https://career.sml.zhaw.ch/de/fuer-studierende/tipps-tools/cv-und-motivationsschreiben/ki-und-dein-cv/"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Was bedeutet ATS-optimierter Lebenslauf?",
+          "a": "Damit ist ein Lebenslauf gemeint, dessen Struktur und Inhalte so gestaltet sind, dass Bewerbermanagementsysteme die Informationen möglichst zuverlässig verarbeiten können. Eine einheitliche technische Zertifizierung für sämtliche ATS-Systeme gibt es nicht."
+        },
+        {
+          "q": "Wird ein Lebenslauf mit zwei Spalten automatisch aussortiert?",
+          "a": "Nein, das lässt sich nicht allgemein behaupten. Mehrspaltige Layouts können bei bestimmten Systemen Schwierigkeiten beim Auslesen verursachen. Daraus folgt jedoch nicht automatisch eine Ablehnung."
+        },
+        {
+          "q": "Ist ein PDF oder ein Word-Dokument besser?",
+          "a": "Beide Formate können geeignet sein. Wichtig sind die Vorgaben des Arbeitgebers und eine technisch gut lesbare Dokumentstruktur."
+        },
+        {
+          "q": "Muss ich Keywords aus dem Stelleninserat übernehmen?",
+          "a": "Relevante Fachbegriffe sollten in Ihrem Lebenslauf erkennbar sein, sofern Sie die entsprechenden Qualifikationen tatsächlich mitbringen. Eine möglichst häufige Wiederholung von Schlüsselwörtern ist dagegen nicht sinnvoll."
+        },
+        {
+          "q": "Kann KI erkennen, ob ich für eine Stelle geeignet bin?",
+          "a": "Bestimmte KI-Systeme können vorhandene Qualifikationen mit Stellenanforderungen vergleichen. Eine solche Auswertung ist jedoch nicht mit einer vollständigen Beurteilung Ihrer persönlichen oder beruflichen Eignung gleichzusetzen."
+        },
+        {
+          "q": "Kann ich garantieren, dass mein Lebenslauf von jedem ATS gelesen wird?",
+          "a": "Nein. Da sich Bewerbermanagementsysteme technisch unterscheiden, gibt es keine allgemein gültige Garantie. Eine klare Struktur und gut verarbeitbare Textinhalte können die Voraussetzungen für eine zuverlässige Erkennung verbessern."
+        }
+      ],
+      "ctaTitle": "Sie möchten Ihren Lebenslauf professionell prüfen lassen?",
+    ctaText: `Der Erstkontakt ist kostenlos und unverbindlich; das separate Analysegespräch kostet CHF ${consultationPrices.analysis} inkl. MWST.`,
+  }),
+  atsEn: en({
+    "path": "/en/guide/ats-cv-switzerland",
+      "alternate": "/ratgeber/ats-lebenslauf-schweiz",
+      "navLabel": "Guide: ATS and AI",
+      "type": "article",
+      "title": "ATS and AI in Swiss Job Applications: What Really Matters for Your CV | Bewerbungswerkstatt",
+      "description": "ATS-friendly CVs for Switzerland: learn how recruitment software and AI work, with practical guidance on layouts, keywords, file formats, a checklist and FAQs.",
+      "eyebrow": "Guides / CVs & AI",
+      "h1": "ATS and AI in Swiss Job Applications: What Really Matters for Your CV",
+      "intro": "A CV should be clear, professional and visually appealing. However, when applying for jobs online, another aspect is becoming increasingly important: technical readability. Many companies use applicant tracking systems (ATS) to collect and manage job applications. Some of these systems can automatically extract information from CVs, search for specific qualifications or use artificial intelligence to compare applicants' profiles with job requirements. However, this does not mean that every application is automatically evaluated or rejected by AI. How do these systems work? What role do CV design and wording play? And how can you prepare a CV that is easy for both recruiters and recruitment software to read?",
+      "dates": {
+        "published": "2026-12-12",
+        "modified": "2026-12-12"
+      },
+      "sections": [
+        {
+          "heading": "1. What Is an ATS and How Does It Work?",
+          "paragraphs": [
+            "ATS stands for Applicant Tracking System. It is software that companies use to collect, organise and manage applications throughout the recruitment process.",
+            "Different systems offer different features.",
+            "One of these is known as CV parsing. This is the process through which software attempts to identify information in a CV and assign it to structured fields.",
+            "This information may include contact details, employment history, educational qualifications and professional skills.",
+            "Other features allow recruiters to search applications for specific criteria or compare candidate profiles.",
+            "However, an ATS is not necessarily an AI system. Not every recruitment platform independently evaluates whether a candidate is suitable for a position.",
+            "The functions used depend on the software and how the employer has configured it."
+          ]
+        },
+        {
+          "heading": "2. Are Job Applications Automatically Rejected by AI?",
+          "paragraphs": [
+            "There is no simple yes-or-no answer to this question.",
+            "Some modern applicant tracking systems include AI-powered features that analyse CV content and compare qualifications with the requirements of a particular position.",
+            "Greenhouse, for instance, offers an AI-powered Talent Matching feature. It can consider professional experience, skills and other qualifications extracted from a CV.",
+            "According to its official product documentation, this feature does not automatically make decisions to accept or reject applicants.",
+            "Workday also offers a feature called HiredScore, which compares qualifications with job requirements and provides recruiters with information to support their assessment.",
+            "In addition, some recruitment systems allow employers to automatically reject applications based on specific answers provided in online application forms.",
+            "It is therefore important to distinguish between automatically extracting CV information, assessing qualifications with software and making an actual hiring decision.",
+            "Not all these steps are part of every employer's recruitment process."
+          ]
+        },
+        {
+          "heading": "3. Can a Complex CV Design Cause Problems?",
+          "paragraphs": [
+            "A modern design can make a CV more attractive and help important information stand out.",
+            "However, problems can arise when the layout affects readability.",
+            "The ATS provider Greenhouse explicitly states in its technical documentation that certain formatting choices can make automatic CV parsing more difficult.",
+            "These include:",
+            "The career guidance services of the Canton of Bern also recommend using a simple layout without complex graphics for online job applications.",
+            "This does not mean that you have to sacrifice good design.",
+            "Clear typography, subtle colours, appropriate spacing and a consistent structure can create a professional appearance without unnecessarily compromising technical readability.",
+            "If you want a particularly robust format, a clearly structured, single-column layout is generally a sensible choice.",
+            "Multi-column CVs may also work with certain systems. However, accurate processing cannot be guaranteed across every recruitment platform."
+          ],
+          "list": [
+            "Complex tables and multi-column layouts",
+            "Graphics containing important text information",
+            "Text boxes containing personal details",
+            "Unusual arrangements of headings and content",
+            "Documents consisting mainly of images"
+          ]
+        },
+        {
+          "heading": "4. How Important Are Keywords in a CV?",
+          "paragraphs": [
+            "Besides the layout, the actual content of your CV plays an important role.",
+            "Some applicant tracking systems allow recruiters to search specifically for job titles, professional skills or other terms.",
+            "For instance, Greenhouse documents a search feature where certain keywords must match the application text exactly.",
+            "Other systems can use AI to identify relationships between different terms and concepts.",
+            "It is therefore important to describe your professional experience and qualifications clearly.",
+            "Pay particular attention to whether:",
+            "Use commonly recognised terminology from your professional field and consider the language used in the job advertisement.",
+            "However, there is no universal list of keywords that every CV must contain.",
+            "Repeating as many keywords as possible does not automatically improve a CV.",
+            "What matters is that the qualifications you mention are genuine and presented in a meaningful professional context."
+          ],
+          "list": [
+            "Your previous job titles are clearly identified.",
+            "Relevant professional skills are explicitly mentioned.",
+            "Software applications and technologies you actually know are correctly named.",
+            "Important educational qualifications and certifications are included.",
+            "Your experience demonstrates a connection to the position you are applying for."
+          ]
+        },
+        {
+          "heading": "5. How Important Is the File Format?",
+          "paragraphs": [
+            "The file format can also affect how online applications are processed.",
+            "Many employers request CVs in PDF format. Others accept or prefer Word documents.",
+            "Greenhouse, for instance, supports PDF, DOCX and several other text-based formats.",
+            "More important than the format alone is whether the text within the document can be processed correctly.",
+            "A CV saved entirely as an image may cause difficulties during automatic parsing.",
+            "Make sure the text in your document can be selected and copied.",
+            "Before submitting your application, check that all information remains complete when exporting the CV to PDF and that the reading order is logical.",
+            "This type of check may reveal technical problems, but it cannot replace testing with the recruitment software actually used by an employer.",
+            "Always follow the file format requirements stated in the job advertisement or application portal."
+          ]
+        },
+        {
+          "heading": "6. Does Your Cover Letter Also Need to Be Optimised for AI?",
+          "paragraphs": [
+            "The main purpose of a cover letter remains to communicate your professional and personal motivation for applying to a particular position.",
+            "It should clearly explain why you are interested in the role and which relevant experiences you bring.",
+            "Whether and how recruitment software analyses cover letters depends on the system.",
+            "Some AI-powered matching features primarily focus on information extracted from CVs.",
+            "For this reason, important qualifications should not be mentioned exclusively in your cover letter.",
+            "Your cover letter should also have a clear structure, a readable file format and a meaningful connection to the job requirements.",
+            "There is no need to write your cover letter specifically for an algorithm. Above all, it should remain personal, credible and easy to understand."
+          ],
+          "links": [
+            {
+              "before": "Read more in our ",
+              "text": "Swiss cover letter guide",
+              "to": "/en/guide/cover-letter-switzerland",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "heading": "7. What Does This Mean for Job Applications in Switzerland?",
+          "paragraphs": [
+            "The general recommendations for technical readability also apply to job applications in Switzerland.",
+            "At the same time, you should consider local application conventions.",
+            "These include a clear presentation of your professional background, understandable employment dates and accurate descriptions of previous responsibilities.",
+            "The language of your application should also match the position.",
+            "When applying in German-speaking Switzerland, Swiss Standard German is generally appropriate, including the use of “ss” rather than the German “ß”.",
+            "The Zurich University of Applied Sciences (ZHAW) also advises applicants not to use AI-generated text without carefully reviewing it. Exaggerated or highly standardised wording can make an application appear impersonal.",
+            "A technically readable CV should therefore still be individually tailored to your professional background and the position you are applying for.",
+            "Technical optimisation and an authentic presentation of your experience are not mutually exclusive."
+          ]
+        },
+        {
+          "heading": "Checklist: Is Your CV Easy to Read?",
+          "paragraphs": [
+            "Before submitting your CV through an online application system, consider the following questions:"
+          ],
+          "checklist": [
+            "Is my CV clearly structured and easy to navigate?",
+            "Is all essential information presented as actual text?",
+            "Have I avoided unnecessarily complex tables and graphics?",
+            "Does all information remain intact when exporting the CV to PDF?",
+            "Can the text in my PDF be selected and copied?",
+            "Are my professional roles and qualifications clearly identifiable?",
+            "Does my CV reflect the most important requirements of the position?",
+            "Have I followed the instructions provided by the application portal?"
+          ]
+        },
+        {
+          "heading": "Conclusion: A Good CV Should Work for People and Software",
+          "paragraphs": [
+            "A professional CV does not have to choose between an attractive design and technical readability.",
+            "What matters is that the content is easy to understand, clearly structured and individually tailored to the position you are applying for.",
+            "A sophisticated design alone does not make a CV better. Equally, including a large number of keywords does not guarantee a successful application.",
+            "The most important thing is that your actual experience and qualifications are clearly recognisable."
+          ]
+        },
+        {
+          "heading": "Have Your CV Professionally Reviewed",
+          "paragraphs": [
+            "Would you like a modern, professional CV that also takes technical readability into account?",
+            "At Bewerbungswerkstatt, we help job seekers present their professional experience and qualifications clearly, individually and professionally.",
+            "We focus on your actual skills, career background and the requirements of the Swiss job market."
+          ],
+          "links": [
+            {
+              "before": "",
+              "text": "Learn more about our professional Swiss CV service",
+              "to": "/en/swiss-cv-writing",
+              "after": "."
+            },
+            {
+              "before": "For additional guidance, visit our ",
+              "text": "guide to applying for jobs in Switzerland",
+              "to": "/en/guide/applying-for-jobs-in-switzerland",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "heading": "Sources and Further Reading",
+          "paragraphs": [
+            "The technical information in this article is primarily based on the following official product documentation and Swiss career guidance resources:",
+            "Research and source reference date: December 2026. Software functions may vary depending on product versions and employer configurations."
+          ],
+          "sources": [
+            {
+              "label": "Greenhouse – Unsuccessful Resume Parse",
+              "href": "https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse"
+            },
+            {
+              "label": "Greenhouse – Talent Filtering",
+              "href": "https://support.greenhouse.io/hc/en-us/articles/27104809835291-Talent-Filtering"
+            },
+            {
+              "label": "Greenhouse – Talent Matching, Data Processing FAQ",
+              "href": "https://support.greenhouse.io/hc/en-us/articles/41131616864283-Talent-Matching-Data-Processing-FAQ"
+            },
+            {
+              "label": "Workday – HiredScore Fit & Gap",
+              "href": "https://doc.workday.com/hiredscore/en-us/workday-hiredscore/recruiter-productivity-/concept--fit---gap.html"
+            },
+            {
+              "label": "Workable – Automatic Candidate Disqualification",
+              "href": "https://help.workable.com/hc/en-us/articles/115012238688-Auto-disqualify-candidates-using-application-form-questions"
+            },
+            {
+              "label": "Canton of Bern – Job Application Guidance",
+              "href": "https://www.bst.bkd.be.ch/de/start/themen/berufseinstieg-laufbahn/berufseinstieg/bewerbung.html"
+            },
+            {
+              "label": "ZHAW – AI and Your CV",
+              "href": "https://career.sml.zhaw.ch/de/fuer-studierende/tipps-tools/cv-und-motivationsschreiben/ki-und-dein-cv/"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What Is an ATS-Friendly CV?",
+          "a": "An ATS-friendly CV is designed so that applicant tracking systems can process its structure and content as reliably as possible. There is no universal technical certification that guarantees compatibility with every ATS platform."
+        },
+        {
+          "q": "Will a Two-Column CV Be Automatically Rejected?",
+          "a": "No. Such a general claim would be incorrect. Multi-column layouts can cause parsing difficulties in certain systems, but this does not automatically lead to rejection."
+        },
+        {
+          "q": "Is PDF or Word Better for an ATS?",
+          "a": "Both formats can be suitable. The employer's requirements and the document's technical readability are more important than choosing one format in every situation."
+        },
+        {
+          "q": "Should I Include Keywords From the Job Advertisement?",
+          "a": "Relevant professional terms should be clearly identifiable in your CV, provided you genuinely have the corresponding qualifications. Repeating keywords excessively is not a useful strategy."
+        },
+        {
+          "q": "Can AI Determine Whether I Am Suitable for a Job?",
+          "a": "Certain AI systems can compare professional qualifications with job requirements. However, such an assessment is not equivalent to a complete evaluation of your professional and personal suitability."
+        },
+        {
+          "q": "Can I Guarantee That Every ATS Will Read My CV Correctly?",
+          "a": "No. Applicant tracking systems vary in their technical capabilities. A clear structure and properly formatted text can improve the chances of accurate processing, but no universal guarantee is possible."
+        }
+      ],
+      "ctaTitle": "Would you like professional feedback on your CV?",
     ctaText: `First contact is free and non-binding; the separate analysis meeting costs CHF ${consultationPrices.analysis} including VAT.`,
   }),
 } satisfies Record<string, SeoPage>;

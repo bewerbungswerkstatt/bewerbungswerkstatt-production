@@ -6,6 +6,7 @@ export const guidesContent = {
     title: "Ratgeber für Ihre Bewerbung in der Schweiz",
     intro: "Tipps zu Lebenslauf, Bewerbungsunterlagen und Stellensuche – für Schweizerinnen und Schweizer sowie Bewerbende aus dem Ausland.",
     cards: [
+      { page: seoPages.atsDe, category: "ATS & KI", title: "ATS und KI im Bewerbungsprozess", text: "Wie Bewerbungssoftware Ihren Lebenslauf liest – und worauf es bei Layout, Keywords und Dateiformat ankommt." },
       { page: seoPages.cvFehlerDe, category: "Lebenslauf", title: "Lebenslauf Schweiz: 7 typische Fehler", text: "Häufige Schwachstellen erkennen und Ihren Lebenslauf gezielt verbessern." },
       { page: seoPages.motivationDe, category: "Motivationsschreiben", title: "Motivationsschreiben Schweiz: Worauf es wirklich ankommt", text: "Einstieg, Struktur, Stärken und typische Fehler für ein überzeugendes Schreiben." },
       { page: seoPages.zeugnisDe, category: "Arbeitszeugnis", title: "Arbeitszeugnisse richtig einordnen", text: "Welche Zeugnisse ins Bewerbungsdossier gehören und worauf Sie achten sollten." },
@@ -17,6 +18,7 @@ export const guidesContent = {
     title: "Guides to applying for jobs in Switzerland",
     intro: "Practical advice on CVs, application documents and job searching – for Swiss applicants and people applying from abroad.",
     cards: [
+      { page: seoPages.atsEn, category: "ATS & AI", title: "ATS and AI in Swiss Job Applications", text: "How recruitment software reads your CV – and what matters for layouts, keywords and file formats." },
       { page: seoPages.motivationEn, category: "Cover letters", title: "Cover Letter in Switzerland: What Really Matters", text: "Introductions, structure, relevant strengths and common mistakes – with a practical checklist." },
       { page: seoPages.zeugnisEn, category: "Reference letters", title: "Understanding Swiss reference letters", text: "Which references belong in your application dossier and what to look out for." },
       { page: seoPages.guideEn, category: "Application dossier", title: "Applying for jobs in Switzerland", text: "Essential documents, Swiss spelling and additional details for international applicants." },
