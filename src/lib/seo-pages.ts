@@ -1,4 +1,6 @@
-import { consultationPrices, consultationTerms } from "@/lib/verified-facts";
+import { consultationPrices, consultationTerms, expertYears } from "@/lib/verified-facts";
+
+const years = expertYears();
 import type { LinkProps } from "@tanstack/react-router";
 import type { Lang } from "@/lib/home-content";
 
@@ -26,6 +28,8 @@ export type SeoPage = {
   type: "service" | "article";
   faq?: SeoFaq[];
   noEnAlternate?: boolean;
+  heroCta?: string;
+  ctaButton?: string;
   dates?: { published: string; modified: string };
 };
 
@@ -131,7 +135,7 @@ export const seoPages = {
       {
         heading: "Für wen wir arbeiten",
         links: [{"before": "Für den Wechsel aus dem Ausland helfen unsere ", "text": "Tipps zum Bewerben in der Schweiz", "to": "/ratgeber/bewerben-in-der-schweiz", "after": "."}],
-        paragraphs: ["Wir begleiten Professionals in Tech, Finance, Versicherungen und Back Office – vom Berufseinstieg bis zur erfahrenen Fachkraft. Audelia Babbev-Pittet hat über 5 Jahre Erfahrung in der Beratung von Stellensuchenden, Daniel Babbev ist Softwareingenieur mit über 10 Jahren Erfahrung."],
+        paragraphs: [`Wir begleiten Professionals in Tech, Finance, Versicherungen und Back Office – vom Berufseinstieg bis zur erfahrenen Fachkraft. Audelia Babbev-Pittet hat über ${years.audelia} Jahre Erfahrung in der Beratung von Stellensuchenden, Daniel Babbev ist Softwareingenieur mit über ${years.daniel} Jahren Erfahrung.`],
       },
       {
         heading: "Preise",
@@ -258,7 +262,7 @@ export const seoPages = {
       {
         heading: "Who we work with",
         links: [{"before": "For a move to Switzerland, start with our ", "text": "guide for international job applicants", "to": "/en/guide/applying-for-jobs-in-switzerland", "after": "."}],
-        paragraphs: ["We support professionals in tech, finance, insurance and back office. Audelia Babbev-Pittet has more than 5 years of experience advising job seekers; Daniel Babbev is a software engineer with more than 10 years of experience."],
+        paragraphs: [`We support professionals in tech, finance, insurance and back office. Audelia Babbev-Pittet has more than ${years.audelia} years of experience advising job seekers; Daniel Babbev is a software engineer with more than ${years.daniel} years of experience.`],
       },
       {
         heading: "Pricing",
@@ -1251,6 +1255,69 @@ export const seoPages = {
       ],
       "ctaTitle": "Would you like professional feedback on your CV?",
     ctaText: `First contact is free and non-binding; the separate analysis meeting costs CHF ${consultationPrices.analysis} including VAT.`,
+  }),
+  schoolDe: de({
+    path: "/bewerbungstraining-schulklassen",
+    alternate: "/bewerbungstraining-schulklassen",
+    noEnAlternate: true,
+    navLabel: "Bewerbungstraining für Schulklassen",
+    type: "service",
+    title: "Bewerbungstraining für Schulklassen | Oberstufe Schweiz",
+    description: "Bewerbungstraining für Oberstufenklassen: Lebenslauf, Motivationsschreiben und eigene Stärken für die Lehrstellensuche – individuell auf Ihre Klasse abgestimmt.",
+    eyebrow: "Für Schulen und Oberstufenklassen",
+    h1: "Bewerbungstraining für Schulklassen",
+    intro: "Der Einstieg in die Berufswelt beginnt oft mit der ersten Bewerbung. Ich unterstütze Schülerinnen und Schüler dabei, ihre Bewerbungsunterlagen zu erstellen, ihre Stärken zu erkennen und sich auf die Lehrstellensuche vorzubereiten. Mit praktischen Tipps, persönlicher Unterstützung und Erfahrungen aus der Bewerbungsberatung.",
+    heroCta: "Bewerbungstraining anfragen",
+    ctaButton: "Jetzt unverbindlich anfragen",
+    sections: [
+      {
+        heading: "Die erste Bewerbung ist nicht immer einfach",
+        paragraphs: [
+          "Für viele Jugendliche ist die Lehrstellensuche der erste Kontakt mit der Berufswelt.",
+          "Einen Lebenslauf erstellen, ein Motivationsschreiben verfassen und die eigenen Stärken beschreiben – das klingt zunächst einfach, ist für viele Schülerinnen und Schüler aber eine Herausforderung.",
+          "Oft fehlt nicht die Motivation, sondern die Erfahrung, wie man sich bei einem Unternehmen richtig präsentiert.",
+          "Genau hier möchte ich unterstützen.",
+          "Mir ist wichtig, den Jugendlichen verständlich zu vermitteln, worauf es bei einer Bewerbung ankommt und wie sie ihre persönlichen Fähigkeiten und Interessen überzeugend darstellen können.",
+        ],
+      },
+      {
+        heading: "Wobei ich Schulklassen unterstütze",
+        paragraphs: ["Die Inhalte können auf den aktuellen Stand und die Bedürfnisse der Klasse abgestimmt werden."],
+        subsections: [
+          { title: "Lebenslauf erstellen und verbessern", paragraphs: ["Wie ist ein Lebenslauf aufgebaut? Welche Angaben sind wichtig? Und wie können Jugendliche ihre bisherigen Erfahrungen, schulischen Kenntnisse und persönlichen Stärken verständlich darstellen?"] },
+          { title: "Motivationsschreiben verstehen", paragraphs: ["Weshalb ist ein individuell verfasstes Motivationsschreiben wichtig? Wie lässt sich ein Bezug zur gewünschten Lehrstelle herstellen und was sollte man bei allgemeinen Standardformulierungen beachten?"] },
+          { title: "Bewerbungsunterlagen überprüfen", paragraphs: ["Worauf achten Unternehmen bei Bewerbungsunterlagen? Welche typischen Fehler lassen sich vermeiden und weshalb sind eine klare Struktur und eine sorgfältige Gestaltung wichtig?"] },
+          { title: "Eigene Stärken erkennen", paragraphs: ["Gerade am Anfang der beruflichen Laufbahn fällt es Jugendlichen häufig schwer, die eigenen Fähigkeiten einzuschätzen und zu beschreiben.", "Ich unterstütze sie dabei, sich mit ihren Interessen und Stärken auseinanderzusetzen und diese in ihren Bewerbungen sichtbar zu machen."] },
+        ],
+      },
+      {
+        heading: "Meine Erfahrung mit Schulklassen",
+        paragraphs: [
+          "Was ursprünglich mit der Unterstützung von Freunden und Bekannten bei ihren Bewerbungen begann, ist über die Jahre Schritt für Schritt gewachsen.",
+          "Neben der Beratung von Stellensuchenden durfte ich bereits in sechs Oberstufenklassen mein Wissen weitergeben und gemeinsam mit den Schülerinnen und Schülern an ihren Bewerbungsunterlagen arbeiten.",
+          "Die Arbeit mit Jugendlichen liegt mir besonders am Herzen.",
+          "Es ist mir wichtig, dass sie verstehen, wie sie sich mit ihren eigenen Erfahrungen und Fähigkeiten präsentieren können – ohne austauschbare Standardtexte oder Bewerbungen, die nicht zu ihnen passen.",
+          "Diese Erfahrungen möchte ich mit der Bewerbungswerkstatt auch weiteren Schulklassen zugänglich machen.",
+        ],
+      },
+      {
+        heading: "Individuell auf Ihre Schulklasse abgestimmt",
+        paragraphs: [
+          "Jede Klasse bringt unterschiedliche Voraussetzungen mit. Während sich einige Jugendliche bereits intensiv mit der Lehrstellensuche beschäftigen, stehen andere noch am Anfang.",
+          "Deshalb möchte ich die Inhalte gemeinsam mit den verantwortlichen Lehrpersonen auf den Bedarf der Klasse abstimmen.",
+          "Ob es um die Grundlagen einer Bewerbung, die Überprüfung bestehender Unterlagen oder die gezielte Vorbereitung auf Lehrstellenbewerbungen geht – wir besprechen gemeinsam, welche Unterstützung sinnvoll ist.",
+          "Durchführung, Umfang und Kosten werden individuell vereinbart.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Für welche Schulstufen eignet sich das Angebot?", a: "Das Bewerbungstraining richtet sich insbesondere an Oberstufenklassen, die sich mit der Berufswahl und der Lehrstellensuche beschäftigen." },
+      { q: "Können wir bestimmte Themen auswählen?", a: "Ja. Die Schwerpunkte können auf die Bedürfnisse der Klasse und die bereits im Unterricht behandelten Inhalte abgestimmt werden." },
+      { q: "Wie lange dauert ein Bewerbungstraining?", a: "Der zeitliche Umfang wird individuell mit der Schule besprochen." },
+      { q: "Was kostet ein Bewerbungstraining für Schulklassen?", a: "Die Kosten richten sich nach dem vereinbarten Umfang und der Durchführung. Gerne erstelle ich auf Anfrage ein passendes Angebot." },
+    ],
+    ctaTitle: "Bewerbungstraining für Ihre Schulklasse anfragen",
+    ctaText: "Sie möchten Ihre Schülerinnen und Schüler bei der Lehrstellensuche unterstützen und ihnen praktische Einblicke in die Erstellung von Bewerbungsunterlagen ermöglichen? Ich freue mich, von Ihnen zu hören und gemeinsam zu besprechen, wie ich Ihre Klasse unterstützen kann.",
   }),
 } satisfies Record<string, SeoPage>;
 

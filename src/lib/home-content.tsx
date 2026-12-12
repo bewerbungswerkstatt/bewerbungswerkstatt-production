@@ -1,4 +1,6 @@
-import { consultationPrices, consultationTerms, formatVat } from "@/lib/verified-facts";
+import { consultationPrices, consultationTerms, expertYears, formatVat } from "@/lib/verified-facts";
+
+const years = expertYears();
 import type { ReactNode } from "react";
 
 export type Lang = "de" | "en";
@@ -46,7 +48,7 @@ export type HomeContent = {
   price3: HomeContent["price1"];
   price2: { pill: string; title: string; unit: string; items: string[]; button: string };
   expertsTitle: string;
-  audelia: { role: string; lead: string; text: string };
+  audelia: { role: string; lead: string; texts: string[] };
   daniel: { role: string; texts: [string, string] };
   contact: {
     eyebrow: string;
@@ -70,6 +72,7 @@ export const homeContent: Record<Lang, HomeContent> = {
   de: {
     menu: [
       ["#angebot", "Angebot"],
+      ["/bewerbungstraining-schulklassen", "Schulklassen"],
       ["#preise", "Preise"],
       ["#experten", "Experten"],
       ["#kontakt", "Kontakt"],
@@ -123,6 +126,7 @@ export const homeContent: Record<Lang, HomeContent> = {
       ["Einen CV, der beim ersten Eindruck überzeugt.", "Persönliche Analyse Ihres Lebenslaufs mit einem Experten. Wir identifizieren Schwachstellen und erarbeiten gemeinsam eine überzeugende Darstellung Ihrer Laufbahn.", "/lebenslauf-schreiben-lassen"],
       ["Ein Motivationsschreiben, das aus der Masse heraussticht", "Gemeinsam erarbeiten wir ein individuelles Motivationsschreiben, das Ihre Persönlichkeit, Ihre Qualifikationen und Ihre Motivation mit den konkreten Anforderungen der Stelle verbindet.", "/motivationsschreiben-schreiben-lassen"],
       ["Ein überzeugendes Bewerbungsdossier", "Professionelle Überarbeitung oder Neuerstellung Ihres Lebenslaufs und Motivationsschreibens. Beide Dokumente werden aufeinander abgestimmt und jedes Wort wird sorgfältig gewählt.", "/bewerbung-schreiben-lassen"],
+      ["Bewerbungstraining für Schulklassen", "Für Oberstufenklassen: Wir zeigen Schülerinnen und Schülern, wie sie Lebenslauf und Motivationsschreiben erstellen, ihre Stärken erkennen und sich auf die Lehrstellensuche vorbereiten.", "/bewerbungstraining-schulklassen"],
     ],
     more: "Mehr erfahren",
     bannerAlt: "Zürich Panorama",
@@ -138,13 +142,16 @@ export const homeContent: Record<Lang, HomeContent> = {
     expertsTitle: "Ihre Experten",
     audelia: {
       role: "Bewerbungsspezialistin für Finance, Versicherungen & Backoffice",
-      lead: "Mit mehr als 5 Jahre Erfahrung in der Beratung von Stellensuchenden habe ich es mir zur Aufgabe gemacht, Sie dabei zu unterstützen, sich authentisch und überzeugend zu bewerben.",
-      text: "Ich schreibe Bewerbungen mit Leidenschaft - und das widerspiegelt sich in jedem Text. In einer Welt voller KI-generierter Lebensläufe und Motivationsschreiben zeige ich Ihnen, wie Sie mit ehrlichen, menschlichen Worten den Unterschied machen. Als lokale Beraterin in der Deutschschweiz kenne ich den Markt und weiss, worauf Rekruter wirklich achten.",
+      lead: `Mit zehn Jahren Berufserfahrung im Backoffice bei verschiedenen Finanzdienstleistern und meiner Mitwirkung an Rekrutierungsprozessen kenne ich beide Seiten des Bewerbungsprozesses. Seit über ${years.audelia} Jahren unterstütze ich Stellensuchende dabei, ihre beruflichen Erfahrungen, Fähigkeiten und persönlichen Stärken authentisch und überzeugend in ihren Bewerbungsunterlagen zur Geltung zu bringen.`,
+      texts: [
+        "Auch die Begleitung junger Menschen beim Einstieg in die Berufswelt liegt mir besonders am Herzen. In einigen Oberstufenklassen durfte ich mein Wissen bereits weitergeben und gemeinsam mit den Schülern an ihren Bewerbungen arbeiten.",
+        "Ich schreibe Bewerbungen mit Leidenschaft und bin überzeugt, dass jede Bewerbung die Persönlichkeit des Menschen dahinter widerspiegeln sollte – unabhängig davon, ob es um die erste Lehrstelle oder den nächsten Karriereschritt nach vielen Jahren Berufserfahrung geht.",
+      ],
     },
     daniel: {
       role: "Bewerbungsspezialist für IT & Tech",
       texts: [
-        "Als Softwareingenieur mit über zehn Jahren Berufserfahrung weiss ich, worauf es bei technischen Bewerbungen ankommt. Ich verstehe Ihre technischen Kenntnisse, Projekte und Fähigkeiten und weiss, wie diese überzeugend und professionell im Lebenslauf dargestellt werden können.",
+        `Als Softwareingenieur mit über ${years.daniel} Jahren Berufserfahrung weiss ich, worauf es bei technischen Bewerbungen ankommt. Ich verstehe Ihre technischen Kenntnisse, Projekte und Fähigkeiten und weiss, wie diese überzeugend und professionell im Lebenslauf dargestellt werden können.`,
         "Da ich selbst für die Besetzung mehrerer Stellen verantwortlich war, kenne ich auch die andere Seite des Bewerbungsprozesses. Diese Erfahrung fliesst direkt in die Gestaltung und Optimierung Ihrer Bewerbungsunterlagen ein.",
       ],
     },
@@ -236,13 +243,16 @@ export const homeContent: Record<Lang, HomeContent> = {
     expertsTitle: "Your experts",
     audelia: {
       role: "Application specialist for finance, insurance & back office",
-      lead: "With more than 5 years of experience advising job seekers, I have made it my mission to help you apply authentically and convincingly.",
-      text: "I write applications with passion — and it shows in every text. In a world full of AI-generated CVs and cover letters, I show you how to make the difference with honest, human words. As a local consultant in German-speaking Switzerland, I know the market and what recruiters really look for.",
+      lead: `With ten years of professional experience in back-office roles at various financial service providers and my involvement in recruitment processes, I know both sides of the application process. For more than ${years.audelia} years, I have been helping job seekers present their professional experience, skills and personal strengths authentically and convincingly in their application documents.`,
+      texts: [
+        "Supporting young people as they enter the world of work is also especially close to my heart. I have already shared my knowledge in several lower-secondary school classes and worked with the pupils on their applications.",
+        "I write applications with passion and believe that every application should reflect the personality of the person behind it – whether it is for a first apprenticeship or the next career step after many years of experience.",
+      ],
     },
     daniel: {
       role: "Application specialist for IT & tech",
       texts: [
-        "As a software engineer with over ten years of professional experience, I know what matters in technical applications. I understand your technical knowledge, projects and skills and know how to present them convincingly and professionally in your CV.",
+        `As a software engineer with over ${years.daniel} years of professional experience, I know what matters in technical applications. I understand your technical knowledge, projects and skills and know how to present them convincingly and professionally in your CV.`,
         "Having been responsible for filling several positions myself, I also know the other side of the application process. This experience directly informs the design and optimisation of your application documents.",
       ],
     },

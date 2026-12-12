@@ -17,6 +17,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
           <p className="eyebrow">{page.eyebrow}</p>
           <h1>{page.h1}</h1>
           <p className="hero-lead">{page.intro}</p>
+          {page.heroCta ? <a className="button button--primary" href={contact}>{page.heroCta} <ArrowRight /></a> : null}
         </div>
       </section>
       <article className="content-body section-white">
@@ -74,7 +75,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
           <aside className="content-cta">
             <h2>{page.ctaTitle}</h2>
             <p>{page.ctaText}</p>
-            <a className="button button--primary" href={contact}>{de ? "Kontakt aufnehmen" : "Get in touch"} <ArrowRight /></a>
+            <a className="button button--primary" href={contact}>{page.ctaButton ?? (de ? "Kontakt aufnehmen" : "Get in touch")} <ArrowRight /></a>
           </aside>
           <nav className="content-related" aria-label={de ? "Weitere Themen" : "Related topics"}>
             <h2>{de ? "Weitere Themen" : "Related topics"}</h2>

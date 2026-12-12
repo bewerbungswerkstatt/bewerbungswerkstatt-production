@@ -6,6 +6,7 @@ import {
   Mail,
   Globe,
   MapPin,
+  GraduationCap,
   Menu,
   MessageSquare,
   PenLine,
@@ -287,7 +288,7 @@ function ContactSection({ t, lang, id }: { t: HomeContent; lang: Lang; id: strin
   );
 }
 
-const serviceIcons = [<ClipboardCheck key="a" />, <MessageSquare key="b" />, <FilePenLine key="c" />, <MapPin key="d" />];
+const serviceIcons = [<ClipboardCheck key="a" />, <MessageSquare key="b" />, <FilePenLine key="c" />, <GraduationCap key="d" />];
 const stepIcons = [<Search key="a" />, <Star key="b" />, <PenLine key="c" />];
 
 export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketData }) {
@@ -389,7 +390,7 @@ export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketDat
       <section className="experts section-white" id={id(4)}>
         <div className="container container--experts">
           <RevealBlock className="experts-heading"><h2>{t.expertsTitle}</h2></RevealBlock>
-          <RevealBlock className="expert-row"><img className="expert-photo expert-photo--audelia" src={audeliaAsset.url} alt="Audelia Babbev-Pittet" /><div><h3>Audelia Babbev-Pittet</h3><p className="expert-role">{t.audelia.role}</p><p className="expert-lead">{t.audelia.lead}</p><p>{t.audelia.text}</p></div></RevealBlock>
+          <RevealBlock className="expert-row"><img className="expert-photo expert-photo--audelia" src={audeliaAsset.url} alt="Audelia Babbev-Pittet" /><div><h3>Audelia Babbev-Pittet</h3><p className="expert-role">{t.audelia.role}</p><p className="expert-lead">{t.audelia.lead}</p>{t.audelia.texts.map((x) => <p key={x}>{x}</p>)}</div></RevealBlock>
           <RevealBlock className="expert-row"><img className="expert-photo" src={danielAsset.url} alt="Daniel Babbev" /><div><h3>Daniel Babbev</h3><p className="expert-role">{t.daniel.role}</p><p>{t.daniel.texts[0]}</p><p>{t.daniel.texts[1]}</p></div></RevealBlock>
         </div>
       </section>

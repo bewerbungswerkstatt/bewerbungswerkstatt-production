@@ -100,3 +100,16 @@ export function formatVat(lang: "de" | "en") {
     ? (lang === "de" ? "inkl. MWST" : "including VAT")
     : (lang === "de" ? "exkl. MWST" : "excluding VAT");
 }
+
+// Experience counters start mid-year and grow automatically each 1 July.
+export const experienceStart = { audelia: "2020-07-01", daniel: "2016-07-01" } as const;
+
+export function yearsSince(start: string, now: Date = new Date()) {
+  const s = new Date(start + "T00:00:00Z");
+  let years = now.getUTCFullYear() - s.getUTCFullYear();
+  const beforeAnniversary = now.getUTCMonth() < s.getUTCMonth() || (now.getUTCMonth() === s.getUTCMonth() && now.getUTCDate() < s.getUTCDate());
+  if (beforeAnniversary) years -= 1;
+  return Math.max(0, years);
+}
+
+export const expertYears = () => ({ audelia: yearsSince(experienceStart.audelia), daniel: yearsSince(experienceStart.daniel) });

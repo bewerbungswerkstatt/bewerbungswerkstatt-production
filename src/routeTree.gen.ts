@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ArbeitsmarktSchweizRouteImport } from './routes/arbeitsmarkt-schweiz'
 import { Route as BewerbungSchreibenLassenRouteImport } from './routes/bewerbung-schreiben-lassen'
+import { Route as BewerbungstrainingSchulklassenRouteImport } from './routes/bewerbungstraining-schulklassen'
 import { Route as LebenslaufSchreibenLassenRouteImport } from './routes/lebenslauf-schreiben-lassen'
 import { Route as MotivationsschreibenSchreibenLassenRouteImport } from './routes/motivationsschreiben-schreiben-lassen'
 import { Route as SchulenRouteImport } from './routes/schulen'
@@ -50,6 +51,12 @@ const BewerbungSchreibenLassenRoute =
   BewerbungSchreibenLassenRouteImport.update({
     id: '/bewerbung-schreiben-lassen',
     path: '/bewerbung-schreiben-lassen',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BewerbungstrainingSchulklassenRoute =
+  BewerbungstrainingSchulklassenRouteImport.update({
+    id: '/bewerbungstraining-schulklassen',
+    path: '/bewerbungstraining-schulklassen',
     getParentRoute: () => rootRouteImport,
   } as any)
 const LebenslaufSchreibenLassenRoute =
@@ -186,6 +193,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
+  '/bewerbungstraining-schulklassen': typeof BewerbungstrainingSchulklassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
@@ -214,6 +222,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
+  '/bewerbungstraining-schulklassen': typeof BewerbungstrainingSchulklassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
@@ -243,6 +252,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
+  '/bewerbungstraining-schulklassen': typeof BewerbungstrainingSchulklassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
@@ -273,6 +283,7 @@ export interface FileRouteTypes {
     | '/'
     | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
+    | '/bewerbungstraining-schulklassen'
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
@@ -301,6 +312,7 @@ export interface FileRouteTypes {
     | '/'
     | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
+    | '/bewerbungstraining-schulklassen'
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
@@ -329,6 +341,7 @@ export interface FileRouteTypes {
     | '/'
     | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
+    | '/bewerbungstraining-schulklassen'
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
@@ -358,6 +371,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ArbeitsmarktSchweizRoute: typeof ArbeitsmarktSchweizRoute
   BewerbungSchreibenLassenRoute: typeof BewerbungSchreibenLassenRoute
+  BewerbungstrainingSchulklassenRoute: typeof BewerbungstrainingSchulklassenRoute
   LebenslaufSchreibenLassenRoute: typeof LebenslaufSchreibenLassenRoute
   MotivationsschreibenSchreibenLassenRoute: typeof MotivationsschreibenSchreibenLassenRoute
   SchulenRoute: typeof SchulenRoute
@@ -404,6 +418,13 @@ declare module '@tanstack/react-router' {
       path: '/bewerbung-schreiben-lassen'
       fullPath: '/bewerbung-schreiben-lassen'
       preLoaderRoute: typeof BewerbungSchreibenLassenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bewerbungstraining-schulklassen': {
+      id: '/bewerbungstraining-schulklassen'
+      path: '/bewerbungstraining-schulklassen'
+      fullPath: '/bewerbungstraining-schulklassen'
+      preLoaderRoute: typeof BewerbungstrainingSchulklassenRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/lebenslauf-schreiben-lassen': {
@@ -574,6 +595,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ArbeitsmarktSchweizRoute: ArbeitsmarktSchweizRoute,
   BewerbungSchreibenLassenRoute: BewerbungSchreibenLassenRoute,
+  BewerbungstrainingSchulklassenRoute: BewerbungstrainingSchulklassenRoute,
   LebenslaufSchreibenLassenRoute: LebenslaufSchreibenLassenRoute,
   MotivationsschreibenSchreibenLassenRoute:
     MotivationsschreibenSchreibenLassenRoute,
