@@ -7,13 +7,23 @@ import { sitemapHeadForPath } from "../src/lib/sitemap-metadata";
 const args = process.argv.slice(2);
 const submit = args.includes("--submit");
 const check = submit || args.includes("--check");
+const fromSitemap = args.includes("--from-sitemap");
 const paths = args.filter((arg) => !arg.startsWith("--"));
+// --from-sitemap reads every public page from the live sitemap, for automated runs after deployment.
+if (fromSitemap) {
+  const response = await fetch(`https://${indexNowHost}/sitemap.xml`, { signal: AbortSignal.timeout(30_000) });
+  if (response.status !== 200) throw new Error(`Öffentliche Sitemap HTTP ${response.status}`);
+  for (const [, loc] of (await response.text()).matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    const url = new URL(loc);
+    if (url.host === indexNowHost) paths.push(url.pathname);
+  }
+}
 const keyFiles = (await readdir(new URL("../public/", import.meta.url))).filter((file) => /^[a-f0-9]{32}\.txt$/.test(file));
 if (keyFiles.length !== 1) throw new Error("Genau eine öffentliche IndexNow-Schlüsseldatei ist erforderlich.");
 const key = (await readFile(new URL(`../public/${keyFiles[0]}`, import.meta.url), "utf8")).trim();
 if (keyFiles[0] !== `${key}.txt`) throw new Error("IndexNow-Dateiname und Schlüssel stimmen nicht überein.");
 if (!paths.length) throw new Error("Bitte die aktualisierten öffentlichen Seitenpfade angeben.");
-if (args.some((arg) => arg.startsWith("--") && !["--check", "--submit", "--dry-run"].includes(arg))) {
+if (args.some((arg) => arg.startsWith("--") && !["--check", "--submit", "--dry-run", "--from-sitemap"].includes(arg))) {
   throw new Error("Unbekannte Option.");
 }
 const heads = paths.map((path) => {

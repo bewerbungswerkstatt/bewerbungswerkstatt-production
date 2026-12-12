@@ -1,0 +1,39 @@
+name: IndexNow nach Deployment
+
+# Runs only after Vercel reports a successful production deployment (or manually),
+# so unpublished changes are never reported.
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - name: Live-Stand prüfen (wartet bis zu 10 Minuten auf den Cache)
+        run: |
+          for attempt in $(seq 1 10); do
+            if bun run scripts/submit-indexnow.ts --check --from-sitemap; then exit 0; fi
+            echo "Live-Seiten noch nicht auf dem neuen Stand, Versuch $attempt/10"
+            sleep 60
+          done
+          exit 1
+      - name: Seiten an IndexNow melden
+        run: bun run scripts/submit-indexnow.ts --submit --from-sitemap

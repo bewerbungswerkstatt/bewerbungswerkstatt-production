@@ -29,4 +29,4 @@
 
 - Keep CV-only analysis, comprehensive CV/cover-letter analysis and hourly editing as distinct shared offers; derive localized durations and VAT labels from verified facts so price cards remain consistent.
 
-- Submit IndexNow only after verifying the public ownership key, live sitemap membership and deployed page metadata; keep submissions out of builds and visitor requests so unpublished changes are never reported.
+- Submit IndexNow only after verifying the public ownership key, live sitemap membership and deployed page metadata; the GitHub workflow `.github/workflows/indexnow.yml` runs it on successful Vercel production `deployment_status` events, never in builds or visitor requests, so unpublished changes are never reported.
