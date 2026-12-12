@@ -86,7 +86,10 @@ export const seoPages = {
     sections: [
       {
         heading: "Typische Fehler, die wir vermeiden",
-        links: [{"before": "Weitere sprachliche Unterschiede erklärt der ", "text": "Ratgeber für Bewerbungen aus Deutschland und Österreich", "to": "/ratgeber/bewerben-in-der-schweiz-aus-deutschland", "after": "."}],
+        links: [
+          { before: "Weitere sprachliche Unterschiede erklärt der ", text: "Ratgeber für Bewerbungen aus Deutschland und Österreich", to: "/ratgeber/bewerben-in-der-schweiz-aus-deutschland", after: "." },
+          { before: "Ausführliche Tipps zu Einstieg, Struktur und typischen Fehlern lesen Sie im ", text: "Ratgeber zum Motivationsschreiben in der Schweiz", to: "/ratgeber/motivationsschreiben-schweiz", after: "." },
+        ],
         paragraphs: ["Viele Motivationsschreiben scheitern nicht am Inhalt, sondern an austauschbaren Formulierungen."],
         list: [
           "«Sehr geehrte Damen und Herren» statt einer namentlichen Anrede",
@@ -611,6 +614,137 @@ export const seoPages = {
       { q: "Muss ich meinen Lebenslauf für jede Stelle anpassen?", a: "Eine komplette Neuerstellung ist meistens nicht erforderlich. Es empfiehlt sich aber, die besonders relevanten Fähigkeiten, Erfahrungen und Fachkenntnisse passend zur ausgeschriebenen Stelle hervorzuheben." },
     ],
     ctaTitle: "Sie möchten Ihren bestehenden Lebenslauf professionell prüfen lassen?",
+    ctaText: `Der Erstkontakt ist kostenlos und unverbindlich; das separate Analysegespräch kostet CHF ${consultationPrices.analysis} inkl. MWST.`,
+  }),
+  motivationDe: de({
+    path: "/ratgeber/motivationsschreiben-schweiz",
+    alternate: "/ratgeber/motivationsschreiben-schweiz",
+    noEnAlternate: true,
+    navLabel: "Ratgeber: Motivationsschreiben",
+    type: "article",
+    title: "Motivationsschreiben Schweiz: Worauf es wirklich ankommt | Bewerbungswerkstatt",
+    description: "Einstieg, Struktur, Stärken und typische Fehler: Erfahren Sie, worauf es bei einem überzeugenden Motivationsschreiben in der Schweiz ankommt – mit Checkliste und FAQ.",
+    eyebrow: "Ratgeber / Motivationsschreiben",
+    h1: "Motivationsschreiben Schweiz: Worauf es wirklich ankommt",
+    intro: "Viele Motivationsschreiben beginnen mit ähnlichen Formulierungen und enthalten Aussagen, die sich in nahezu jeder Bewerbung wiederfinden könnten. Dabei bietet gerade das Motivationsschreiben die Möglichkeit, sich persönlicher vorzustellen und zu zeigen, weshalb man für eine bestimmte Stelle geeignet ist. Ein überzeugendes Schreiben muss weder besonders kreativ noch kompliziert formuliert sein. Viel wichtiger ist, dass Ihre Motivation nachvollziehbar wird und Ihre Erfahrungen zur ausgeschriebenen Stelle passen. Doch was gehört in ein gutes Motivationsschreiben? Und welche Fehler sollten Sie vermeiden?",
+    dates: { published: "2026-12-12", modified: "2026-12-12" },
+    sections: [
+      {
+        heading: "1. Beginnen Sie mit einem Einstieg, der Interesse weckt",
+        paragraphs: [
+          "Der erste Satz eines Motivationsschreibens sollte möglichst direkt einen interessanten Bezug zu Ihrer Bewerbung herstellen. Vermeiden Sie allgemeine Einleitungen, die lediglich mitteilen, dass Sie sich auf die ausgeschriebene Stelle bewerben. Das weiss die lesende Person bereits.",
+          "Nutzen Sie den Einstieg stattdessen, um Ihre Motivation oder einen besonders relevanten Aspekt Ihrer beruflichen Erfahrung in den Vordergrund zu stellen. Überlegen Sie, weshalb Sie sich gerade für diese Position interessieren und was Ihr Profil für die ausgeschriebene Stelle interessant macht.",
+          "Ein guter Einstieg sollte neugierig machen und gleichzeitig glaubwürdig bleiben. Übertriebene Aussagen oder künstlich kreative Formulierungen sind dafür nicht notwendig.",
+        ],
+      },
+      {
+        heading: "2. Wiederholen Sie nicht einfach Ihren Lebenslauf",
+        paragraphs: [
+          "Ein häufiger Schwachpunkt ist ein Motivationsschreiben, das hauptsächlich den bisherigen beruflichen Werdegang zusammenfasst. Doch genau dafür ist der Lebenslauf da.",
+          "Das Motivationsschreiben sollte Ihre bisherigen Erfahrungen ergänzen und erklären, weshalb diese für die gewünschte Position relevant sind. Konzentrieren Sie sich deshalb auf die Qualifikationen, die einen direkten Bezug zur Stellenausschreibung haben.",
+          "Nicht jede bisherige Tätigkeit muss erwähnt werden. Viel wichtiger ist, dass die lesende Person nachvollziehen kann, weshalb Ihre Erfahrung zur ausgeschriebenen Funktion passt.",
+        ],
+      },
+      {
+        heading: "3. Stellen Sie einen klaren Bezug zur Stelle her",
+        paragraphs: [
+          "Ein Motivationsschreiben sollte erkennen lassen, dass Sie sich mit der ausgeschriebenen Position auseinandergesetzt haben. Lesen Sie das Stelleninserat aufmerksam und überlegen Sie, welche Aufgaben und Anforderungen besonders wichtig sind. Prüfen Sie anschliessend, welche Ihrer bisherigen Erfahrungen und Kenntnisse dazu passen.",
+          "Dabei geht es nicht darum, sämtliche Anforderungen aus dem Inserat zu wiederholen. Vielmehr sollten Sie diejenigen Kompetenzen hervorheben, die Sie tatsächlich mitbringen und die für die Position von Bedeutung sind.",
+          "Ein individuell ausgerichtetes Motivationsschreiben wirkt glaubwürdiger als ein allgemeiner Text, der für zahlreiche Unternehmen verwendet werden könnte.",
+        ],
+      },
+      {
+        heading: "4. Machen Sie Ihre Stärken nachvollziehbar",
+        paragraphs: [
+          "Teamfähigkeit, Zuverlässigkeit, Belastbarkeit und Motivation gehören zu den Eigenschaften, die in vielen Bewerbungen genannt werden. Ohne einen nachvollziehbaren Zusammenhang mit der bisherigen Erfahrung bleiben solche Aussagen allerdings wenig aussagekräftig.",
+          "Überlegen Sie deshalb, welche Ihrer persönlichen und fachlichen Stärken für die angestrebte Stelle besonders relevant sind. Wichtig ist auch, wie sich diese Eigenschaften in Ihrer bisherigen beruflichen Tätigkeit gezeigt haben.",
+          "Sie müssen sich dabei nicht besser darstellen, als Sie tatsächlich sind. Ein überzeugendes Motivationsschreiben entsteht nicht durch möglichst viele positive Eigenschaften, sondern durch eine glaubwürdige und individuelle Darstellung Ihrer Fähigkeiten.",
+        ],
+      },
+      {
+        heading: "5. Vermeiden Sie allgemeine KI-Formulierungen",
+        paragraphs: [
+          "Künstliche Intelligenz kann beim Verfassen eines Motivationsschreibens hilfreich sein. Sie kann dabei unterstützen, Gedanken zu ordnen, Texte zu kürzen oder sprachliche Fehler zu erkennen.",
+          "Werden KI-generierte Formulierungen jedoch ungeprüft übernommen, besteht das Risiko, dass der Text austauschbar wirkt. Besonders allgemeine Selbstbeschreibungen, übertriebene Begeisterung und kompliziert klingende Aussagen vermitteln häufig wenig über die Person hinter der Bewerbung.",
+          "Achten Sie deshalb darauf, dass die verwendeten Formulierungen zu Ihnen passen und Ihre tatsächlichen Erfahrungen widerspiegeln. Ein Motivationsschreiben sollte professionell klingen, ohne dabei seine persönliche Note zu verlieren.",
+        ],
+      },
+      {
+        heading: "6. Achten Sie auf eine übersichtliche Struktur",
+        paragraphs: [
+          "Ein Motivationsschreiben sollte klar aufgebaut und angenehm zu lesen sein. Als Orientierung eignet sich eine Länge von maximal einer A4-Seite. Bei Online-Bewerbungsformularen gelten die jeweiligen Vorgaben des Arbeitgebers.",
+          "Achten Sie auf übersichtliche Absätze und vermeiden Sie unnötige Wiederholungen. Auch lange, verschachtelte Sätze erschweren die Lesbarkeit. Ein gut strukturiertes Motivationsschreiben hilft dabei, die wichtigsten Informationen schnell zu erfassen.",
+        ],
+        subsections: [
+          {
+            title: "Ein sinnvoller Aufbau umfasst:",
+            list: [
+              "Einen persönlichen und relevanten Einstieg",
+              "Die wichtigsten beruflichen Qualifikationen",
+              "Den Bezug zwischen Ihren Erfahrungen und der ausgeschriebenen Stelle",
+              "Einen kurzen, professionellen Abschluss",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "7. Beenden Sie Ihr Schreiben selbstbewusst und professionell",
+        paragraphs: [
+          "Auch der letzte Abschnitt eines Motivationsschreibens sollte bewusst formuliert werden. Vermeiden Sie einen übertrieben zurückhaltenden oder unsicheren Abschluss.",
+          "Sie haben sich mit Ihrer beruflichen Erfahrung und Ihren Fähigkeiten vorgestellt. Der Schluss sollte dieses professionelle Gesamtbild unterstützen. Zeigen Sie Ihr Interesse an einem persönlichen Gespräch, ohne sich dafür zu rechtfertigen oder übermässig zu bedanken.",
+          "Ein kurzer, freundlicher Abschluss reicht vollkommen aus. In der Schweiz wird als Grussformel üblicherweise «Freundliche Grüsse» ohne nachfolgendes Komma verwendet.",
+        ],
+      },
+      {
+        heading: "Checkliste: Ist Ihr Motivationsschreiben überzeugend?",
+        paragraphs: [],
+        checklist: [
+          "Weckt mein Einstieg Interesse, ohne allgemeine Standardformulierungen zu verwenden?",
+          "Ist klar erkennbar, weshalb ich mich für die Stelle interessiere?",
+          "Ergänzt mein Motivationsschreiben den Lebenslauf sinnvoll?",
+          "Sind meine wichtigsten Fähigkeiten und Erfahrungen sichtbar?",
+          "Stelle ich einen nachvollziehbaren Bezug zur Stellenausschreibung her?",
+          "Wirkt der Text persönlich und authentisch?",
+          "Ist das Schreiben übersichtlich und verständlich formuliert?",
+          "Habe ich sämtliche Angaben und die Rechtschreibung überprüft?",
+        ],
+      },
+      {
+        heading: "Fazit: Ein gutes Motivationsschreiben sollte zu Ihnen passen",
+        paragraphs: [
+          "Ein überzeugendes Motivationsschreiben muss nicht möglichst aussergewöhnlich klingen. Viel wichtiger ist, dass Ihre Motivation verständlich wird und Ihre Erfahrungen sinnvoll mit der ausgeschriebenen Stelle verbunden werden.",
+          "Verzichten Sie auf unnötige Floskeln, übertriebene Selbstbeschreibungen und allgemeine Formulierungen. Ein persönlicher, klar strukturierter Text vermittelt häufig mehr als ein kompliziert formuliertes Schreiben.",
+        ],
+      },
+      {
+        heading: "Ihr Motivationsschreiben professionell überprüfen lassen",
+        links: [
+          { before: "", text: "Mehr über unsere Unterstützung beim Motivationsschreiben erfahren", to: "/motivationsschreiben-schreiben-lassen", after: "." },
+        ],
+        paragraphs: [
+          "Sie sind sich unsicher, ob Ihr Motivationsschreiben Ihre Stärken überzeugend vermittelt oder ausreichend auf die gewünschte Stelle ausgerichtet ist?",
+          "Die Bewerbungswerkstatt unterstützt Sie dabei, Ihr bestehendes Motivationsschreiben zu optimieren oder individuell neu erstellen zu lassen.",
+        ],
+      },
+      {
+        heading: "Quellen und weiterführende Informationen",
+        paragraphs: [],
+        sources: [
+          { label: "arbeit.swiss – Bewerbungstipps", href: "https://www.arbeit.swiss/de/stellensuchende/bewerbungstipps" },
+          { label: "Universität Zürich – Motivationsschreiben", href: "https://www.careerservices.uzh.ch/de/ratgeber/bewerbung.html" },
+          { label: "ZHAW – Motivationsschreiben", href: "https://www.zhaw.ch/de/studium/nach-dem-studium/career-services/bewerbungsunterlagen" },
+          { label: "Bewerbungswerkstatt – Lebenslauf Schweiz: 7 typische Fehler", href: "/ratgeber/lebenslauf-fehler-schweiz" },
+        ],
+      },
+    ],
+    faq: [
+      { q: "Wie lang sollte ein Motivationsschreiben sein?", a: "In der Regel ist eine A4-Seite eine gute Orientierung. Entscheidend ist, dass Sie Ihre Motivation und die wichtigsten Qualifikationen verständlich darstellen." },
+      { q: "Muss ich für jede Bewerbung ein neues Motivationsschreiben erstellen?", a: "Sie müssen nicht jedes Mal vollständig neu beginnen. Die Motivation und der Bezug zur Stelle sollten jedoch individuell angepasst werden." },
+      { q: "Ist ein Motivationsschreiben in der Schweiz Pflicht?", a: "Nicht bei jeder Bewerbung. Ob ein separates Schreiben verlangt wird, hängt vom Unternehmen und dem jeweiligen Bewerbungsprozess ab." },
+      { q: "Kann ich mein Motivationsschreiben mit ChatGPT erstellen?", a: "KI kann beim Formulieren und Überprüfen helfen. Achten Sie jedoch darauf, dass der fertige Text Ihre tatsächlichen Erfahrungen wiedergibt und nicht aus allgemeinen Standardformulierungen besteht." },
+      { q: "Was ist wichtiger: Lebenslauf oder Motivationsschreiben?", a: "Beide Dokumente erfüllen unterschiedliche Aufgaben. Der Lebenslauf vermittelt einen Überblick über Ihre Qualifikationen und Erfahrungen. Das Motivationsschreiben ergänzt diese Informationen um Ihre Motivation und den Bezug zur Stelle." },
+    ],
+    ctaTitle: "Sie möchten Ihr Motivationsschreiben professionell prüfen lassen?",
     ctaText: `Der Erstkontakt ist kostenlos und unverbindlich; das separate Analysegespräch kostet CHF ${consultationPrices.analysis} inkl. MWST.`,
   }),
 } satisfies Record<string, SeoPage>;

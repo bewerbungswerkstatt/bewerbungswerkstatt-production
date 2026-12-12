@@ -7,6 +7,7 @@ export const guidesContent = {
     intro: "Tipps zu Lebenslauf, Bewerbungsunterlagen und Stellensuche – für Schweizerinnen und Schweizer sowie Bewerbende aus dem Ausland.",
     cards: [
       { page: seoPages.cvFehlerDe, category: "Lebenslauf", title: "Lebenslauf Schweiz: 7 typische Fehler", text: "Häufige Schwachstellen erkennen und Ihren Lebenslauf gezielt verbessern." },
+      { page: seoPages.motivationDe, category: "Motivationsschreiben", title: "Motivationsschreiben Schweiz: Worauf es wirklich ankommt", text: "Einstieg, Struktur, Stärken und typische Fehler für ein überzeugendes Schreiben." },
       { page: seoPages.zeugnisDe, category: "Arbeitszeugnis", title: "Arbeitszeugnisse richtig einordnen", text: "Welche Zeugnisse ins Bewerbungsdossier gehören und worauf Sie achten sollten." },
       { page: seoPages.guideDe, category: "Bewerbungsdossier", title: "Bewerben in der Schweiz", text: "Die wichtigsten Unterlagen, Schweizer Schreibweise und zusätzliche Angaben für Zuzügler." },
       { page: seoPages.zuzugDe, category: "Bewerben aus dem Ausland", title: "Aus Deutschland oder Österreich bewerben", text: "Unterschiede bei Lebenslauf, Anschreiben und Sprache für Ihren Wechsel in die Schweiz." },

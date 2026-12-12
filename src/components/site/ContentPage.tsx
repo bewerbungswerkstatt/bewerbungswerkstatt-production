@@ -47,7 +47,15 @@ export function ContentPage({ page }: { page: SeoPage }) {
               {s.links?.map((link) => <p key={link.to}>{link.before}<Link className="contextual-link" to={link.to}>{link.text}</Link>{link.after}</p>)}
               {s.sources ? (
                 <ul className="content-sources">
-                  {s.sources.map((src) => <li key={src.href}><a href={src.href} target="_blank" rel="noopener noreferrer">{src.label}</a></li>)}
+                  {s.sources.map((src) => (
+                    <li key={src.href}>
+                      {src.href.startsWith("/") ? (
+                        <a href={src.href}>{src.label}</a>
+                      ) : (
+                        <a href={src.href} target="_blank" rel="noopener noreferrer">{src.label}</a>
+                      )}
+                    </li>
+                  ))}
                 </ul>
               ) : null}
             </section>

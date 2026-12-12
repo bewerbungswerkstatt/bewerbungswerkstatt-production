@@ -26,6 +26,7 @@ import { Route as RatgeberArbeitszeugnisSchweizRouteImport } from './routes/ratg
 import { Route as RatgeberBewerbenInDerSchweizRouteImport } from './routes/ratgeber.bewerben-in-der-schweiz'
 import { Route as RatgeberBewerbenInDerSchweizAusDeutschlandRouteImport } from './routes/ratgeber.bewerben-in-der-schweiz-aus-deutschland'
 import { Route as RatgeberLebenslaufFehlerSchweizRouteImport } from './routes/ratgeber.lebenslauf-fehler-schweiz'
+import { Route as RatgeberMotivationsschreibenSchweizRouteImport } from './routes/ratgeber.motivationsschreiben-schweiz'
 import { Route as EnGuideIndexRouteImport } from './routes/en.guide.index'
 import { Route as EnGuideApplyingForJobsInSwitzerlandRouteImport } from './routes/en.guide.applying-for-jobs-in-switzerland'
 import { Route as EnGuideApplyingToSwitzerlandFromAbroadRouteImport } from './routes/en.guide.applying-to-switzerland-from-abroad'
@@ -125,6 +126,12 @@ const RatgeberLebenslaufFehlerSchweizRoute =
     path: '/ratgeber/lebenslauf-fehler-schweiz',
     getParentRoute: () => rootRouteImport,
   } as any)
+const RatgeberMotivationsschreibenSchweizRoute =
+  RatgeberMotivationsschreibenSchweizRouteImport.update({
+    id: '/ratgeber/motivationsschreiben-schweiz',
+    path: '/ratgeber/motivationsschreiben-schweiz',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const EnGuideIndexRoute = EnGuideIndexRouteImport.update({
   id: '/en/guide/',
   path: '/en/guide/',
@@ -165,6 +172,7 @@ export interface FileRoutesByFullPath {
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
+  '/ratgeber/motivationsschreiben-schweiz': typeof RatgeberMotivationsschreibenSchweizRoute
   '/en/': typeof EnIndexRoute
   '/ratgeber/': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
@@ -188,6 +196,7 @@ export interface FileRoutesByTo {
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
+  '/ratgeber/motivationsschreiben-schweiz': typeof RatgeberMotivationsschreibenSchweizRoute
   '/en': typeof EnIndexRoute
   '/ratgeber': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
@@ -212,6 +221,7 @@ export interface FileRoutesById {
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
+  '/ratgeber/motivationsschreiben-schweiz': typeof RatgeberMotivationsschreibenSchweizRoute
   '/en/': typeof EnIndexRoute
   '/ratgeber/': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
@@ -237,6 +247,7 @@ export interface FileRouteTypes {
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
     | '/ratgeber/lebenslauf-fehler-schweiz'
+    | '/ratgeber/motivationsschreiben-schweiz'
     | '/en/'
     | '/ratgeber/'
     | '/en/guide/applying-for-jobs-in-switzerland'
@@ -260,6 +271,7 @@ export interface FileRouteTypes {
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
     | '/ratgeber/lebenslauf-fehler-schweiz'
+    | '/ratgeber/motivationsschreiben-schweiz'
     | '/en'
     | '/ratgeber'
     | '/en/guide/applying-for-jobs-in-switzerland'
@@ -283,6 +295,7 @@ export interface FileRouteTypes {
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
     | '/ratgeber/lebenslauf-fehler-schweiz'
+    | '/ratgeber/motivationsschreiben-schweiz'
     | '/en/'
     | '/ratgeber/'
     | '/en/guide/applying-for-jobs-in-switzerland'
@@ -307,6 +320,7 @@ export interface RootRouteChildren {
   RatgeberBewerbenInDerSchweizRoute: typeof RatgeberBewerbenInDerSchweizRoute
   RatgeberBewerbenInDerSchweizAusDeutschlandRoute: typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
   RatgeberLebenslaufFehlerSchweizRoute: typeof RatgeberLebenslaufFehlerSchweizRoute
+  RatgeberMotivationsschreibenSchweizRoute: typeof RatgeberMotivationsschreibenSchweizRoute
   EnIndexRoute: typeof EnIndexRoute
   RatgeberIndexRoute: typeof RatgeberIndexRoute
   EnGuideApplyingForJobsInSwitzerlandRoute: typeof EnGuideApplyingForJobsInSwitzerlandRoute
@@ -436,6 +450,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RatgeberLebenslaufFehlerSchweizRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ratgeber/motivationsschreiben-schweiz': {
+      id: '/ratgeber/motivationsschreiben-schweiz'
+      path: '/ratgeber/motivationsschreiben-schweiz'
+      fullPath: '/ratgeber/motivationsschreiben-schweiz'
+      preLoaderRoute: typeof RatgeberMotivationsschreibenSchweizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/guide/': {
       id: '/en/guide/'
       path: '/en/guide'
@@ -485,6 +506,8 @@ const rootRouteChildren: RootRouteChildren = {
   RatgeberBewerbenInDerSchweizAusDeutschlandRoute:
     RatgeberBewerbenInDerSchweizAusDeutschlandRoute,
   RatgeberLebenslaufFehlerSchweizRoute: RatgeberLebenslaufFehlerSchweizRoute,
+  RatgeberMotivationsschreibenSchweizRoute:
+    RatgeberMotivationsschreibenSchweizRoute,
   EnIndexRoute: EnIndexRoute,
   RatgeberIndexRoute: RatgeberIndexRoute,
   EnGuideApplyingForJobsInSwitzerlandRoute:
