@@ -1,5 +1,13 @@
 # Suchoptimierungen
 
+## Persönlicher CV-Check – Vorschauauftrag
+
+- [x] Freigegebene CV-Check-Seiten DE/EN im bestehenden Stil ergänzt; vollständige Texttreue, Kontaktlinks, FAQs, Canonicals, Service-Daten und automatische Sitemap mit 26 Seiten geprüft. 27 Regeltests bestanden.
+- [x] Zwei Zielgruppenbereiche auf der Startseite DE/EN ergänzt und bei 1280/708/390 px geprüft; vorhandene Expertise mit sechs Oberstufenklassen erhalten. Die kurzen Zielgruppenbeschreibungen sind neu formuliert.
+- [ ] Schulklassen-Seite: Entscheidung zur bestehenden Freigabe abwarten; vorhandene Seite vorerst erhalten.
+- [ ] Vier Ratgeber: Titel und angekündigte freizugebende Neufassungen fehlen; Quellenprüfung und Reihenfolge warten auf diese Angaben.
+- [ ] Veröffentlichung und IndexNow erst nach ausdrücklicher Freigabe und Vercel-Deployment.
+
 - [x] SECO-Arbeitsmarktdaten automatisch aus dem jeweils neuesten Monatsreport auslesen; geprüfte Ersatzwerte behalten. Echter Abruf und 16 Regeltests erfolgreich.
 - [x] Erste Startseitenkachel auf die IT-Arbeitslosenquote (4,1 %, J62 Informatik) umstellen und Statistiktext auf «Mehr Fakten über den Arbeitsmarkt» kürzen.
 - [x] Unterseiten /arbeitsmarkt-schweiz und /en/swiss-job-market mit aktuellen SECO-Kennzahlen, Quellen und Metadaten in Desktop/Mobil und initialem HTML geprüft.

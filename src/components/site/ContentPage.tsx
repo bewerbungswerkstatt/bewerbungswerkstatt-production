@@ -17,6 +17,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
           <p className="eyebrow">{page.eyebrow}</p>
           <h1>{page.h1}</h1>
           <p className="hero-lead">{page.intro}</p>
+          {page.introParagraphs?.map((paragraph) => <p className="hero-lead" key={paragraph}>{paragraph}</p>)}
           {page.heroCta ? <a className="button button--primary" href={contact}>{page.heroCta} <ArrowRight /></a> : null}
         </div>
       </section>
@@ -63,11 +64,11 @@ export function ContentPage({ page }: { page: SeoPage }) {
           ))}
           {page.faq ? (
             <section className="content-faq">
-              <h2>{de ? "Häufige Fragen" : "Frequently asked questions"}</h2>
+              <h2>{page.faqTitle ?? (de ? "Häufige Fragen" : "Frequently asked questions")}</h2>
               {page.faq.map((f) => (
                 <details key={f.q}>
                   <summary>{f.q}</summary>
-                  <p>{f.a}</p>
+                  {f.a.split("\n\n").map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
                 </details>
               ))}
             </section>
@@ -75,8 +76,15 @@ export function ContentPage({ page }: { page: SeoPage }) {
           <aside className="content-cta">
             <h2>{page.ctaTitle}</h2>
             <p>{page.ctaText}</p>
+            {page.ctaParagraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             <a className="button button--primary" href={contact}>{page.ctaButton ?? (de ? "Kontakt aufnehmen" : "Get in touch")} <ArrowRight /></a>
           </aside>
+          {page.furtherInformation ? (
+            <section>
+              <h2>{page.furtherInformation.heading}</h2>
+              {page.furtherInformation.links?.map((link) => <p key={link.to}>{link.before}<Link className="contextual-link" to={link.to}>{link.text}</Link>{link.after}</p>)}
+            </section>
+          ) : null}
           <nav className="content-related" aria-label={de ? "Weitere Themen" : "Related topics"}>
             <h2>{de ? "Weitere Themen" : "Related topics"}</h2>
             <div>{related.map((p) => <a href={p.path} key={p.path}>{p.navLabel} <ArrowRight /></a>)}</div>

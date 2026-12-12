@@ -1,4 +1,5 @@
 import { consultationPrices, consultationTerms, expertYears } from "@/lib/verified-facts";
+import { cvCheckDe, cvCheckEn } from "./cv-check-content";
 
 const years = expertYears();
 import type { LinkProps } from "@tanstack/react-router";
@@ -22,9 +23,13 @@ export type SeoPage = {
   eyebrow: string;
   h1: string;
   intro: string;
+  introParagraphs?: string[];
   sections: SeoSection[];
   ctaTitle: string;
   ctaText: string;
+  ctaParagraphs?: string[];
+  faqTitle?: string;
+  furtherInformation?: SeoSection;
   type: "service" | "article";
   faq?: SeoFaq[];
   noEnAlternate?: boolean;
@@ -37,6 +42,8 @@ const de = (p: Omit<SeoPage, "lang">): SeoPage => ({ ...p, lang: "de" });
 const en = (p: Omit<SeoPage, "lang">): SeoPage => ({ ...p, lang: "en" });
 
 export const seoPages = {
+  cvCheckDe,
+  cvCheckEn,
   cvDe: de({
     path: "/lebenslauf-schreiben-lassen",
     alternate: "/en/swiss-cv-writing",
@@ -62,7 +69,7 @@ export const seoPages = {
       },
       {
         heading: "So arbeiten wir",
-        links: [{"before": "Wenn Sie aus dem Ausland kommen, finden Sie ergänzende ", "text": "Tipps für Bewerbungen aus Deutschland und Österreich", "to": "/ratgeber/bewerben-in-der-schweiz-aus-deutschland", "after": "."}],
+        links: [{ before: "Wenn Sie ausschliesslich Feedback zu Ihrem bestehenden CV wünschen: ", text: "Lebenslauf persönlich prüfen lassen", to: "/lebenslauf-pruefen-lassen", after: "." }, {"before": "Wenn Sie aus dem Ausland kommen, finden Sie ergänzende ", "text": "Tipps für Bewerbungen aus Deutschland und Österreich", "to": "/ratgeber/bewerben-in-der-schweiz-aus-deutschland", "after": "."}],
         paragraphs: [
           `Im Analysegespräch (CHF ${consultationPrices.analysis} inkl. MWST, bis zu ${consultationTerms.analysisMaxMinutes} Minuten, online) analysieren wir Ihre aktuellen Unterlagen und zeigen die grössten Verbesserungspotenziale. Danach überarbeiten wir Ihren Lebenslauf gemeinsam oder erstellen ihn komplett neu – auf Ihre Zielbranche zugeschnitten.`,
           "Wir sind spezialisiert auf Finance, Versicherungen, Back Office und IT und beraten Sie auf Deutsch oder Englisch.",
@@ -199,7 +206,7 @@ export const seoPages = {
       },
       {
         heading: "How we work",
-        links: [{"before": "Moving from another country? See our ", "text": "CV tips for applicants from abroad", "to": "/en/guide/applying-to-switzerland-from-abroad", "after": "."}],
+        links: [{ before: "For standalone feedback on your existing CV, explore our ", text: "personal CV review", to: "/en/cv-review-switzerland", after: "." }, {"before": "Moving from another country? See our ", "text": "CV tips for applicants from abroad", "to": "/en/guide/applying-to-switzerland-from-abroad", "after": "."}],
         paragraphs: [
           `In an online analysis meeting (CHF ${consultationPrices.analysis} incl. VAT, up to ${consultationTerms.analysisMaxMinutes} minutes) we analyse your current documents and show you the biggest improvement potential. Then we revise your CV together or create a new one – tailored to your target industry.`,
           "We specialise in finance, insurance, back office and IT roles in German-speaking Switzerland, including Zurich.",

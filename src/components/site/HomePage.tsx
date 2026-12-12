@@ -359,6 +359,9 @@ export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketDat
       <section className="services section-white" id={id(2)}>
         <div className="container container--narrow">
           <SectionHeading subline={t.servicesSub}>{t.servicesTitle}</SectionHeading>
+          <div className="audience-grid">
+            {t.audiences.map((audience, index) => <RevealBlock className="audience-card" delay={index} key={audience.title}><span className="service-icon">{index === 0 ? <ClipboardCheck /> : <GraduationCap />}</span><h3>{audience.title}</h3><p>{audience.text}</p><a className="service-more" href={audience.href}>{audience.link} <ArrowRight /></a></RevealBlock>)}
+          </div>
           <div className="service-grid">
             {t.services.map(([title, text, href], i) => <ServiceCard icon={serviceIcons[i]} title={title} delay={i % 2} href={href} more={t.more} key={title}>{text}</ServiceCard>)}
           </div>

@@ -33,3 +33,4 @@
 
 - Derive expert experience from shared mid-year start dates in `verified-facts.ts` across DE/EN home and service copy; this keeps annual updates consistent.
 - Render the German school training offer using the shared service page template with optional contact CTA labels and no invented English alternate; this preserves existing pages and metadata.
+- Keep the fixed bilingual CV-review offer in cv-check-content.ts and register it in seoPages; optional introduction, FAQ and CTA paragraphs preserve approved copy without changing older pages. Prices and durations come from verified-facts.ts.

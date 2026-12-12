@@ -35,6 +35,7 @@ export type HomeContent = {
   comparisons: Comparison[];
   servicesTitle: string;
   servicesSub: string;
+  audiences: Array<{ title: string; text: string; href: string; link: string }>;
   services: Array<[string, string, string]>;
   more: string;
   bannerAlt: string;
@@ -122,6 +123,10 @@ export const homeContent: Record<Lang, HomeContent> = {
     ],
     servicesTitle: "Unsere Dienstleistungen",
     servicesSub: "Massgeschneiderte Unterstützung in Deutsch und Englisch.",
+    audiences: [
+      { title: "Für Stellensuchende und Berufserfahrene", text: "Persönliche Unterstützung für Ihren nächsten Karriereschritt: Wir prüfen, überarbeiten oder erstellen Ihre Bewerbungsunterlagen – mit Schwerpunkt auf Tech, Finance, Versicherungen und Backoffice.", href: "/lebenslauf-pruefen-lassen", link: "Persönlichen CV-Check entdecken" },
+      { title: "Für Schülerinnen, Schüler und Schulklassen", text: "Praxisnahe Unterstützung bei der Lehrstellensuche: Lebenslauf, Motivationsschreiben und eigene Stärken verständlich darstellen. Audelia hat bereits mit sechs Oberstufenklassen an ihren Bewerbungen gearbeitet.", href: "/bewerbungstraining-schulklassen", link: "Bewerbungstraining für Schulklassen" },
+    ],
     services: [
       ["Einen CV, der beim ersten Eindruck überzeugt.", "Persönliche Analyse Ihres Lebenslaufs mit einem Experten. Wir identifizieren Schwachstellen und erarbeiten gemeinsam eine überzeugende Darstellung Ihrer Laufbahn.", "/lebenslauf-schreiben-lassen"],
       ["Ein Motivationsschreiben, das aus der Masse heraussticht", "Gemeinsam erarbeiten wir ein individuelles Motivationsschreiben, das Ihre Persönlichkeit, Ihre Qualifikationen und Ihre Motivation mit den konkreten Anforderungen der Stelle verbindet.", "/motivationsschreiben-schreiben-lassen"],
@@ -224,6 +229,10 @@ export const homeContent: Record<Lang, HomeContent> = {
     ],
     servicesTitle: "Our services",
     servicesSub: "Tailored support in German and English.",
+    audiences: [
+      { title: "For job seekers and experienced professionals", text: "Personal support for your next career step: we review, revise or create your application documents, with a focus on tech, finance, insurance and back office.", href: "/en/cv-review-switzerland", link: "Explore our personal CV review" },
+      { title: "For pupils and school classes", text: "Practical support with apprenticeship applications: presenting CVs, cover letters and personal strengths clearly. Audelia has already worked with six lower-secondary school classes on their applications.", href: "/bewerbungstraining-schulklassen", link: "School application training (German)" },
+    ],
     services: [
       ["A CV that convinces at first glance.", "Personal analysis of your CV with an expert. We identify weak points and work together on a convincing presentation of your career.", "/en/swiss-cv-writing"],
       ["A cover letter that stands out from the crowd", "Together, we develop an individual cover letter that connects your personality, qualifications and motivation with the specific requirements of the role.", "/en/cover-letter-switzerland"],
