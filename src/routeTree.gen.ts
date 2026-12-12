@@ -15,6 +15,7 @@ import { Route as BewerbungSchreibenLassenRouteImport } from './routes/bewerbung
 import { Route as LebenslaufSchreibenLassenRouteImport } from './routes/lebenslauf-schreiben-lassen'
 import { Route as MotivationsschreibenSchreibenLassenRouteImport } from './routes/motivationsschreiben-schreiben-lassen'
 import { Route as SchulenRouteImport } from './routes/schulen'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as EnIndexRouteImport } from './routes/en.index'
 import { Route as EnCoverLetterSwitzerlandRouteImport } from './routes/en.cover-letter-switzerland'
@@ -30,6 +31,7 @@ import { Route as RatgeberMotivationsschreibenSchweizRouteImport } from './route
 import { Route as EnGuideIndexRouteImport } from './routes/en.guide.index'
 import { Route as EnGuideApplyingForJobsInSwitzerlandRouteImport } from './routes/en.guide.applying-for-jobs-in-switzerland'
 import { Route as EnGuideApplyingToSwitzerlandFromAbroadRouteImport } from './routes/en.guide.applying-to-switzerland-from-abroad'
+import { Route as EnGuideCoverLetterSwitzerlandRouteImport } from './routes/en.guide.cover-letter-switzerland'
 import { Route as EnGuideSwissReferenceLetterRouteImport } from './routes/en.guide.swiss-reference-letter'
 
 const IndexRoute = IndexRouteImport.update({
@@ -63,6 +65,11 @@ const MotivationsschreibenSchreibenLassenRoute =
 const SchulenRoute = SchulenRouteImport.update({
   id: '/schulen',
   path: '/schulen',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiContactRoute = ApiContactRouteImport.update({
@@ -149,6 +156,12 @@ const EnGuideApplyingToSwitzerlandFromAbroadRoute =
     path: '/en/guide/applying-to-switzerland-from-abroad',
     getParentRoute: () => rootRouteImport,
   } as any)
+const EnGuideCoverLetterSwitzerlandRoute =
+  EnGuideCoverLetterSwitzerlandRouteImport.update({
+    id: '/en/guide/cover-letter-switzerland',
+    path: '/en/guide/cover-letter-switzerland',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const EnGuideSwissReferenceLetterRoute =
   EnGuideSwissReferenceLetterRouteImport.update({
     id: '/en/guide/swiss-reference-letter',
@@ -163,6 +176,7 @@ export interface FileRoutesByFullPath {
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/contact': typeof ApiContactRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -177,6 +191,7 @@ export interface FileRoutesByFullPath {
   '/ratgeber/': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
+  '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide/': typeof EnGuideIndexRoute
 }
@@ -187,6 +202,7 @@ export interface FileRoutesByTo {
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/contact': typeof ApiContactRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -201,6 +217,7 @@ export interface FileRoutesByTo {
   '/ratgeber': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
+  '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide': typeof EnGuideIndexRoute
 }
@@ -212,6 +229,7 @@ export interface FileRoutesById {
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/api/contact': typeof ApiContactRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -226,6 +244,7 @@ export interface FileRoutesById {
   '/ratgeber/': typeof RatgeberIndexRoute
   '/en/guide/applying-for-jobs-in-switzerland': typeof EnGuideApplyingForJobsInSwitzerlandRoute
   '/en/guide/applying-to-switzerland-from-abroad': typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
+  '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide/': typeof EnGuideIndexRoute
 }
@@ -238,6 +257,7 @@ export interface FileRouteTypes {
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
+    | '/sitemap.xml'
     | '/api/contact'
     | '/en/cover-letter-switzerland'
     | '/en/job-application-switzerland'
@@ -252,6 +272,7 @@ export interface FileRouteTypes {
     | '/ratgeber/'
     | '/en/guide/applying-for-jobs-in-switzerland'
     | '/en/guide/applying-to-switzerland-from-abroad'
+    | '/en/guide/cover-letter-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide/'
   fileRoutesByTo: FileRoutesByTo
@@ -262,6 +283,7 @@ export interface FileRouteTypes {
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
+    | '/sitemap.xml'
     | '/api/contact'
     | '/en/cover-letter-switzerland'
     | '/en/job-application-switzerland'
@@ -276,6 +298,7 @@ export interface FileRouteTypes {
     | '/ratgeber'
     | '/en/guide/applying-for-jobs-in-switzerland'
     | '/en/guide/applying-to-switzerland-from-abroad'
+    | '/en/guide/cover-letter-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide'
   id:
@@ -286,6 +309,7 @@ export interface FileRouteTypes {
     | '/lebenslauf-schreiben-lassen'
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
+    | '/sitemap.xml'
     | '/api/contact'
     | '/en/cover-letter-switzerland'
     | '/en/job-application-switzerland'
@@ -300,6 +324,7 @@ export interface FileRouteTypes {
     | '/ratgeber/'
     | '/en/guide/applying-for-jobs-in-switzerland'
     | '/en/guide/applying-to-switzerland-from-abroad'
+    | '/en/guide/cover-letter-switzerland'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide/'
   fileRoutesById: FileRoutesById
@@ -311,6 +336,7 @@ export interface RootRouteChildren {
   LebenslaufSchreibenLassenRoute: typeof LebenslaufSchreibenLassenRoute
   MotivationsschreibenSchreibenLassenRoute: typeof MotivationsschreibenSchreibenLassenRoute
   SchulenRoute: typeof SchulenRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   ApiContactRoute: typeof ApiContactRoute
   EnCoverLetterSwitzerlandRoute: typeof EnCoverLetterSwitzerlandRoute
   EnJobApplicationSwitzerlandRoute: typeof EnJobApplicationSwitzerlandRoute
@@ -325,6 +351,7 @@ export interface RootRouteChildren {
   RatgeberIndexRoute: typeof RatgeberIndexRoute
   EnGuideApplyingForJobsInSwitzerlandRoute: typeof EnGuideApplyingForJobsInSwitzerlandRoute
   EnGuideApplyingToSwitzerlandFromAbroadRoute: typeof EnGuideApplyingToSwitzerlandFromAbroadRoute
+  EnGuideCoverLetterSwitzerlandRoute: typeof EnGuideCoverLetterSwitzerlandRoute
   EnGuideSwissReferenceLetterRoute: typeof EnGuideSwissReferenceLetterRoute
   EnGuideIndexRoute: typeof EnGuideIndexRoute
 }
@@ -371,6 +398,13 @@ declare module '@tanstack/react-router' {
       path: '/schulen'
       fullPath: '/schulen'
       preLoaderRoute: typeof SchulenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/contact': {
@@ -478,6 +512,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnGuideApplyingToSwitzerlandFromAbroadRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/en/guide/cover-letter-switzerland': {
+      id: '/en/guide/cover-letter-switzerland'
+      path: '/en/guide/cover-letter-switzerland'
+      fullPath: '/en/guide/cover-letter-switzerland'
+      preLoaderRoute: typeof EnGuideCoverLetterSwitzerlandRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/guide/swiss-reference-letter': {
       id: '/en/guide/swiss-reference-letter'
       path: '/en/guide/swiss-reference-letter'
@@ -496,6 +537,7 @@ const rootRouteChildren: RootRouteChildren = {
   MotivationsschreibenSchreibenLassenRoute:
     MotivationsschreibenSchreibenLassenRoute,
   SchulenRoute: SchulenRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   ApiContactRoute: ApiContactRoute,
   EnCoverLetterSwitzerlandRoute: EnCoverLetterSwitzerlandRoute,
   EnJobApplicationSwitzerlandRoute: EnJobApplicationSwitzerlandRoute,
@@ -514,6 +556,7 @@ const rootRouteChildren: RootRouteChildren = {
     EnGuideApplyingForJobsInSwitzerlandRoute,
   EnGuideApplyingToSwitzerlandFromAbroadRoute:
     EnGuideApplyingToSwitzerlandFromAbroadRoute,
+  EnGuideCoverLetterSwitzerlandRoute: EnGuideCoverLetterSwitzerlandRoute,
   EnGuideSwissReferenceLetterRoute: EnGuideSwissReferenceLetterRoute,
   EnGuideIndexRoute: EnGuideIndexRoute,
 }

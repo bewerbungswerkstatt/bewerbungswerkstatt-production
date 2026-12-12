@@ -22,3 +22,5 @@
 - [x] Neuen Ratgeberartikel «Lebenslauf Schweiz: 7 typische Fehler» unter /ratgeber/lebenslauf-fehler-schweiz veröffentlicht (DE-only, Sitemap, BlogPosting-JSON-LD, Rücklink auf Lebenslauf-Leistungsseite).
 - [ ] Neuen Artikel nach Vercel-Deployment live prüfen; Live-Schaltung nur mit ausdrücklicher Freigabe des Kunden.
 - [x] Hauptmenü um «Herausforderung»/«Lösung» (DE) bzw. «Challenge»/«Solution» (EN) gekürzt; Hamburger-Menü neu auch in der fixierten Leiste nach dem Scrollen – DE/EN bei 390/624/1280 px geprüft.
+- [x] Automatische Sitemap aus öffentlichen Seiten mit Sprachverweisen und geprüften Änderungsdaten eingerichtet; 21 URLs und Ausschlüsse geprüft. Englischen Motivationsschreiben-Ratgeber mit Kachel und DE/EN-Sprachwechsel auf Desktop/Mobil geprüft; 20 Tests erfolgreich.
+- [ ] Automatische Sitemap und englischen Ratgeber nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).

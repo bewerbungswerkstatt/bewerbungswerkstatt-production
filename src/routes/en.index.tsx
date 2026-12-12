@@ -5,6 +5,7 @@ import { getLabourMarket } from "@/lib/labour-market.functions";
 import { homeHead } from "@/lib/home-head";
 
 export const Route = createFileRoute("/en/")({
+  staticData: { sitemap: true },
   head: () => homeHead("en"),
   loader: () => getLabourMarket(),
   staleTime: 60 * 60 * 1000,

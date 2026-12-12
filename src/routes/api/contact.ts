@@ -14,6 +14,7 @@ const escapeHtml = (value: string) =>
 const SAFE_ERROR = "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.";
 
 export const Route = createFileRoute("/api/contact")({
+  staticData: { sitemap: false },
   server: {
     handlers: {
       POST: async ({ request }) => {

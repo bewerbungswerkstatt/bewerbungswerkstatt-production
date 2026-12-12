@@ -3,6 +3,7 @@ import { ContentPage } from "@/components/site/ContentPage";
 import { seoHead, seoPages } from "@/lib/seo-pages";
 
 export const Route = createFileRoute("/ratgeber/bewerben-in-der-schweiz")({
+  staticData: { sitemap: true },
   head: () => seoHead(seoPages.guideDe),
   component: () => <ContentPage page={seoPages.guideDe} />,
 });

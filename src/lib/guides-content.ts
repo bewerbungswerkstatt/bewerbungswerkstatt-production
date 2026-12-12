@@ -17,6 +17,7 @@ export const guidesContent = {
     title: "Guides to applying for jobs in Switzerland",
     intro: "Practical advice on CVs, application documents and job searching – for Swiss applicants and people applying from abroad.",
     cards: [
+      { page: seoPages.motivationEn, category: "Cover letters", title: "Cover Letter in Switzerland: What Really Matters", text: "Introductions, structure, relevant strengths and common mistakes – with a practical checklist." },
       { page: seoPages.zeugnisEn, category: "Reference letters", title: "Understanding Swiss reference letters", text: "Which references belong in your application dossier and what to look out for." },
       { page: seoPages.guideEn, category: "Application dossier", title: "Applying for jobs in Switzerland", text: "Essential documents, Swiss spelling and additional details for international applicants." },
       { page: seoPages.zuzugEn, category: "Applying from abroad", title: "Applying to Switzerland from abroad", text: "Key differences in CVs, cover letters and language when moving to Switzerland." },

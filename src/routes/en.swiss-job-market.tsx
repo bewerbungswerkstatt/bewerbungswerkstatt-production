@@ -4,6 +4,7 @@ import { getLabourMarket } from "@/lib/labour-market.functions";
 import { labourMarketHead } from "@/lib/labour-market-head";
 
 export const Route = createFileRoute("/en/swiss-job-market")({
+  staticData: { sitemap: true },
   head: () => labourMarketHead("en"),
   loader: () => getLabourMarket(),
   staleTime: 60 * 60 * 1000,
