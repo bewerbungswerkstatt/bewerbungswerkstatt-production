@@ -75,7 +75,7 @@ export const homeContent: Record<Lang, HomeContent> = {
       ["#angebot", "Angebot"],
       ["/bewerbungstraining-schulklassen", "Schulklassen"],
       ["#preise", "Preise"],
-      ["#experten", "Experten"],
+      ["/ueber-uns", "Über uns"],
       ["#kontakt", "Kontakt"],
     ],
     sectionIds: ["herausforderung", "loesung", "angebot", "preise", "experten", "kontakt"],
@@ -181,7 +181,7 @@ export const homeContent: Record<Lang, HomeContent> = {
     menu: [
       ["#services", "Services"],
       ["#pricing", "Pricing"],
-      ["#experts", "Experts"],
+      ["/en/about-us", "About us"],
       ["#contact", "Contact"],
     ],
     sectionIds: ["challenge", "solution", "services", "pricing", "experts", "contact"],

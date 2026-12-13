@@ -1,5 +1,13 @@
 # Suchoptimierungen
 
+## Über-uns-Seite
+
+- [x] Freigegebenen deutschen Text ohne Beidennungen übernehmen und englische Fassung ergänzen.
+- [x] Audelias Doppelnamen «Babbev-Pittet» in allen öffentlichen Nennungen verwenden.
+- [x] Separate DE/EN-Seiten mit Porträts, Kontaktaufruf, Canonical, Hreflang und AboutPage-/Person-Daten anlegen.
+- [x] Startseiten-, Unterseiten-, Mobil- und Footer-Navigation um «Über uns» beziehungsweise «About us» ergänzen.
+- [ ] Nach Vercel-Deployment Live-Seiten prüfen und über IndexNow melden.
+
 ## Einheitliche Personenbezeichnungen
 
 - [x] Deutsche Beidnennungen und alternative Personenformen vereinheitlicht, inklusive Quellenbeschriftungen. Audelias Titel unverändert; sechs betroffene Seiten sowie Schulklassen bei 708 px in der Vorschau geprüft.

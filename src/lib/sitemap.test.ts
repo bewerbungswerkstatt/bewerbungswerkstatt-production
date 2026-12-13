@@ -36,6 +36,14 @@ test("sitemap does not invent lastmod and escapes XML", () => {
   assert.equal(sitemapXML("https://www.bewerbungswerkstatt.ch", [{ path: "/guide", alternates: [{ hrefLang: "en", href: 'https://example.com/?a=1&b=2' }] }]).includes("&amp;"), true);
 });
 
+test("about pages share reciprocal sitemap alternates", () => {
+  const paths = ["/ueber-uns", "/en/about-us"];
+  const german = sitemapPageMetadata(paths[0]!, paths);
+  const english = sitemapPageMetadata(paths[1]!, paths);
+  assert.deepEqual(german.alternates, english.alternates);
+  assert.deepEqual(german.alternates?.map((entry) => new URL(entry.href).pathname), [paths[0], paths[1], paths[0]]);
+});
+
 test("standalone CV review translations have reciprocal sitemap alternates, distinct from writing services", () => {
   const paths = ["/lebenslauf-pruefen-lassen", "/en/cv-review-switzerland", "/lebenslauf-schreiben-lassen", "/en/swiss-cv-writing"];
   const german = sitemapPageMetadata(paths[0]!, paths);

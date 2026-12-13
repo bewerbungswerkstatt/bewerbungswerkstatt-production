@@ -387,6 +387,16 @@ footer.site-footer { justify-content: space-between; gap: 24px; flex-wrap: wrap;
 @media (max-width: 980px) { .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .guide-grid { grid-template-columns: 1fr; } .guide-card { min-height: 260px; } }
 
+/* About page */
+.about-people { margin-top: 40px; }
+.about-person { align-items: start; margin-bottom: 56px; }
+.about-person h3 { margin-top: 0; }
+.about-person p:last-child { margin-bottom: 0; }
+.about-principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; margin-top: 28px; }
+.content-body .about-principles section { margin-bottom: 0; }
+.content-body .about-principles h3 { margin-top: 0; }
+@media (max-width: 700px) { .about-principles { grid-template-columns: 1fr; gap: 28px; } }
+
 /* Labour market page */
 .lm-section h3 { margin-top: 32px; }
 .lm-formula { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px; margin: 24px 0 8px; padding: 28px 20px; background: var(--card); border-left: 4px solid var(--primary); border-radius: 8px; box-shadow: 0 2px 8px oklch(0.15 0.02 255 / .05); font-weight: 600; }

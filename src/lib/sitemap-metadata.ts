@@ -2,6 +2,7 @@ import { seoHead, seoPages } from "./seo-pages";
 import { homeHead } from "./home-head";
 import { guidesHead } from "./guides-content";
 import { labourMarketHead } from "./labour-market-head";
+import { aboutHead } from "./about-content";
 import type { SitemapEntry } from "./sitemap";
 
 // URLs come from the router; language relationships and real content dates come
@@ -12,6 +13,7 @@ export function sitemapHeadForPath(path: string) {
     : path === "/" || path === "/en" ? homeHead(path === "/" ? "de" : "en")
     : path === "/ratgeber" || path === "/en/guide" ? guidesHead(path === "/ratgeber" ? "de" : "en")
     : path === "/arbeitsmarkt-schweiz" || path === "/en/swiss-job-market" ? labourMarketHead(path === "/arbeitsmarkt-schweiz" ? "de" : "en")
+    : path === "/ueber-uns" || path === "/en/about-us" ? aboutHead(path === "/ueber-uns" ? "de" : "en")
     : undefined;
 }
 

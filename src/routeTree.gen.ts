@@ -18,8 +18,10 @@ import { Route as LebenslaufSchreibenLassenRouteImport } from './routes/lebensla
 import { Route as MotivationsschreibenSchreibenLassenRouteImport } from './routes/motivationsschreiben-schreiben-lassen'
 import { Route as SchulenRouteImport } from './routes/schulen'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as UeberUnsRouteImport } from './routes/ueber-uns'
 import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as EnIndexRouteImport } from './routes/en.index'
+import { Route as EnAboutUsRouteImport } from './routes/en.about-us'
 import { Route as EnCoverLetterSwitzerlandRouteImport } from './routes/en.cover-letter-switzerland'
 import { Route as EnCvReviewSwitzerlandRouteImport } from './routes/en.cv-review-switzerland'
 import { Route as EnJobApplicationSwitzerlandRouteImport } from './routes/en.job-application-switzerland'
@@ -89,6 +91,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const UeberUnsRoute = UeberUnsRouteImport.update({
+  id: '/ueber-uns',
+  path: '/ueber-uns',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiContactRoute = ApiContactRouteImport.update({
   id: '/api/contact',
   path: '/api/contact',
@@ -97,6 +104,11 @@ const ApiContactRoute = ApiContactRouteImport.update({
 const EnIndexRoute = EnIndexRouteImport.update({
   id: '/en/',
   path: '/en/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnAboutUsRoute = EnAboutUsRouteImport.update({
+  id: '/en/about-us',
+  path: '/en/about-us',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnCoverLetterSwitzerlandRoute =
@@ -218,7 +230,9 @@ export interface FileRoutesByFullPath {
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
+  '/en/about-us': typeof EnAboutUsRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/cv-review-switzerland': typeof EnCvReviewSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -250,7 +264,9 @@ export interface FileRoutesByTo {
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
+  '/en/about-us': typeof EnAboutUsRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/cv-review-switzerland': typeof EnCvReviewSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -283,7 +299,9 @@ export interface FileRoutesById {
   '/motivationsschreiben-schreiben-lassen': typeof MotivationsschreibenSchreibenLassenRoute
   '/schulen': typeof SchulenRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
+  '/en/about-us': typeof EnAboutUsRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/cv-review-switzerland': typeof EnCvReviewSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -317,7 +335,9 @@ export interface FileRouteTypes {
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
     | '/sitemap.xml'
+    | '/ueber-uns'
     | '/api/contact'
+    | '/en/about-us'
     | '/en/cover-letter-switzerland'
     | '/en/cv-review-switzerland'
     | '/en/job-application-switzerland'
@@ -349,7 +369,9 @@ export interface FileRouteTypes {
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
     | '/sitemap.xml'
+    | '/ueber-uns'
     | '/api/contact'
+    | '/en/about-us'
     | '/en/cover-letter-switzerland'
     | '/en/cv-review-switzerland'
     | '/en/job-application-switzerland'
@@ -381,7 +403,9 @@ export interface FileRouteTypes {
     | '/motivationsschreiben-schreiben-lassen'
     | '/schulen'
     | '/sitemap.xml'
+    | '/ueber-uns'
     | '/api/contact'
+    | '/en/about-us'
     | '/en/cover-letter-switzerland'
     | '/en/cv-review-switzerland'
     | '/en/job-application-switzerland'
@@ -414,7 +438,9 @@ export interface RootRouteChildren {
   MotivationsschreibenSchreibenLassenRoute: typeof MotivationsschreibenSchreibenLassenRoute
   SchulenRoute: typeof SchulenRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  UeberUnsRoute: typeof UeberUnsRoute
   ApiContactRoute: typeof ApiContactRoute
+  EnAboutUsRoute: typeof EnAboutUsRoute
   EnCoverLetterSwitzerlandRoute: typeof EnCoverLetterSwitzerlandRoute
   EnCvReviewSwitzerlandRoute: typeof EnCvReviewSwitzerlandRoute
   EnJobApplicationSwitzerlandRoute: typeof EnJobApplicationSwitzerlandRoute
@@ -502,6 +528,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ueber-uns': {
+      id: '/ueber-uns'
+      path: '/ueber-uns'
+      fullPath: '/ueber-uns'
+      preLoaderRoute: typeof UeberUnsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/contact': {
       id: '/api/contact'
       path: '/api/contact'
@@ -514,6 +547,13 @@ declare module '@tanstack/react-router' {
       path: '/en'
       fullPath: '/en/'
       preLoaderRoute: typeof EnIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/about-us': {
+      id: '/en/about-us'
+      path: '/en/about-us'
+      fullPath: '/en/about-us'
+      preLoaderRoute: typeof EnAboutUsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/cover-letter-switzerland': {
@@ -663,7 +703,9 @@ const rootRouteChildren: RootRouteChildren = {
     MotivationsschreibenSchreibenLassenRoute,
   SchulenRoute: SchulenRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  UeberUnsRoute: UeberUnsRoute,
   ApiContactRoute: ApiContactRoute,
+  EnAboutUsRoute: EnAboutUsRoute,
   EnCoverLetterSwitzerlandRoute: EnCoverLetterSwitzerlandRoute,
   EnCvReviewSwitzerlandRoute: EnCvReviewSwitzerlandRoute,
   EnJobApplicationSwitzerlandRoute: EnJobApplicationSwitzerlandRoute,

@@ -8,9 +8,10 @@ type ContentHeaderProps = {
   /** Ziel des Sprachwechsels; null blendet den Wechsel aus. */
   langSwitch: string | null;
   guidesCurrent?: boolean;
+  aboutCurrent?: boolean;
 };
 
-export function ContentHeader({ lang, langSwitch, guidesCurrent = false }: ContentHeaderProps) {
+export function ContentHeader({ lang, langSwitch, guidesCurrent = false, aboutCurrent = false }: ContentHeaderProps) {
   const de = lang === "de";
   const home = de ? "/" : "/en";
   const contact = de ? "/#kontakt" : "/en#contact";
@@ -29,6 +30,11 @@ export function ContentHeader({ lang, langSwitch, guidesCurrent = false }: Conte
     };
   }, [menuOpen]);
 
+  const aboutLink = de ? (
+    <Link to="/ueber-uns" {...(aboutCurrent ? { "aria-current": "page" as const } : {})}>Über uns</Link>
+  ) : (
+    <Link to="/en/about-us" {...(aboutCurrent ? { "aria-current": "page" as const } : {})}>About us</Link>
+  );
   const guidesLink = de ? (
     <Link to="/ratgeber" {...(guidesCurrent ? { "aria-current": "page" as const } : {})}>Ratgeber</Link>
   ) : (
@@ -48,6 +54,7 @@ export function ContentHeader({ lang, langSwitch, guidesCurrent = false }: Conte
         <div className="content-header__actions">
           <nav aria-label="Navigation">
             <a href={home}>{de ? "Startseite" : "Home"}</a>
+            {aboutLink}
             {guidesLink}
             {langLink}
           </nav>
@@ -71,6 +78,11 @@ export function ContentHeader({ lang, langSwitch, guidesCurrent = false }: Conte
           <button className="menu-close" type="button" aria-label={de ? "Menü schliessen" : "Close menu"} onClick={() => setMenuOpen(false)}><X /></button>
           <nav>
             <a href={home} onClick={() => setMenuOpen(false)}>{de ? "Startseite" : "Home"}</a>
+            {de ? (
+              <Link to="/ueber-uns" onClick={() => setMenuOpen(false)}>Über uns</Link>
+            ) : (
+              <Link to="/en/about-us" onClick={() => setMenuOpen(false)}>About us</Link>
+            )}
             {de ? (
               <Link to="/ratgeber" onClick={() => setMenuOpen(false)}>Ratgeber</Link>
             ) : (
