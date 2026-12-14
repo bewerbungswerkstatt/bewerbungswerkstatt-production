@@ -1114,7 +1114,7 @@ export const zuzugDe: SeoPage =
       "heading": "5. Umzug, Arbeitsort und Verfügbarkeit berücksichtigen",
       "paragraphs": [
         "Wenn Sie noch nicht in der Schweiz wohnen, kann Ihre Verfügbarkeit für den Arbeitgeber eine wichtige Frage sein.",
-        "Überlegen Sie deshalb frühzeitig, ob Sie für eine neue Stelle umziehen möchten oder eine Tätigkeit als Grenzgängerin beziehungsweise Grenzgänger planen.",
+        "Überlegen Sie deshalb frühzeitig, ob Sie für eine neue Stelle umziehen möchten oder eine Tätigkeit als Grenzgänger planen.",
         "Auch der mögliche Stellenantritt sollte realistisch eingeschätzt werden.",
         "Je nach Situation können Kündigungsfrist, Wohnungssuche, Arbeitsweg und notwendige Bewilligungen Einfluss darauf haben, wann Sie eine neue Tätigkeit aufnehmen können.",
         "Solche Informationen sollten Sie bei Bedarf verständlich und nachvollziehbar kommunizieren.",

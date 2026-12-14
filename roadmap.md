@@ -11,6 +11,8 @@
 ## Einheitliche Personenbezeichnungen
 
 - [x] Deutsche Beidnennungen und alternative Personenformen vereinheitlicht, inklusive Quellenbeschriftungen. Audelias Titel unverändert; sechs betroffene Seiten sowie Schulklassen bei 708 px in der Vorschau geprüft.
+- [x] Verbleibende weibliche Rollenformen «Kundin» und «Grenzgängerin» bereinigt; vollständige Quelltextsuche und Vorschau ohne weitere weibliche Rollenformen, Audelias persönlicher Titel unverändert.
+- [x] Neuen Abschnitt zu Lehrstell- und Schnupperbewerbungen ganz oben unter «Wobei ich Schulklassen unterstütze» ergänzt und auf Desktop/Mobil geprüft.
 
 ## Persönlicher CV-Check – Vorschauauftrag
 

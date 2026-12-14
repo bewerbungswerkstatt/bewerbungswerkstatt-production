@@ -33,7 +33,7 @@ const zurichAsset = { url: "/images/zurich-panorama.jpeg" };
 const reviews = [
   ["«Ich bin sehr zufrieden mit unserer Zusammenarbeit und finde, dass du die CVs und Motivationsschreiben sehr professionell erstellst. Was ich auch sehr gut finde, ist, dass deine Bewerbungsunterlagen trotz all den KI-Technologien, die es gibt, menschlich und authentisch aufgebaut sind, das merkt man!»", "Wladimir F."],
   ["«Ich bin absolut fasziniert von dem Motivationsschreiben von Audelia. Ich hatte sogar mein erstes Interview meiner jetzigen Stelle Dank ihr!»", "Basil N."],
-  ["«Ich bin schon mehrere Jahre Kundin von Bewerbungswerkstatt und habe bereits einige Interviews ergattert dank ihren Bewerbungsdossiers. :) »", "Melissa H."],
+  ["«Ich bin schon mehrere Jahre Kunde von Bewerbungswerkstatt und habe bereits einige Interviews ergattert dank ihren Bewerbungsdossiers. :) »", "Melissa H."],
   ["«Ich habe die Beratung und die Dossier-Updates sehr geschätzt. Das Team kennt ihr Businessbereich sehr gut.»", "Emilie H."],
   ["«Ich bin absolut zufrieden mit den Ratschlägen und natürlich mit meinen neuen Bewerbungsunterlagen, mit denen ich sofort erste Interviews ergattert habe.»", "Sarah M."],
   ["«Sehr speditiv, setzt eigene und Kundenmeinung effizient und präzise um. Sehr netter Kontakt. Danke💪»", "Belinda S."],

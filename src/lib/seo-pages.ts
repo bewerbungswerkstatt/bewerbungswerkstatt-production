@@ -915,6 +915,7 @@ export const seoPages = {
         heading: "Wobei ich Schulklassen unterstütze",
         paragraphs: ["Die Inhalte können auf den aktuellen Stand und die Bedürfnisse der Klasse abgestimmt werden."],
         subsections: [
+          { title: "Auf was kommt es bei Lehrstell- und Schnupperbewerbungen an?", paragraphs: ["Wir besprechen, worauf Lehrbetriebe bei der Sichtung und Auswahl von Bewerbungen achten, welche Informationen besonders wichtig sind und wie eine sorgfältig vorbereitete Bewerbung einen guten ersten Eindruck hinterlassen kann."] },
           { title: "Lebenslauf erstellen und verbessern", paragraphs: ["Wie ist ein Lebenslauf aufgebaut? Welche Angaben sind wichtig? Und wie können Jugendliche ihre bisherigen Erfahrungen, schulischen Kenntnisse und persönlichen Stärken verständlich darstellen?"] },
           { title: "Motivationsschreiben verstehen", paragraphs: ["Weshalb ist ein individuell verfasstes Motivationsschreiben wichtig? Wie lässt sich ein Bezug zur gewünschten Lehrstelle herstellen und was sollte man bei allgemeinen Standardformulierungen beachten?"] },
           { title: "Bewerbungsunterlagen überprüfen", paragraphs: ["Worauf achten Unternehmen bei Bewerbungsunterlagen? Welche typischen Fehler lassen sich vermeiden und weshalb sind eine klare Struktur und eine sorgfältige Gestaltung wichtig?"] },
