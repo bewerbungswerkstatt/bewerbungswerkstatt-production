@@ -1,3 +1,10 @@
+# Startseite: Kennzahl, Vergleich und Bewertungen
+
+- [x] Automatisches schweizweites Stellensuchenden-Verhältnis mit einer Dezimalstelle anzeigen; Vorschau zeigt 6,0 : 1.
+- [x] Vergleich auf drei Einträge kürzen und vollständige DE/EN-Unterseiten mit allen zehn Einträgen verlinken.
+- [x] Ruhige Bewertungskarten nach Vorlage, mobil zwei / Desktop drei, mit Mehr-/Weniger-Anzeige für alle neun Bewertungen.
+- [x] 31 Tests bestanden; DE/EN bei 1280, 708 und 390 px geprüft: Kennzahl, Auf-/Zuklappen, Vergleichslinks, Canonicals, Sitemap und keine Überbreite.
+
 # Suchoptimierungen
 
 ## Über-uns-Seite

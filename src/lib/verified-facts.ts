@@ -48,6 +48,10 @@ export function formatSeekersPerVacancy(lang: "de" | "en", market: LabourMarketD
   return seekersPerReportedVacancy(market).toFixed(1).replace(".", lang === "de" ? "," : ".");
 }
 
+export function formatSeekersRatio(lang: "de" | "en", market: LabourMarketData) {
+  return `${formatSeekersPerVacancy(lang, market)} : 1`;
+}
+
 export function formatNumber(value: number, lang: "de" | "en") {
   if (lang === "en") return value.toLocaleString("en-GB");
   return String(value).replace(/\B(?=(\d{3})+(?!\d))/g, "’");

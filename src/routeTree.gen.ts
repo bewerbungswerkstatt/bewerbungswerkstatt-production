@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ArbeitsmarktSchweizRouteImport } from './routes/arbeitsmarkt-schweiz'
 import { Route as BewerbungSchreibenLassenRouteImport } from './routes/bewerbung-schreiben-lassen'
+import { Route as BewerbungVergleichRouteImport } from './routes/bewerbung-vergleich'
 import { Route as BewerbungstrainingSchulklassenRouteImport } from './routes/bewerbungstraining-schulklassen'
 import { Route as LebenslaufPruefenLassenRouteImport } from './routes/lebenslauf-pruefen-lassen'
 import { Route as LebenslaufSchreibenLassenRouteImport } from './routes/lebenslauf-schreiben-lassen'
@@ -22,6 +23,7 @@ import { Route as UeberUnsRouteImport } from './routes/ueber-uns'
 import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as EnIndexRouteImport } from './routes/en.index'
 import { Route as EnAboutUsRouteImport } from './routes/en.about-us'
+import { Route as EnApplicationComparisonRouteImport } from './routes/en.application-comparison'
 import { Route as EnCoverLetterSwitzerlandRouteImport } from './routes/en.cover-letter-switzerland'
 import { Route as EnCvReviewSwitzerlandRouteImport } from './routes/en.cv-review-switzerland'
 import { Route as EnJobApplicationSwitzerlandRouteImport } from './routes/en.job-application-switzerland'
@@ -58,6 +60,11 @@ const BewerbungSchreibenLassenRoute =
     path: '/bewerbung-schreiben-lassen',
     getParentRoute: () => rootRouteImport,
   } as any)
+const BewerbungVergleichRoute = BewerbungVergleichRouteImport.update({
+  id: '/bewerbung-vergleich',
+  path: '/bewerbung-vergleich',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BewerbungstrainingSchulklassenRoute =
   BewerbungstrainingSchulklassenRouteImport.update({
     id: '/bewerbungstraining-schulklassen',
@@ -109,6 +116,11 @@ const EnIndexRoute = EnIndexRouteImport.update({
 const EnAboutUsRoute = EnAboutUsRouteImport.update({
   id: '/en/about-us',
   path: '/en/about-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnApplicationComparisonRoute = EnApplicationComparisonRouteImport.update({
+  id: '/en/application-comparison',
+  path: '/en/application-comparison',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnCoverLetterSwitzerlandRoute =
@@ -224,6 +236,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
+  '/bewerbung-vergleich': typeof BewerbungVergleichRoute
   '/bewerbungstraining-schulklassen': typeof BewerbungstrainingSchulklassenRoute
   '/lebenslauf-pruefen-lassen': typeof LebenslaufPruefenLassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
@@ -233,6 +246,7 @@ export interface FileRoutesByFullPath {
   '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
   '/en/about-us': typeof EnAboutUsRoute
+  '/en/application-comparison': typeof EnApplicationComparisonRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/cv-review-switzerland': typeof EnCvReviewSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -258,6 +272,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
+  '/bewerbung-vergleich': typeof BewerbungVergleichRoute
   '/bewerbungstraining-schulklassen': typeof BewerbungstrainingSchulklassenRoute
   '/lebenslauf-pruefen-lassen': typeof LebenslaufPruefenLassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
@@ -267,6 +282,7 @@ export interface FileRoutesByTo {
   '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
   '/en/about-us': typeof EnAboutUsRoute
+  '/en/application-comparison': typeof EnApplicationComparisonRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/cv-review-switzerland': typeof EnCvReviewSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -293,6 +309,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/arbeitsmarkt-schweiz': typeof ArbeitsmarktSchweizRoute
   '/bewerbung-schreiben-lassen': typeof BewerbungSchreibenLassenRoute
+  '/bewerbung-vergleich': typeof BewerbungVergleichRoute
   '/bewerbungstraining-schulklassen': typeof BewerbungstrainingSchulklassenRoute
   '/lebenslauf-pruefen-lassen': typeof LebenslaufPruefenLassenRoute
   '/lebenslauf-schreiben-lassen': typeof LebenslaufSchreibenLassenRoute
@@ -302,6 +319,7 @@ export interface FileRoutesById {
   '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
   '/en/about-us': typeof EnAboutUsRoute
+  '/en/application-comparison': typeof EnApplicationComparisonRoute
   '/en/cover-letter-switzerland': typeof EnCoverLetterSwitzerlandRoute
   '/en/cv-review-switzerland': typeof EnCvReviewSwitzerlandRoute
   '/en/job-application-switzerland': typeof EnJobApplicationSwitzerlandRoute
@@ -329,6 +347,7 @@ export interface FileRouteTypes {
     | '/'
     | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
+    | '/bewerbung-vergleich'
     | '/bewerbungstraining-schulklassen'
     | '/lebenslauf-pruefen-lassen'
     | '/lebenslauf-schreiben-lassen'
@@ -338,6 +357,7 @@ export interface FileRouteTypes {
     | '/ueber-uns'
     | '/api/contact'
     | '/en/about-us'
+    | '/en/application-comparison'
     | '/en/cover-letter-switzerland'
     | '/en/cv-review-switzerland'
     | '/en/job-application-switzerland'
@@ -363,6 +383,7 @@ export interface FileRouteTypes {
     | '/'
     | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
+    | '/bewerbung-vergleich'
     | '/bewerbungstraining-schulklassen'
     | '/lebenslauf-pruefen-lassen'
     | '/lebenslauf-schreiben-lassen'
@@ -372,6 +393,7 @@ export interface FileRouteTypes {
     | '/ueber-uns'
     | '/api/contact'
     | '/en/about-us'
+    | '/en/application-comparison'
     | '/en/cover-letter-switzerland'
     | '/en/cv-review-switzerland'
     | '/en/job-application-switzerland'
@@ -397,6 +419,7 @@ export interface FileRouteTypes {
     | '/'
     | '/arbeitsmarkt-schweiz'
     | '/bewerbung-schreiben-lassen'
+    | '/bewerbung-vergleich'
     | '/bewerbungstraining-schulklassen'
     | '/lebenslauf-pruefen-lassen'
     | '/lebenslauf-schreiben-lassen'
@@ -406,6 +429,7 @@ export interface FileRouteTypes {
     | '/ueber-uns'
     | '/api/contact'
     | '/en/about-us'
+    | '/en/application-comparison'
     | '/en/cover-letter-switzerland'
     | '/en/cv-review-switzerland'
     | '/en/job-application-switzerland'
@@ -432,6 +456,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ArbeitsmarktSchweizRoute: typeof ArbeitsmarktSchweizRoute
   BewerbungSchreibenLassenRoute: typeof BewerbungSchreibenLassenRoute
+  BewerbungVergleichRoute: typeof BewerbungVergleichRoute
   BewerbungstrainingSchulklassenRoute: typeof BewerbungstrainingSchulklassenRoute
   LebenslaufPruefenLassenRoute: typeof LebenslaufPruefenLassenRoute
   LebenslaufSchreibenLassenRoute: typeof LebenslaufSchreibenLassenRoute
@@ -441,6 +466,7 @@ export interface RootRouteChildren {
   UeberUnsRoute: typeof UeberUnsRoute
   ApiContactRoute: typeof ApiContactRoute
   EnAboutUsRoute: typeof EnAboutUsRoute
+  EnApplicationComparisonRoute: typeof EnApplicationComparisonRoute
   EnCoverLetterSwitzerlandRoute: typeof EnCoverLetterSwitzerlandRoute
   EnCvReviewSwitzerlandRoute: typeof EnCvReviewSwitzerlandRoute
   EnJobApplicationSwitzerlandRoute: typeof EnJobApplicationSwitzerlandRoute
@@ -484,6 +510,13 @@ declare module '@tanstack/react-router' {
       path: '/bewerbung-schreiben-lassen'
       fullPath: '/bewerbung-schreiben-lassen'
       preLoaderRoute: typeof BewerbungSchreibenLassenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bewerbung-vergleich': {
+      id: '/bewerbung-vergleich'
+      path: '/bewerbung-vergleich'
+      fullPath: '/bewerbung-vergleich'
+      preLoaderRoute: typeof BewerbungVergleichRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/bewerbungstraining-schulklassen': {
@@ -554,6 +587,13 @@ declare module '@tanstack/react-router' {
       path: '/en/about-us'
       fullPath: '/en/about-us'
       preLoaderRoute: typeof EnAboutUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/application-comparison': {
+      id: '/en/application-comparison'
+      path: '/en/application-comparison'
+      fullPath: '/en/application-comparison'
+      preLoaderRoute: typeof EnApplicationComparisonRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/cover-letter-switzerland': {
@@ -696,6 +736,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ArbeitsmarktSchweizRoute: ArbeitsmarktSchweizRoute,
   BewerbungSchreibenLassenRoute: BewerbungSchreibenLassenRoute,
+  BewerbungVergleichRoute: BewerbungVergleichRoute,
   BewerbungstrainingSchulklassenRoute: BewerbungstrainingSchulklassenRoute,
   LebenslaufPruefenLassenRoute: LebenslaufPruefenLassenRoute,
   LebenslaufSchreibenLassenRoute: LebenslaufSchreibenLassenRoute,
@@ -706,6 +747,7 @@ const rootRouteChildren: RootRouteChildren = {
   UeberUnsRoute: UeberUnsRoute,
   ApiContactRoute: ApiContactRoute,
   EnAboutUsRoute: EnAboutUsRoute,
+  EnApplicationComparisonRoute: EnApplicationComparisonRoute,
   EnCoverLetterSwitzerlandRoute: EnCoverLetterSwitzerlandRoute,
   EnCvReviewSwitzerlandRoute: EnCvReviewSwitzerlandRoute,
   EnJobApplicationSwitzerlandRoute: EnJobApplicationSwitzerlandRoute,

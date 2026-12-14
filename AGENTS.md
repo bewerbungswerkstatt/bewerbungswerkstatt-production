@@ -11,7 +11,8 @@
 
 ## Project architecture
 
-- Mobile reviews use native horizontal scrolling with requestAnimationFrame autoplay and repeated cards; suspend autoplay during touch gestures so swiping never requires pressing pause. Keep desktop marquee animation and reduced-motion controls intact.
+- Reviews use a static CSS grid with a local expand/collapse control and CSS-controlled initial mobile/desktop limits, avoiding hydration-dependent counts and duplicate cards.
+- Full comparison pages reuse the localized homepage comparison data and provide reciprocal metadata to keep both views consistent.
 
 - Scope site-footer styling to `.site-footer`, never the `footer` element, so article source notes retain their own readable layout and light-surface contrast.
 

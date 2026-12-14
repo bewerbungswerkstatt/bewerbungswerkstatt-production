@@ -3,6 +3,7 @@ import type { HomeContent, Lang } from "@/lib/home-content";
 import {
   formatMarketText,
   formatPercent,
+  formatSeekersRatio,
   type LabourMarketData,
 } from "@/lib/verified-facts";
 
@@ -47,7 +48,7 @@ export function MarketStats({ t, lang, market }: { t: HomeContent; lang: Lang; m
   return (
     <div ref={ref} className={`market-grid ${visible ? "market-grid--visible" : ""}`}>
       <MarketStatCard value={formatPercent(market.itUnemploymentRate, lang)} title={text(t.stats[0][0])} text={text(t.stats[0][1])} />
-      <MarketStatCard value={text(t.stats[1][0])} title={text(t.stats[1][1])} text={text(t.stats[1][2])} />
+      <MarketStatCard value={formatSeekersRatio(lang, market)} title={text(t.stats[1][1])} text={text(t.stats[1][2])} />
       <MarketStatCard value={t.stats[2][0]} title={t.stats[2][1]} text={t.stats[2][2]} />
     </div>
   );

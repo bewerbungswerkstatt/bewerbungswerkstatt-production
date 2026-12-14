@@ -95,11 +95,11 @@ export const homeContent: Record<Lang, HomeContent> = {
     marketSub: "Aktuelle Zahlen und Herausforderungen für Stellensuchende – Stand {period}.",
     stats: [
       ["Arbeitslosenquote: {itSector}", "Nach Wirtschaftszweig des letzten Arbeitgebers, Stand {period}. Die Branchenquote ist laut SECO leicht überschätzt und nicht direkt mit der allgemeinen Arbeitslosenquote vergleichbar."],
-      ["{itUnemployed}", "Registrierte Arbeitslose: {itSector}", "Nach Wirtschaftszweig des letzten Arbeitgebers, Stand {period}. Dies ist nicht die Gesamtzahl aller Stellensuchenden in IT-Berufen."],
+      ["{seekersRatio}", "Stellensuchende pro gemeldete offene Stelle", "{seekers} registrierte Stellensuchende und {vacancies} gemeldete offene Stellen in der Schweiz, Stand {period}. Das Verhältnis beschreibt Bestände, nicht Bewerbungen pro Stelle."],
       ["1’000", "Bewerber auf eine Entwicklerstelle – im Spitzenfall", "Gemäss unserer eigenen Umfrage. Die meisten Entwicklerstellen erhalten rund 100 Bewerbungen."],
     ],
     marketMore: "Mehr Fakten über den Arbeitsmarkt",
-    sources: ["Quelle: SECO, Die Lage auf dem Arbeitsmarkt, {period} – Tabellen 11 und 12 · Bewerbungszahlen: eigene Umfrage."],
+    sources: ["Quelle: SECO, Die Lage auf dem Arbeitsmarkt, {period} – Tabellen 11, 12, 18 und 24 · Bewerbungszahlen: eigene Umfrage."],
     diffTitle: "So machen Sie den Unterschied",
     diffSub: "Drei Schritte zu einer Bewerbung, die wirklich überzeugt.",
     steps: [
@@ -201,11 +201,11 @@ export const homeContent: Record<Lang, HomeContent> = {
     marketSub: "Current figures and challenges for job seekers – as of {period}.",
     stats: [
       ["Unemployment rate: {itSector}", "By economic sector of the last employer, {period}. According to SECO, this sector-specific rate is slightly overestimated and not directly comparable with the general unemployment rate."],
-      ["{itUnemployed}", "Registered unemployed: {itSector}", "By economic sector of the last employer, as of {period}. This is not the total number of job seekers in IT occupations."],
+      ["{seekersRatio}", "Job seekers per reported vacancy", "{seekers} registered job seekers and {vacancies} reported vacancies in Switzerland, as of {period}. This ratio compares registered totals, not applications per job."],
       ["1,000", "applicants for a single developer job – at the peak", "According to our own survey. Most developer positions receive around 100 applications."],
     ],
     marketMore: "More facts about the Swiss job market",
-    sources: ["Source: SECO, Die Lage auf dem Arbeitsmarkt, {period} – tables 11 and 12 (German) · Application numbers: our own survey."],
+    sources: ["Source: SECO, Die Lage auf dem Arbeitsmarkt, {period} – tables 11, 12, 18 and 24 (German) · Application numbers: our own survey."],
     diffTitle: "How you make the difference",
     diffSub: "Three steps to an application that truly convinces.",
     steps: [

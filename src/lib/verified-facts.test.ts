@@ -6,6 +6,7 @@ import {
   labourMarket,
   registeredSeekersPerReportedVacancy,
   formatSeekersPerVacancy,
+  formatSeekersRatio,
   formatPercent,
   formatPeriod,
   formatItSector,
@@ -56,4 +57,18 @@ describe("Consultation terms", () => {
   test("online analysis lasts up to 30 minutes", () => assert.equal(consultationTerms.analysisMaxMinutes, 30));
   test("comprehensive analysis lasts up to 45 minutes", () => assert.equal(consultationTerms.comprehensiveAnalysisMaxMinutes, 45));
   test("both prices include VAT", () => assert.equal(consultationTerms.vatIncluded, true));
+});
+
+
+describe("Homepage job seekers per reported vacancy", () => {
+  test("shows 6.0 to 1 when the SECO totals have this ratio", () => {
+    const market = { ...labourMarket, registeredJobSeekers: 240000, reportedVacancies: 40000 };
+    assert.equal(formatSeekersRatio("de", market), "6,0 : 1");
+    assert.equal(formatSeekersRatio("en", market), "6.0 : 1");
+  });
+  test("automatically reflects changed totals rather than pinning the ratio", () => {
+    const market = { ...labourMarket, registeredJobSeekers: 250000, reportedVacancies: 40000 };
+    assert.equal(formatSeekersRatio("de", market), "6,3 : 1");
+    assert.equal(formatSeekersRatio("de", labourMarket), "5,7 : 1");
+  });
 });
