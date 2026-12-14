@@ -200,6 +200,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .review-card { width: 350px; min-height: 190px; display: flex; flex-direction: column; justify-content: space-between; padding: 27px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); box-shadow: 0 2px 5px oklch(0.2 0.02 250 / .04); }
 .review-card p { color: var(--muted-foreground); margin: 0; }
 .review-card strong { margin-top: 20px; }
+.review-card--mobile-copy { display: none; }
+@media (max-width: 767px) {
+  .review-marquee { overflow-x: auto; touch-action: pan-x pan-y; overscroll-behavior-x: contain; scrollbar-width: none; }
+  .review-track { animation: none; position: relative; }
+  .review-card { flex-shrink: 0; }
+  .review-card--mobile-copy { display: flex; }
+}
 @keyframes marquee { to { transform: translateX(calc(-50% - 12px)); } }
 
 .pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch; }

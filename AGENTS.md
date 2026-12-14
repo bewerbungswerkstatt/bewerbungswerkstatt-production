@@ -11,6 +11,8 @@
 
 ## Project architecture
 
+- Mobile reviews use native horizontal scrolling with requestAnimationFrame autoplay and repeated cards; suspend autoplay during touch gestures so swiping never requires pressing pause. Keep desktop marquee animation and reduced-motion controls intact.
+
 - Scope site-footer styling to `.site-footer`, never the `footer` element, so article source notes retain their own readable layout and light-surface contrast.
 
 - Main Ratgeber/Guides navigation targets bilingual card overviews at `/ratgeber` and `/en/guide`; retain existing article URLs and contextual links to preserve indexed content.

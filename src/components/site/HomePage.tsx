@@ -294,9 +294,54 @@ const stepIcons = [<Search key="a" />, <Star key="b" />, <PenLine key="c" />];
 export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketData }) {
   const t = homeContent[lang];
   const [reviewsPlaying, setReviewsPlaying] = useState(false);
+  const reviewViewport = useRef<HTMLDivElement>(null);
+  const reviewTouching = useRef(false);
+  const reviewResumeAt = useRef(0);
   useEffect(() => {
     setReviewsPlaying(!window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   }, []);
+  useEffect(() => {
+    const viewport = reviewViewport.current;
+    if (!viewport) return;
+    const mobile = window.matchMedia("(max-width: 767px)");
+    let frame = 0;
+    let previous = 0;
+    let remainder = 0;
+    const cycleWidth = () => {
+      const track = viewport.firstElementChild;
+      const first = track?.children[0] as HTMLElement | undefined;
+      const next = track?.children[reviews.length] as HTMLElement | undefined;
+      return first && next ? next.offsetLeft - first.offsetLeft : 0;
+    };
+    const reset = () => {
+      if (mobile.matches) {
+        if (viewport.scrollLeft === 0) viewport.scrollLeft = cycleWidth();
+      } else viewport.scrollLeft = 0;
+    };
+    reset();
+    mobile.addEventListener("change", reset);
+    const advance = (now: number) => {
+      const elapsed = previous ? Math.min(now - previous, 50) : 0;
+      previous = now;
+      if (mobile.matches && reviewsPlaying && !reviewTouching.current && now >= reviewResumeAt.current) {
+        const width = cycleWidth();
+        remainder += elapsed * width / 42000;
+        const pixels = Math.floor(remainder);
+        if (pixels > 0) {
+          viewport.scrollLeft += pixels;
+          remainder -= pixels;
+          if (width && viewport.scrollLeft >= width * 2) viewport.scrollLeft -= width;
+          else if (width && viewport.scrollLeft < width) viewport.scrollLeft += width;
+        }
+      }
+      frame = window.requestAnimationFrame(advance);
+    };
+    frame = window.requestAnimationFrame(advance);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      mobile.removeEventListener("change", reset);
+    };
+  }, [reviewsPlaying]);
   const id = (n: 0 | 1 | 2 | 3 | 4 | 5) => t.sectionIds[n];
   const contactHref = `#${t.sectionIds[5]}`;
   const marketText = (value: string) => formatMarketText(value, lang, market);
@@ -371,9 +416,13 @@ export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketDat
 
       <section className="reviews section-light" aria-labelledby="reviews-title">
         <RevealBlock className="reviews-heading"><h2 id="reviews-title">{t.reviewsTitle}</h2><button type="button" className="review-control" onClick={() => setReviewsPlaying((playing) => !playing)}>{lang === "de" ? (reviewsPlaying ? "Bewertungen pausieren" : "Bewertungen abspielen") : (reviewsPlaying ? "Pause reviews" : "Play reviews")}</button></RevealBlock>
-        <div className="review-marquee">
+        <div className="review-marquee" ref={reviewViewport} tabIndex={0} role="region" aria-label={lang === "de" ? "Kundenbewertungen – nach links und rechts wischen" : "Customer reviews – swipe left and right"}
+          onTouchStart={() => { reviewTouching.current = true; }}
+          onTouchEnd={() => { reviewTouching.current = false; reviewResumeAt.current = performance.now() + 1200; }}
+          onTouchCancel={() => { reviewTouching.current = false; reviewResumeAt.current = performance.now() + 1200; }}>
           <div className="review-track" style={{ animationPlayState: reviewsPlaying ? "running" : "paused" }}>
             {[...reviews, ...reviews].map(([quote, name], index) => <article className="review-card" key={`${name}-${index}`}><p>{quote}</p><strong>{name}</strong></article>)}
+            {reviews.map(([quote, name], index) => <article className="review-card review-card--mobile-copy" aria-hidden="true" key={`mobile-${index}`}><p>{quote}</p><strong>{name}</strong></article>)}
           </div>
         </div>
       </section>
