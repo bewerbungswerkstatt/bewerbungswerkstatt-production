@@ -6,6 +6,7 @@ export const guidesContent = {
     title: "Ratgeber für Ihre Bewerbung in der Schweiz",
     intro: "Tipps zu Lebenslauf, Bewerbungsunterlagen und Stellensuche – für Schweizer sowie Bewerber aus dem Ausland.",
     cards: [
+      { page: seoPages.interviewDe, category: "Vorstellungsgespräch", title: "Keine Einladung zum Vorstellungsgespräch?", text: "Sieben Punkte zu Stellenwahl, Lebenslauf und Bewerbungsunterlagen prüfen – mit Checkliste und Antworten auf häufige Fragen." },
       { page: seoPages.atsDe, category: "ATS & KI", title: "ATS und KI im Bewerbungsprozess", text: "Wie Bewerbungssoftware Ihren Lebenslauf liest – und worauf es bei Layout, Keywords und Dateiformat ankommt." },
       { page: seoPages.cvFehlerDe, category: "Lebenslauf", title: "Lebenslauf Schweiz: 7 typische Fehler", text: "Häufige Schwachstellen erkennen und Ihren Lebenslauf gezielt verbessern." },
       { page: seoPages.motivationDe, category: "Motivationsschreiben", title: "Motivationsschreiben Schweiz: Worauf es wirklich ankommt", text: "Einstieg, Struktur, Stärken und typische Fehler für ein überzeugendes Schreiben." },
@@ -18,6 +19,7 @@ export const guidesContent = {
     title: "Guides to applying for jobs in Switzerland",
     intro: "Practical advice on CVs, application documents and job searching – for Swiss applicants and people applying from abroad.",
     cards: [
+      { page: seoPages.interviewEn, category: "Job interviews", title: "No Interview Invitations?", text: "Seven practical checks for your job search, CV and application documents – with a checklist and frequently asked questions." },
       { page: seoPages.atsEn, category: "ATS & AI", title: "ATS and AI in Swiss Job Applications", text: "How recruitment software reads your CV – and what matters for layouts, keywords and file formats." },
       { page: seoPages.cvFehlerEn, category: "CVs", title: "CV in Switzerland: 7 Common Mistakes", text: "Identify common weaknesses and improve your CV with practical advice and a checklist." },
       { page: seoPages.motivationEn, category: "Cover letters", title: "Cover Letter in Switzerland: What Really Matters", text: "Introductions, structure, relevant strengths and common mistakes – with a practical checklist." },

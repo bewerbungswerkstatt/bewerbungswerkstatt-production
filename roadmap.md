@@ -76,3 +76,10 @@
 - [x] Audelias freigegebenes Profil DE/EN ersetzt, sechs Oberstufenklassen genannt; Erfahrungsjahre ab Juli 2020 / Juli 2016 automatisch berechnet.
 - [x] Beide Kontaktbuttons, Canonical, DE-only-Hreflang, Sitemap (24 URLs), Desktop/Mobil (1280/708/390 px) und 26 Regeltests erfolgreich geprüft. Bestehende /schulen-Weiterleitung auf die Startseite unverändert.
 - [ ] Neue Schulklassen-Seite nach Vercel-Deployment live prüfen (wartet auf Veröffentlichung).
+
+## Neuer Ratgeber: Keine Einladung zum Vorstellungsgespräch
+
+- [x] Gelieferte DE/EN-Texte im bestehenden Ratgeberstil ergänzen, englischen CV-Fehler-Link auf die bestehende Adresse korrigieren.
+- [x] Beide Übersichtskacheln, Sprachalternates und automatische Sitemap-Aufnahme ergänzen.
+- [x] Vollständiger Abgleich beider Textvorlagen, drei Quellenadressen (HTTP 200), Sprachwechsel, FAQs, Kontaktlinks und Darstellung bei 1280/708/390 px erfolgreich geprüft; Sitemap mit 33 Seiten und reziproken Sprachverweisen, 31 Tests bestanden.
+- [ ] Veröffentlichung und IndexNow warten auf Freigabe und Vercel-Deployment.

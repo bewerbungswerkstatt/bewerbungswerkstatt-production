@@ -34,6 +34,7 @@ import { Route as RatgeberArbeitszeugnisSchweizRouteImport } from './routes/ratg
 import { Route as RatgeberAtsLebenslaufSchweizRouteImport } from './routes/ratgeber.ats-lebenslauf-schweiz'
 import { Route as RatgeberBewerbenInDerSchweizRouteImport } from './routes/ratgeber.bewerben-in-der-schweiz'
 import { Route as RatgeberBewerbenInDerSchweizAusDeutschlandRouteImport } from './routes/ratgeber.bewerben-in-der-schweiz-aus-deutschland'
+import { Route as RatgeberKeineEinladungVorstellungsgespraechRouteImport } from './routes/ratgeber.keine-einladung-vorstellungsgespraech'
 import { Route as RatgeberLebenslaufFehlerSchweizRouteImport } from './routes/ratgeber.lebenslauf-fehler-schweiz'
 import { Route as RatgeberMotivationsschreibenSchweizRouteImport } from './routes/ratgeber.motivationsschreiben-schweiz'
 import { Route as EnGuideIndexRouteImport } from './routes/en.guide.index'
@@ -42,6 +43,7 @@ import { Route as EnGuideApplyingToSwitzerlandFromAbroadRouteImport } from './ro
 import { Route as EnGuideAtsCvSwitzerlandRouteImport } from './routes/en.guide.ats-cv-switzerland'
 import { Route as EnGuideCoverLetterSwitzerlandRouteImport } from './routes/en.guide.cover-letter-switzerland'
 import { Route as EnGuideCvMistakesSwitzerlandRouteImport } from './routes/en.guide.cv-mistakes-switzerland'
+import { Route as EnGuideNoInterviewInvitationsRouteImport } from './routes/en.guide.no-interview-invitations'
 import { Route as EnGuideSwissReferenceLetterRouteImport } from './routes/en.guide.swiss-reference-letter'
 
 const IndexRoute = IndexRouteImport.update({
@@ -179,6 +181,12 @@ const RatgeberBewerbenInDerSchweizAusDeutschlandRoute =
     path: '/ratgeber/bewerben-in-der-schweiz-aus-deutschland',
     getParentRoute: () => rootRouteImport,
   } as any)
+const RatgeberKeineEinladungVorstellungsgespraechRoute =
+  RatgeberKeineEinladungVorstellungsgespraechRouteImport.update({
+    id: '/ratgeber/keine-einladung-vorstellungsgespraech',
+    path: '/ratgeber/keine-einladung-vorstellungsgespraech',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const RatgeberLebenslaufFehlerSchweizRoute =
   RatgeberLebenslaufFehlerSchweizRouteImport.update({
     id: '/ratgeber/lebenslauf-fehler-schweiz',
@@ -225,6 +233,12 @@ const EnGuideCvMistakesSwitzerlandRoute =
     path: '/en/guide/cv-mistakes-switzerland',
     getParentRoute: () => rootRouteImport,
   } as any)
+const EnGuideNoInterviewInvitationsRoute =
+  EnGuideNoInterviewInvitationsRouteImport.update({
+    id: '/en/guide/no-interview-invitations',
+    path: '/en/guide/no-interview-invitations',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const EnGuideSwissReferenceLetterRoute =
   EnGuideSwissReferenceLetterRouteImport.update({
     id: '/en/guide/swiss-reference-letter',
@@ -256,6 +270,7 @@ export interface FileRoutesByFullPath {
   '/ratgeber/ats-lebenslauf-schweiz': typeof RatgeberAtsLebenslaufSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
+  '/ratgeber/keine-einladung-vorstellungsgespraech': typeof RatgeberKeineEinladungVorstellungsgespraechRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
   '/ratgeber/motivationsschreiben-schweiz': typeof RatgeberMotivationsschreibenSchweizRoute
   '/en/': typeof EnIndexRoute
@@ -265,6 +280,7 @@ export interface FileRoutesByFullPath {
   '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/cv-mistakes-switzerland': typeof EnGuideCvMistakesSwitzerlandRoute
+  '/en/guide/no-interview-invitations': typeof EnGuideNoInterviewInvitationsRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide/': typeof EnGuideIndexRoute
 }
@@ -292,6 +308,7 @@ export interface FileRoutesByTo {
   '/ratgeber/ats-lebenslauf-schweiz': typeof RatgeberAtsLebenslaufSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
+  '/ratgeber/keine-einladung-vorstellungsgespraech': typeof RatgeberKeineEinladungVorstellungsgespraechRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
   '/ratgeber/motivationsschreiben-schweiz': typeof RatgeberMotivationsschreibenSchweizRoute
   '/en': typeof EnIndexRoute
@@ -301,6 +318,7 @@ export interface FileRoutesByTo {
   '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/cv-mistakes-switzerland': typeof EnGuideCvMistakesSwitzerlandRoute
+  '/en/guide/no-interview-invitations': typeof EnGuideNoInterviewInvitationsRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide': typeof EnGuideIndexRoute
 }
@@ -329,6 +347,7 @@ export interface FileRoutesById {
   '/ratgeber/ats-lebenslauf-schweiz': typeof RatgeberAtsLebenslaufSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz': typeof RatgeberBewerbenInDerSchweizRoute
   '/ratgeber/bewerben-in-der-schweiz-aus-deutschland': typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
+  '/ratgeber/keine-einladung-vorstellungsgespraech': typeof RatgeberKeineEinladungVorstellungsgespraechRoute
   '/ratgeber/lebenslauf-fehler-schweiz': typeof RatgeberLebenslaufFehlerSchweizRoute
   '/ratgeber/motivationsschreiben-schweiz': typeof RatgeberMotivationsschreibenSchweizRoute
   '/en/': typeof EnIndexRoute
@@ -338,6 +357,7 @@ export interface FileRoutesById {
   '/en/guide/ats-cv-switzerland': typeof EnGuideAtsCvSwitzerlandRoute
   '/en/guide/cover-letter-switzerland': typeof EnGuideCoverLetterSwitzerlandRoute
   '/en/guide/cv-mistakes-switzerland': typeof EnGuideCvMistakesSwitzerlandRoute
+  '/en/guide/no-interview-invitations': typeof EnGuideNoInterviewInvitationsRoute
   '/en/guide/swiss-reference-letter': typeof EnGuideSwissReferenceLetterRoute
   '/en/guide/': typeof EnGuideIndexRoute
 }
@@ -367,6 +387,7 @@ export interface FileRouteTypes {
     | '/ratgeber/ats-lebenslauf-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
+    | '/ratgeber/keine-einladung-vorstellungsgespraech'
     | '/ratgeber/lebenslauf-fehler-schweiz'
     | '/ratgeber/motivationsschreiben-schweiz'
     | '/en/'
@@ -376,6 +397,7 @@ export interface FileRouteTypes {
     | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
     | '/en/guide/cv-mistakes-switzerland'
+    | '/en/guide/no-interview-invitations'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide/'
   fileRoutesByTo: FileRoutesByTo
@@ -403,6 +425,7 @@ export interface FileRouteTypes {
     | '/ratgeber/ats-lebenslauf-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
+    | '/ratgeber/keine-einladung-vorstellungsgespraech'
     | '/ratgeber/lebenslauf-fehler-schweiz'
     | '/ratgeber/motivationsschreiben-schweiz'
     | '/en'
@@ -412,6 +435,7 @@ export interface FileRouteTypes {
     | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
     | '/en/guide/cv-mistakes-switzerland'
+    | '/en/guide/no-interview-invitations'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide'
   id:
@@ -439,6 +463,7 @@ export interface FileRouteTypes {
     | '/ratgeber/ats-lebenslauf-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz'
     | '/ratgeber/bewerben-in-der-schweiz-aus-deutschland'
+    | '/ratgeber/keine-einladung-vorstellungsgespraech'
     | '/ratgeber/lebenslauf-fehler-schweiz'
     | '/ratgeber/motivationsschreiben-schweiz'
     | '/en/'
@@ -448,6 +473,7 @@ export interface FileRouteTypes {
     | '/en/guide/ats-cv-switzerland'
     | '/en/guide/cover-letter-switzerland'
     | '/en/guide/cv-mistakes-switzerland'
+    | '/en/guide/no-interview-invitations'
     | '/en/guide/swiss-reference-letter'
     | '/en/guide/'
   fileRoutesById: FileRoutesById
@@ -476,6 +502,7 @@ export interface RootRouteChildren {
   RatgeberAtsLebenslaufSchweizRoute: typeof RatgeberAtsLebenslaufSchweizRoute
   RatgeberBewerbenInDerSchweizRoute: typeof RatgeberBewerbenInDerSchweizRoute
   RatgeberBewerbenInDerSchweizAusDeutschlandRoute: typeof RatgeberBewerbenInDerSchweizAusDeutschlandRoute
+  RatgeberKeineEinladungVorstellungsgespraechRoute: typeof RatgeberKeineEinladungVorstellungsgespraechRoute
   RatgeberLebenslaufFehlerSchweizRoute: typeof RatgeberLebenslaufFehlerSchweizRoute
   RatgeberMotivationsschreibenSchweizRoute: typeof RatgeberMotivationsschreibenSchweizRoute
   EnIndexRoute: typeof EnIndexRoute
@@ -485,6 +512,7 @@ export interface RootRouteChildren {
   EnGuideAtsCvSwitzerlandRoute: typeof EnGuideAtsCvSwitzerlandRoute
   EnGuideCoverLetterSwitzerlandRoute: typeof EnGuideCoverLetterSwitzerlandRoute
   EnGuideCvMistakesSwitzerlandRoute: typeof EnGuideCvMistakesSwitzerlandRoute
+  EnGuideNoInterviewInvitationsRoute: typeof EnGuideNoInterviewInvitationsRoute
   EnGuideSwissReferenceLetterRoute: typeof EnGuideSwissReferenceLetterRoute
   EnGuideIndexRoute: typeof EnGuideIndexRoute
 }
@@ -666,6 +694,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RatgeberBewerbenInDerSchweizAusDeutschlandRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ratgeber/keine-einladung-vorstellungsgespraech': {
+      id: '/ratgeber/keine-einladung-vorstellungsgespraech'
+      path: '/ratgeber/keine-einladung-vorstellungsgespraech'
+      fullPath: '/ratgeber/keine-einladung-vorstellungsgespraech'
+      preLoaderRoute: typeof RatgeberKeineEinladungVorstellungsgespraechRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ratgeber/lebenslauf-fehler-schweiz': {
       id: '/ratgeber/lebenslauf-fehler-schweiz'
       path: '/ratgeber/lebenslauf-fehler-schweiz'
@@ -722,6 +757,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnGuideCvMistakesSwitzerlandRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/en/guide/no-interview-invitations': {
+      id: '/en/guide/no-interview-invitations'
+      path: '/en/guide/no-interview-invitations'
+      fullPath: '/en/guide/no-interview-invitations'
+      preLoaderRoute: typeof EnGuideNoInterviewInvitationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/guide/swiss-reference-letter': {
       id: '/en/guide/swiss-reference-letter'
       path: '/en/guide/swiss-reference-letter'
@@ -758,6 +800,8 @@ const rootRouteChildren: RootRouteChildren = {
   RatgeberBewerbenInDerSchweizRoute: RatgeberBewerbenInDerSchweizRoute,
   RatgeberBewerbenInDerSchweizAusDeutschlandRoute:
     RatgeberBewerbenInDerSchweizAusDeutschlandRoute,
+  RatgeberKeineEinladungVorstellungsgespraechRoute:
+    RatgeberKeineEinladungVorstellungsgespraechRoute,
   RatgeberLebenslaufFehlerSchweizRoute: RatgeberLebenslaufFehlerSchweizRoute,
   RatgeberMotivationsschreibenSchweizRoute:
     RatgeberMotivationsschreibenSchweizRoute,
@@ -770,6 +814,7 @@ const rootRouteChildren: RootRouteChildren = {
   EnGuideAtsCvSwitzerlandRoute: EnGuideAtsCvSwitzerlandRoute,
   EnGuideCoverLetterSwitzerlandRoute: EnGuideCoverLetterSwitzerlandRoute,
   EnGuideCvMistakesSwitzerlandRoute: EnGuideCvMistakesSwitzerlandRoute,
+  EnGuideNoInterviewInvitationsRoute: EnGuideNoInterviewInvitationsRoute,
   EnGuideSwissReferenceLetterRoute: EnGuideSwissReferenceLetterRoute,
   EnGuideIndexRoute: EnGuideIndexRoute,
 }

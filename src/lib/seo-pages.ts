@@ -2,6 +2,8 @@ import { consultationPrices, consultationTerms, expertYears } from "@/lib/verifi
 import { cvCheckDe, cvCheckEn } from "./cv-check-content";
 import { cvFehlerDe, cvFehlerEn, guideDe, guideEn, zeugnisDe, zeugnisEn, zuzugDe, zuzugEn } from "./guide-revisions-content";
 
+import { interviewDe, interviewEn } from "./interview-guide-content";
+
 const years = expertYears();
 import type { LinkProps } from "@tanstack/react-router";
 import type { Lang } from "@/lib/home-content";
@@ -44,6 +46,8 @@ const de = (p: Omit<SeoPage, "lang">): SeoPage => ({ ...p, lang: "de" });
 const en = (p: Omit<SeoPage, "lang">): SeoPage => ({ ...p, lang: "en" });
 
 export const seoPages = {
+  interviewDe,
+  interviewEn,
   cvCheckDe,
   cvCheckEn,
   cvDe: de({
