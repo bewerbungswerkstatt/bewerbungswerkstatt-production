@@ -34,7 +34,7 @@ export const aboutContent: Record<Lang, AboutContent> = {
       {
         name: "Audelia Babbev-Pittet",
         role: "Bewerbungsspezialistin für Finance, Versicherungen & Backoffice",
-        text: "Audelia bringt langjährige Berufserfahrung aus dem Finanzbereich mit und war an Rekrutierungsprozessen beteiligt. Sie übernimmt den grössten Teil unserer Bewerbungsberatung und erstellt individuelle Lebensläufe und Motivationsschreiben. Zudem hat sie bereits sechs Oberstufenklassen bei ihren ersten Bewerbungen unterstützt.",
+        text: "Audelia bringt langjährige Berufserfahrung aus dem Finanzbereich mit und war an Rekrutierungsprozessen beteiligt. Sie übernimmt den grössten Teil unserer Bewerbungsberatung und erstellt individuelle Lebensläufe und Motivationsschreiben. Zudem ist sie Bewerbungscoach für Oberstufenschüler und unterstützt Schulklassen bei der Lehrstellensuche.",
         image: "/images/audelia.jpg",
       },
       {
@@ -75,7 +75,7 @@ export const aboutContent: Record<Lang, AboutContent> = {
       {
         name: "Audelia Babbev-Pittet",
         role: "Application specialist for finance, insurance & back office",
-        text: "Audelia brings many years of professional experience in the financial sector and has been involved in recruitment processes. She handles the majority of our application consulting and creates individual CVs and cover letters. She has also supported six lower-secondary school classes with their first job applications.",
+        text: "Audelia brings many years of professional experience in the financial sector and has been involved in recruitment processes. She handles the majority of our application consulting and creates individual CVs and cover letters. She is also an application coach for lower-secondary school pupils and supports school classes with their apprenticeship search.",
         image: "/images/audelia.jpg",
       },
       {

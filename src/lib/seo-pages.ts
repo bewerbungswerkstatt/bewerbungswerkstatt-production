@@ -901,7 +901,7 @@ export const seoPages = {
     description: "Bewerbungstraining für Oberstufenklassen: Lebenslauf, Motivationsschreiben und eigene Stärken für die Lehrstellensuche – individuell auf Ihre Klasse abgestimmt.",
     eyebrow: "Für Schulen und Oberstufenklassen",
     h1: "Bewerbungstraining für Schulklassen",
-    intro: "Der Einstieg in die Berufswelt beginnt oft mit der ersten Bewerbung. Ich unterstütze Schüler dabei, ihre Bewerbungsunterlagen zu erstellen, ihre Stärken zu erkennen und sich auf die Lehrstellensuche vorzubereiten. Mit praktischen Tipps, persönlicher Unterstützung und Erfahrungen aus der Bewerbungsberatung.",
+    intro: "Der Einstieg in die Berufswelt beginnt oft mit der ersten Bewerbung. Als Bewerbungscoach unterstütze ich Schüler dabei, ihre Bewerbungsunterlagen zu erstellen, ihre Stärken zu erkennen und sich auf die Lehrstellensuche vorzubereiten. Mit praktischen Tipps, persönlicher Unterstützung und Erfahrungen aus der Bewerbungsberatung.",
     heroCta: "Bewerbungstraining anfragen",
     ctaButton: "Jetzt unverbindlich anfragen",
     sections: [
