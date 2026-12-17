@@ -1,4 +1,4 @@
-import { consultationPrices, consultationTerms, expertYears } from "@/lib/verified-facts";
+import { consultationPrices, consultationTerms, expertYears, formatVat } from "@/lib/verified-facts";
 import { cvCheckDe, cvCheckEn } from "./cv-check-content";
 import { cvFehlerDe, cvFehlerEn, guideDe, guideEn, zeugnisDe, zeugnisEn, zuzugDe, zuzugEn } from "./guide-revisions-content";
 
@@ -152,7 +152,7 @@ export const seoPages = {
       },
       {
         heading: "Preise",
-        paragraphs: [`Analysegespräch für CHF ${consultationPrices.analysis} inkl. MWST, danach CHF ${consultationPrices.editingPerHour} inkl. MWST pro Stunde für die Bearbeitung. Vollständig online, schweizweit.`],
+        paragraphs: [`Analysegespräch für CHF ${consultationPrices.comprehensiveAnalysis} ${formatVat("de")} (bis zu ${consultationTerms.comprehensiveAnalysisMaxMinutes} Minuten), danach CHF ${consultationPrices.editingPerHour} ${formatVat("de")} pro Stunde für die Bearbeitung. Vollständig online, schweizweit.`],
       },
     ],
     ctaTitle: "Bereit für Ihr neues Bewerbungsdossier?",
@@ -245,7 +245,7 @@ export const seoPages = {
       },
       {
         heading: "Pricing",
-        paragraphs: [`An analysis meeting costs CHF ${consultationPrices.analysis} incl. VAT, then CHF ${consultationPrices.editingPerHour} incl. VAT per hour for editing. Fully online – wherever you are.`],
+        paragraphs: [`An analysis meeting costs CHF ${consultationPrices.comprehensiveAnalysis} ${formatVat("en").replace("including", "incl.")} (up to ${consultationTerms.comprehensiveAnalysisMaxMinutes} minutes), then CHF ${consultationPrices.editingPerHour} ${formatVat("en").replace("including", "incl.")} per hour for editing. Fully online – wherever you are.`],
       },
     ],
     ctaTitle: "Ready for your new application dossier?",
