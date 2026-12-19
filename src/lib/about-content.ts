@@ -1,4 +1,5 @@
 import type { Lang } from "@/lib/home-content";
+import danielAsset from "@/assets/daniel-portrait.jpg.asset.json";
 
 const SITE = "https://www.bewerbungswerkstatt.ch";
 
@@ -41,7 +42,7 @@ export const aboutContent: Record<Lang, AboutContent> = {
         name: "Daniel Babbev",
         role: "Bewerbungsspezialist für IT & Tech",
         text: "Daniel ist Softwareingenieur mit über zehn Jahren Berufserfahrung und eigener Rekrutierungserfahrung. Besonders bei technischen Bewerbungen bringt er sein Fachwissen ein und achtet darauf, dass Kenntnisse, Projekte und Verantwortlichkeiten verständlich dargestellt werden.",
-        image: "/images/daniel.jpg",
+        image: danielAsset.url,
       },
     ],
     principlesTitle: "Was uns auszeichnet",
@@ -82,7 +83,7 @@ export const aboutContent: Record<Lang, AboutContent> = {
         name: "Daniel Babbev",
         role: "Application specialist for IT & tech",
         text: "Daniel is a software engineer with more than ten years of professional experience and first-hand recruitment experience. He contributes his specialist knowledge particularly to technical applications, ensuring that skills, projects and responsibilities are presented clearly.",
-        image: "/images/daniel.jpg",
+        image: danielAsset.url,
       },
     ],
     principlesTitle: "What sets us apart",
