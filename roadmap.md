@@ -1,7 +1,7 @@
 # Einheitliche Breadcrumbs – Vorschau
 
 - [x] Lokalisierte Navigationsspur auf allen Unterseitentypen; Ratgeberartikel über ihre Übersicht, andere Seiten direkt ab Startseite.
-- [ ] Hierarchie, Links und Darstellung auf Desktop/Mobil prüfen.
+- [x] Alle 31 Unterseiten auf Desktop und Smartphone geprüft: lokalisierte Hierarchie, Links, eindeutige BreadcrumbList, keine Überbreite; Ratgeber-Link per Tastatur getestet und drei Regeltests bestanden.
 - [ ] Veröffentlichung bleibt aus; wartet auf Freigabe.
 
 # Gezielte SEO-Optimierungen – Vorschau
