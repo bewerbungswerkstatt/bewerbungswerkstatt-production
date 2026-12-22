@@ -1,3 +1,11 @@
+# Gezielte SEO-Optimierungen – Vorschau
+
+- [x] Freigegebene deutsche SEO-Titel und Einstiegstexte der Dossier- und Lebenslauf-Leistungsseiten übernehmen.
+- [x] Bestehende CV-Fehler- und Bewerbungsdossier-Ratgeber mit den gewünschten natürlichen Ankertexten verlinken; keine neuen Artikel.
+- [x] Unabhängige private Beratung auf Startseite und Footer DE/EN deutlicher positionieren.
+- [x] Vorschau bei 1280/402 px geprüft: Titel, Einstiegstexte, beide geklickten Ratgeberlinks, Preise, Canonicals/Hreflang und zweisprachige Positionierung ohne Überbreite; 32 bestehende Tests bestanden.
+- [ ] Veröffentlichung bleibt aus; wartet auf ausdrückliche Freigabe und Vercel-Deployment, keine IndexNow-Meldung.
+
 # Startseite: Kennzahl, Vergleich und Bewertungen
 
 - [x] Automatisches schweizweites Stellensuchenden-Verhältnis mit einer Dezimalstelle anzeigen; Vorschau zeigt 6,0 : 1.

@@ -55,11 +55,15 @@ export const seoPages = {
     alternate: "/en/swiss-cv-writing",
     navLabel: "Lebenslauf (CV)",
     type: "service",
-    title: "Lebenslauf schreiben lassen: CV-Beratung in der Schweiz",
+    title: "Lebenslauf erstellen lassen Schweiz | Bewerbungswerkstatt",
     description: `Lebenslauf für die Schweiz schreiben lassen: persönliche CV-Beratung, klare Struktur und authentische Texte. CV-Analyse CHF ${consultationPrices.analysis} inkl. MWST, online.`,
     eyebrow: "CV-Beratung Schweiz",
     h1: "Lebenslauf schreiben lassen – ein CV, der in der Schweiz überzeugt",
-    intro: "Recruiter entscheiden in wenigen Sekunden, ob sie Ihren Lebenslauf weiterlesen. Wir analysieren Ihren CV persönlich, schärfen Struktur und Kernaussagen und formulieren ihn so, dass er zum Schweizer Arbeitsmarkt passt – authentisch statt generisch.",
+    intro: "Sie möchten Ihren Lebenslauf professionell erstellen oder überarbeiten lassen?",
+    introParagraphs: [
+      "Als erfahrene Bewerbungscoaches unterstützen wir Sie dabei, Ihre beruflichen Erfahrungen und fachlichen Stärken verständlich darzustellen. Dabei berücksichtigen wir die Schweizer Bewerbungsstandards, die Anforderungen Ihrer Wunschstelle und die technische Lesbarkeit Ihres Lebenslaufs.",
+      "Individuell gestaltet, persönlich formuliert und auf den Schweizer Arbeitsmarkt ausgerichtet.",
+    ],
     sections: [
       {
         heading: "Was ein guter Schweizer Lebenslauf braucht",
@@ -133,11 +137,15 @@ export const seoPages = {
     alternate: "/en/job-application-switzerland",
     navLabel: "Bewerbungsdossier",
     type: "service",
-    title: "Bewerbung schreiben lassen: Bewerbungscoach Schweiz",
+    title: "Bewerbung schreiben lassen Schweiz | Bewerbungswerkstatt",
     description: "Komplette Bewerbung schreiben lassen: Lebenslauf und Motivationsschreiben neu erstellt oder überarbeitet, von Bewerbungscoaches aus der Deutschschweiz.",
     eyebrow: "Bewerbungsservice",
     h1: "Bewerbung schreiben lassen – Ihr komplettes Dossier vom Bewerbungscoach",
-    intro: "Sie möchten Ihre Bewerbungsunterlagen von Grund auf erneuern? Wir überarbeiten oder erstellen Ihr ganzes Dossier – Lebenslauf und Motivationsschreiben – und achten dabei auf jedes Wort.",
+    intro: "Sie möchten Ihre Bewerbung professionell schreiben lassen und dabei die Schweizer Bewerbungsstandards berücksichtigen?",
+    introParagraphs: [
+      "Bei der Bewerbungswerkstatt unterstützen wir Sie persönlich bei der Erstellung und Optimierung Ihres gesamten Bewerbungsdossiers. Wir analysieren Ihren beruflichen Werdegang, die Stellenausschreibung und das Unternehmen, damit Ihre Bewerbungsunterlagen individuell auf Ihre Wunschstelle zugeschnitten sind.",
+      "Persönlich geschrieben, nach dem Vier-Augen-Prinzip geprüft und ohne austauschbare KI-Texte.",
+    ],
     sections: [
       {
         heading: "Was Ihr Dossier umfasst",

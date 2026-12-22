@@ -161,10 +161,10 @@ export const cvFehlerDe: SeoPage =
     "Die Bewerbungswerkstatt unterstützt Sie mit einer persönlichen CV-Analyse sowie der individuellen Optimierung oder Neuerstellung Ihrer Bewerbungsunterlagen."
   ],
   "ctaLink": {
-    "before": "",
-    "text": "Mehr über unsere persönliche Lebenslauf-Beratung erfahren",
+    "before": "Wenn Sie Ihren CV neu aufbauen möchten: ",
+    "text": "Lebenslauf professionell erstellen lassen",
     "to": "/lebenslauf-schreiben-lassen",
-    "after": ""
+    "after": " – persönlich und auf Ihre Wunschstelle abgestimmt."
   }
 }
 ;
@@ -852,10 +852,10 @@ export const guideDe: SeoPage =
     "Die Bewerbungswerkstatt unterstützt Sie dabei, Ihre Erfahrungen und Stärken verständlich, individuell und auf die gewünschte Stelle abgestimmt darzustellen."
   ],
   "ctaLink": {
-    "before": "",
-    "text": "Mehr über unsere persönliche Bewerbungsberatung erfahren",
+    "before": "Für persönliche Unterstützung mit Ihrem gesamten Dossier: ",
+    "text": "Bewerbung schreiben lassen in der Schweiz",
     "to": "/bewerbung-schreiben-lassen",
-    "after": ""
+    "after": " – mit aufeinander abgestimmten Unterlagen."
   }
 }
 ;

@@ -5,6 +5,11 @@ import type { ReactNode } from "react";
 
 export type Lang = "de" | "en";
 
+export const applicationPositioning: Record<Lang, string> = {
+  de: "Unabhängige, private und professionelle Bewerbungsberatung für Stellensuchende in der Schweiz – spezialisiert auf Finance, Versicherungen, Backoffice und IT.",
+  en: "Independent, private and professional application consulting for jobseekers in Switzerland – specialising in finance, insurance, back office and IT.",
+};
+
 type Comparison = [string, string, string];
 
 export type HomeContent = {
@@ -122,7 +127,7 @@ export const homeContent: Record<Lang, HomeContent> = {
       ["„Mit freundlichen Grüssen,”", "Entspricht nicht der Schweizerischen Schreibnorm.", "„Freundliche Grüsse” (ohne Komma)"],
     ],
     servicesTitle: "Unsere Dienstleistungen",
-    servicesSub: "Massgeschneiderte Unterstützung in Deutsch und Englisch.",
+    servicesSub: `${applicationPositioning.de} Massgeschneiderte Unterstützung in Deutsch und Englisch.`,
     audiences: [
       { title: "Für Stellensuchende und Berufserfahrene", text: "Persönliche Unterstützung für Ihren nächsten Karriereschritt: Wir prüfen, überarbeiten oder erstellen Ihre Bewerbungsunterlagen – mit Schwerpunkt auf Tech, Finance, Versicherungen und Backoffice.", href: "/lebenslauf-pruefen-lassen", link: "Persönlichen CV-Check entdecken" },
       { title: "Für Schüler und Schulklassen", text: "Praxisnahe Unterstützung bei der Lehrstellensuche: Lebenslauf, Motivationsschreiben und eigene Stärken verständlich darstellen. Audelia hat bereits mit sechs Oberstufenklassen an ihren Bewerbungen gearbeitet.", href: "/bewerbungstraining-schulklassen", link: "Bewerbungstraining für Schulklassen" },
@@ -228,7 +233,7 @@ export const homeContent: Record<Lang, HomeContent> = {
       ["German letters signed “Mit freundlichen Grüssen,”", "Does not follow the Swiss writing standard.", "“Freundliche Grüsse” (without a comma)"],
     ],
     servicesTitle: "Our services",
-    servicesSub: "Tailored support in German and English.",
+    servicesSub: `${applicationPositioning.en} Tailored support in German and English.`,
     audiences: [
       { title: "For job seekers and experienced professionals", text: "Personal support for your next career step: we review, revise or create your application documents, with a focus on tech, finance, insurance and back office.", href: "/en/cv-review-switzerland", link: "Explore our personal CV review" },
       { title: "For pupils and school classes", text: "Practical support with apprenticeship applications: presenting CVs, cover letters and personal strengths clearly. Audelia has already worked with six lower-secondary school classes on their applications.", href: "/bewerbungstraining-schulklassen", link: "School application training (German)" },
