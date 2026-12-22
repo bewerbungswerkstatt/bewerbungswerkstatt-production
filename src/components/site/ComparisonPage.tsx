@@ -1,3 +1,4 @@
+import { SiteBreadcrumbs } from "@/components/site/SiteBreadcrumbs";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { ContentHeader } from "./ContentHeader";
@@ -12,6 +13,7 @@ export function ComparisonPage({ lang }: { lang: Lang }) {
     <main>
       <section className="section-dark comparison-page">
         <div className="container">
+          <SiteBreadcrumbs lang={lang} path={comparisonPaths[lang]} label={lang === "de" ? "Bewerbungsvergleich" : "Application comparison"} />
           <div className="section-heading section-heading--light"><h1>{t.compTitle}</h1><p>{t.compSub}</p></div>
           <div className="comparisons">
             {t.comparisons.map(([title, issue, answer]) => <article className="comparison-row" key={title}>

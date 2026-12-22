@@ -1,3 +1,4 @@
+import { SiteBreadcrumbs } from "@/components/site/SiteBreadcrumbs";
 import { ArrowRight, Check } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import type { SeoPage } from "@/lib/seo-pages";
@@ -14,6 +15,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
       <ContentHeader lang={page.lang} langSwitch={page.noEnAlternate ? null : page.alternate} />
       <section className="content-hero">
         <div className="content-hero__copy container container--narrow">
+          <SiteBreadcrumbs lang={page.lang} path={page.path} label={page.navLabel} />
           <p className="eyebrow">{page.eyebrow}</p>
           <h1>{page.h1}</h1>
           <p className="hero-lead">{page.intro}</p>

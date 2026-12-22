@@ -1,3 +1,4 @@
+import { SiteBreadcrumbs } from "@/components/site/SiteBreadcrumbs";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { ContentHeader } from "@/components/site/ContentHeader";
@@ -53,6 +54,7 @@ export function LabourMarketPage({ lang, market }: { lang: Lang; market: LabourM
       <ContentHeader lang={lang} langSwitch={de ? "/en/swiss-job-market" : "/arbeitsmarkt-schweiz"} />
       <section className="content-hero">
         <div className="content-hero__copy container container--narrow">
+          <SiteBreadcrumbs lang={lang} path={de ? "/arbeitsmarkt-schweiz" : "/en/swiss-job-market"} label={de ? "Arbeitsmarkt Schweiz" : "Swiss job market"} />
           <p className="eyebrow">{de ? "SECO-Arbeitsmarktstatistik" : "SECO labour market statistics"}</p>
           <h1>{de ? "Arbeitsmarkt Schweiz: aktuelle Zahlen und IT-Kennzahlen" : "Swiss job market: latest figures and IT statistics"}</h1>
           <p className="hero-lead">{de

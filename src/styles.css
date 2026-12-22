@@ -339,6 +339,14 @@ footer.site-footer { justify-content: space-between; gap: 24px; flex-wrap: wrap;
 }
 .content-header nav > a:not(.button) { color: oklch(0.78 0.012 255); font-size: .9rem; font-weight: 700; }
 .content-header nav > a:not(.button):hover { color: var(--primary); }
+ .site-breadcrumbs { margin-bottom: 28px; text-align: left; font-size: .9rem; line-height: 1.6; color: var(--primary-foreground); }
+.site-breadcrumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; list-style: none; margin: 0; padding: 0; }
+.site-breadcrumbs li { display: inline-flex; align-items: center; gap: 10px; min-width: 0; max-width: 100%; }
+.site-breadcrumbs a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.site-breadcrumbs a:hover { color: var(--primary); }
+.site-breadcrumbs a:focus-visible { outline: 2px solid var(--primary); outline-offset: 4px; border-radius: 2px; }
+.site-breadcrumbs svg { width: 14px; height: 14px; flex: none; }
+.site-breadcrumbs span { overflow-wrap: anywhere; }
 .content-hero__copy { padding-top: 64px; text-align: center; }
 .content-hero__copy h1 { margin: 0; font-size: clamp(2rem, 4.5vw, 3.4rem); line-height: 1.12; }
 .content-hero__copy .hero-lead { margin: 22px auto 0; max-width: 760px; color: oklch(0.78 0.012 255); font-size: 1.08rem; }

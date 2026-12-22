@@ -1,3 +1,4 @@
+import { SiteBreadcrumbs } from "@/components/site/SiteBreadcrumbs";
 import { ArrowRight } from "lucide-react";
 import type { Lang } from "@/lib/home-content";
 import { guidesContent } from "@/lib/guides-content";
@@ -12,6 +13,7 @@ export function GuidesPage({ lang }: { lang: Lang }) {
       <ContentHeader lang={lang} langSwitch={de ? "/en/guide" : "/ratgeber"} guidesCurrent />
       <section className="content-hero">
         <div className="content-hero__copy container container--narrow">
+          <SiteBreadcrumbs lang={lang} path={de ? "/ratgeber" : "/en/guide"} label={de ? "Ratgeber" : "Guides"} />
           <p className="eyebrow">{de ? "Ratgeber" : "Guides"}</p>
           <h1>{c.title}</h1>
           <p className="hero-lead">{c.intro}</p>

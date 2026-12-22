@@ -1,3 +1,4 @@
+import { SiteBreadcrumbs } from "@/components/site/SiteBreadcrumbs";
 import { ArrowRight } from "lucide-react";
 import type { Lang } from "@/lib/home-content";
 import { aboutContent } from "@/lib/about-content";
@@ -14,6 +15,7 @@ export function AboutPage({ lang }: { lang: Lang }) {
       <ContentHeader lang={lang} langSwitch={de ? "/en/about-us" : "/ueber-uns"} aboutCurrent />
       <section className="content-hero">
         <div className="content-hero__copy container container--narrow">
+          <SiteBreadcrumbs lang={lang} path={de ? "/ueber-uns" : "/en/about-us"} label={de ? "Über uns" : "About us"} />
           <p className="eyebrow">{c.eyebrow}</p>
           <h1>{c.h1}</h1>
         </div>

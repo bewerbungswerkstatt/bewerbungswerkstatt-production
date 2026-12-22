@@ -1,3 +1,9 @@
+# Einheitliche Breadcrumbs – Vorschau
+
+- [x] Lokalisierte Navigationsspur auf allen Unterseitentypen; Ratgeberartikel über ihre Übersicht, andere Seiten direkt ab Startseite.
+- [ ] Hierarchie, Links und Darstellung auf Desktop/Mobil prüfen.
+- [ ] Veröffentlichung bleibt aus; wartet auf Freigabe.
+
 # Gezielte SEO-Optimierungen – Vorschau
 
 - [x] Freigegebene deutsche SEO-Titel und Einstiegstexte der Dossier- und Lebenslauf-Leistungsseiten übernehmen.
