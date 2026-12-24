@@ -97,3 +97,9 @@
 - [x] Beide Übersichtskacheln, Sprachalternates und automatische Sitemap-Aufnahme ergänzen.
 - [x] Vollständiger Abgleich beider Textvorlagen, drei Quellenadressen (HTTP 200), Sprachwechsel, FAQs, Kontaktlinks und Darstellung bei 1280/708/390 px erfolgreich geprüft; Sitemap mit 33 Seiten und reziproken Sprachverweisen, 31 Tests bestanden.
 - [ ] Veröffentlichung und IndexNow warten auf Freigabe und Vercel-Deployment.
+
+# Vorschaubild für geteilte Links – Vorschau
+
+- [x] Logo mit weissem Hintergrund als 1200×630-Bild in public/og-share.png angelegt.
+- [x] og:image und twitter:image auf allen deutschen und englischen Seiten gesetzt; 37 Tests bestanden, Vorschau auf acht Seiten geprüft.
+- [ ] Veröffentlichung bleibt aus; wartet auf Freigabe und Vercel-Deployment.
