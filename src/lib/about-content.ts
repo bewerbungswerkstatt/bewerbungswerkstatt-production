@@ -1,6 +1,6 @@
 import type { Lang } from "@/lib/home-content";
-import audeliaAsset from "@/assets/audelia-babbev.jpg.asset.json";
-import danielAsset from "@/assets/daniel-babbev.jpg.asset.json";
+import audeliaAsset from "@/assets/audelia-studio.jpg.asset.json";
+import danielAsset from "@/assets/daniel-studio.jpg.asset.json";
 
 const SITE = "https://www.bewerbungswerkstatt.ch";
 
