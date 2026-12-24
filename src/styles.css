@@ -29,6 +29,7 @@
   --card-foreground: oklch(0.22 0.04 260);
   --navy: oklch(0.19 0.04 260);
   --navy-soft: oklch(0.24 0.035 260);
+  --dark-muted-foreground: oklch(0.78 0.012 255);
   --footer-background: oklch(0.15 0.035 260);
   --footer-foreground: oklch(0.68 0.015 255);
   --footer-link: oklch(0.78 0.012 255);
@@ -61,7 +62,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button:hover { transform: translateY(-1px); }
 .button--primary { color: var(--primary-foreground); background: var(--primary); }
 .button--primary:hover { background: oklch(0.56 0.16 242); }
-.button--outline { border-color: var(--border); background: var(--card); }
+.button--outline { border-color: var(--border); background: var(--card); color: var(--card-foreground); }
 .button--outline:hover { border-color: var(--primary); }
 .button--wide { width: 100%; }
 
@@ -165,7 +166,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .comparison-row.scroll-reveal { transition: opacity .55s ease, transform .55s ease, border-color .25s ease, box-shadow .25s ease; }
 .comparison-row:hover { border-color: oklch(0.62 0.16 242 / .55); box-shadow: 0 0 24px oklch(0.62 0.16 242 / .18); transform: translateY(-1px); }
 .comparison-row h4 { color: var(--coral); margin: 0 0 5px; font-size: .86rem; }
-.comparison-row p { color: oklch(0.58 0.012 255); margin: 0; font-size: .76rem; }
+.comparison-row p { color: var(--dark-muted-foreground); margin: 0; font-size: .76rem; }
 .comparison-row strong { color: var(--aqua); font-size: .83rem; }
 .arrow { width: 34px; height: 34px; justify-self: center; display: flex; align-items: center; justify-content: center; background: oklch(0.3 0.08 246); border-radius: 50%; color: var(--primary); }
 .arrow svg { width: 20px; }
@@ -285,6 +286,15 @@ footer.site-footer { min-height: 90px; padding: 20px max(24px, calc((100vw - 110
 @media (prefers-reduced-motion: reduce) {
   .stat-card, .scroll-reveal { opacity: 1; transform: none; transition: none; }
   .hero-copy > * { opacity: 1; animation: none; }
+}
+
+@media (max-width: 767px) {
+  .comparison-row h4 { font-size: 1.0625rem; line-height: 1.5; }
+  .comparison-row p, .comparison-row strong { font-size: 1rem; line-height: 1.6; }
+  .comparison-heading p { color: var(--dark-muted-foreground); font-size: 1rem; }
+  .steps p, .service-grid p, .expert-row p { font-size: 1rem; line-height: 1.65; }
+  .expert-role { font-size: .875rem !important; line-height: 1.6; }
+  .section-more .button { min-height: 48px; padding: 12px 20px; gap: 8px; font-size: 1rem; line-height: 1.4; }
 }
 
 @media (max-width: 600px) {
