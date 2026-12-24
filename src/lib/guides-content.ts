@@ -1,5 +1,6 @@
 import type { Lang } from "@/lib/home-content";
 import { seoPages } from "@/lib/seo-pages";
+import { SHARE_IMAGE_URL } from "@/lib/share-image";
 
 export const guidesContent = {
   de: {
@@ -47,6 +48,8 @@ export function guidesHead(lang: Lang) {
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { property: "og:url", content: base + path },
+      { property: "og:image", content: SHARE_IMAGE_URL },
+      { name: "twitter:image", content: SHARE_IMAGE_URL },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     scripts: [{ type: "application/ld+json", children: JSON.stringify({

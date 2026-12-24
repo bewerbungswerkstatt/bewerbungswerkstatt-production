@@ -1,4 +1,5 @@
 import type { Lang } from "@/lib/home-content";
+import { SHARE_IMAGE_URL } from "@/lib/share-image";
 import audeliaAsset from "@/assets/audelia-studio.jpg.asset.json";
 import danielAsset from "@/assets/daniel-studio.jpg.asset.json";
 
@@ -120,6 +121,8 @@ export function aboutHead(lang: Lang) {
       { property: "og:type", content: "website" },
       { property: "og:url", content: self },
       { property: "og:locale", content: lang === "de" ? "de_CH" : "en_GB" },
+      { property: "og:image", content: SHARE_IMAGE_URL },
+      { name: "twitter:image", content: SHARE_IMAGE_URL },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

@@ -1,4 +1,5 @@
 import type { Lang } from "@/lib/home-content";
+import { SHARE_IMAGE_URL } from "@/lib/share-image";
 
 const SITE = "https://www.bewerbungswerkstatt.ch";
 
@@ -21,6 +22,8 @@ export function labourMarketHead(lang: Lang) {
       { property: "og:url", content: SITE + path },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: de ? "de_CH" : "en_GB" },
+      { property: "og:image", content: SHARE_IMAGE_URL },
+      { name: "twitter:image", content: SHARE_IMAGE_URL },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     scripts: [{ type: "application/ld+json", children: JSON.stringify({

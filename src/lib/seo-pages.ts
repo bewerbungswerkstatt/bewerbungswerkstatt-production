@@ -3,6 +3,7 @@ import { cvCheckDe, cvCheckEn } from "./cv-check-content";
 import { cvFehlerDe, cvFehlerEn, guideDe, guideEn, zeugnisDe, zeugnisEn, zuzugDe, zuzugEn } from "./guide-revisions-content";
 
 import { interviewDe, interviewEn } from "./interview-guide-content";
+import { SHARE_IMAGE_URL } from "./share-image";
 
 const years = expertYears();
 import type { LinkProps } from "@tanstack/react-router";
@@ -992,6 +993,8 @@ export function seoHead(page: SeoPage) {
       { property: "og:url", content: self },
       { property: "og:type", content: page.type === "article" ? "article" : "website" },
       { property: "og:locale", content: page.lang === "de" ? "de_CH" : "en_GB" },
+      { property: "og:image", content: SHARE_IMAGE_URL },
+      { name: "twitter:image", content: SHARE_IMAGE_URL },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: self }, ...alternates],

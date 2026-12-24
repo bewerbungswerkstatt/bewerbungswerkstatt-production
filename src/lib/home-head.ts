@@ -1,4 +1,5 @@
 import { consultationPrices } from "@/lib/verified-facts";
+import { SHARE_IMAGE_URL } from "@/lib/share-image";
 import type { Lang } from "@/lib/home-content";
 
 const copy = {
@@ -24,6 +25,8 @@ export function homeHead(lang: Lang) {
       { property: "og:url", content: path },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: lang === "de" ? "de_CH" : "en_GB" },
+      { property: "og:image", content: SHARE_IMAGE_URL },
+      { name: "twitter:image", content: SHARE_IMAGE_URL },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

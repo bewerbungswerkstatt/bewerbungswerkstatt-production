@@ -1,4 +1,5 @@
 import { homeContent, type Lang } from "./home-content";
+import { SHARE_IMAGE_URL } from "./share-image";
 
 const SITE = "https://www.bewerbungswerkstatt.ch";
 export const comparisonPaths = { de: "/bewerbung-vergleich", en: "/en/application-comparison" } as const;
@@ -12,7 +13,9 @@ export function comparisonHead(lang: Lang) {
       { title }, { name: "description", content: description },
       { property: "og:title", content: title }, { property: "og:description", content: description },
       { property: "og:type", content: "website" }, { property: "og:url", content: url },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:image", content: SHARE_IMAGE_URL },
+      { name: "twitter:image", content: SHARE_IMAGE_URL },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "canonical", href: url },
