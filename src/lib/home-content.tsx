@@ -77,8 +77,6 @@ export type HomeContent = {
 export const homeContent: Record<Lang, HomeContent> = {
   de: {
     menu: [
-      ["#angebot", "Angebot"],
-      ["/bewerbungstraining-schulklassen", "Schulklassen"],
       ["#preise", "Preise"],
       ["/ueber-uns", "Über uns"],
       ["#kontakt", "Kontakt"],
@@ -184,7 +182,6 @@ export const homeContent: Record<Lang, HomeContent> = {
   },
   en: {
     menu: [
-      ["#services", "Services"],
       ["#pricing", "Pricing"],
       ["/en/about-us", "About us"],
       ["#contact", "Contact"],

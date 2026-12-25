@@ -22,6 +22,7 @@ import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/compone
 import { contactSchema } from "@/lib/contact-schema";
 import { homeContent, type HomeContent, type Lang } from "@/lib/home-content";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { OfferNavigation } from "@/components/site/OfferNavigation";
 import { consultationPrices, formatMarketText, type LabourMarketData } from "@/lib/verified-facts";
 import { MarketStats } from "@/components/site/MarketStats";
 import audeliaAsset from "@/assets/audelia-studio.jpg.asset.json";
@@ -147,6 +148,7 @@ function Header({ t }: { t: HomeContent }) {
       <header className="hero-header">
         <BrandLogo dark />
         <nav aria-label={t.navLabel}>
+          <OfferNavigation lang={t.switchText === "EN" ? "de" : "en"} />
           {t.menu.map(([href, label]) => <a href={href} key={href}>{label}</a>)}
           <Link to={t.switchText === "EN" ? "/ratgeber" : "/en/guide"}>{t.switchText === "EN" ? "Ratgeber" : "Guides"}</Link>
           <a href={t.switchHref} className="lang-switch language-link" aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()}><Globe aria-hidden="true" />{t.switchText}</a>
@@ -168,6 +170,7 @@ function Header({ t }: { t: HomeContent }) {
         <aside className="mobile-menu" id="mobile-menu" aria-label={t.mobileNavLabel}>
           <button className="menu-close" type="button" aria-label={t.menuClose} onClick={() => setMenuOpen(false)}><X /></button>
           <nav>
+            <OfferNavigation lang={t.switchText === "EN" ? "de" : "en"} mobile onNavigate={() => setMenuOpen(false)} />
             {t.menu.map(([href, label]) => <a href={href} key={href} onClick={() => setMenuOpen(false)}>{label}</a>)}
             <Link to={t.switchText === "EN" ? "/ratgeber" : "/en/guide"} onClick={() => setMenuOpen(false)}>{t.switchText === "EN" ? "Ratgeber" : "Guides"}</Link>
             <a className="language-link" href={t.switchHref} aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()}><Globe aria-hidden="true" />{t.switchText}</a>
@@ -178,6 +181,7 @@ function Header({ t }: { t: HomeContent }) {
       <header className={`sticky-header ${scrolled ? "sticky-header--visible" : ""}`} aria-hidden={!scrolled}>
         <BrandLogo />
         <nav className="sticky-header__nav" aria-label={t.navLabel}>
+          <OfferNavigation lang={t.switchText === "EN" ? "de" : "en"} tabIndex={scrolled ? 0 : -1} />
           {t.menu.map(([href, label]) => <a href={href} key={href} tabIndex={scrolled ? 0 : -1}>{label}</a>)}
           <Link to={t.switchText === "EN" ? "/ratgeber" : "/en/guide"} tabIndex={scrolled ? 0 : -1}>{t.switchText === "EN" ? "Ratgeber" : "Guides"}</Link>
           <a href={t.switchHref} className="lang-switch language-link" aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()} tabIndex={scrolled ? 0 : -1}><Globe aria-hidden="true" />{t.switchText}</a>

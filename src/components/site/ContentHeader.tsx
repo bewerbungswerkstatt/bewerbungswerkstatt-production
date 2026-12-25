@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Globe, Menu, X } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import type { Lang } from "@/lib/home-content";
+import { OfferNavigation } from "@/components/site/OfferNavigation";
 
 type ContentHeaderProps = {
   lang: Lang;
@@ -54,6 +55,7 @@ export function ContentHeader({ lang, langSwitch, guidesCurrent = false, aboutCu
         <div className="content-header__actions">
           <nav aria-label="Navigation">
             <a href={home}>{de ? "Startseite" : "Home"}</a>
+            <OfferNavigation lang={lang} />
             {aboutLink}
             {guidesLink}
             {langLink}
@@ -78,6 +80,7 @@ export function ContentHeader({ lang, langSwitch, guidesCurrent = false, aboutCu
           <button className="menu-close" type="button" aria-label={de ? "Menü schliessen" : "Close menu"} onClick={() => setMenuOpen(false)}><X /></button>
           <nav>
             <a href={home} onClick={() => setMenuOpen(false)}>{de ? "Startseite" : "Home"}</a>
+            <OfferNavigation lang={lang} mobile onNavigate={() => setMenuOpen(false)} />
             {de ? (
               <Link to="/ueber-uns" onClick={() => setMenuOpen(false)}>Über uns</Link>
             ) : (

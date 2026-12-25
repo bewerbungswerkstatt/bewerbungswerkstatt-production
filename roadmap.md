@@ -1,3 +1,9 @@
+# Angebotsmenü – Vorschau
+
+- [x] Angebot mit Unterpunkten auf Startseite und Unterseiten in DE/EN gruppiert; Schulklassen nicht mehr als eigener Hauptpunkt.
+- [x] DE/EN auf Startseite und Über-uns-Seiten bei 320/402/1280 px geprüft: Angebotsgruppe, Schullink, Scrollmenü, keine Überbreite und Desktop-Tastaturbedienung; Build fehlerfrei.
+- [ ] Veröffentlichung wartet auf Freigabe und Vercel-Deployment.
+
 # Einheitliche Breadcrumbs – Vorschau
 
 - [x] Lokalisierte Navigationsspur auf allen Unterseitentypen; Ratgeberartikel über ihre Übersicht, andere Seiten direkt ab Startseite.
