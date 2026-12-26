@@ -8,7 +8,6 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 
 export function ContentPage({ page }: { page: SeoPage }) {
   const de = page.lang === "de";
-  const contact = de ? "/#kontakt" : "/en#contact";
   const related = pagesByLang(page.lang).filter((p) => p.path !== page.path);
   return (
     <main className="content-page">
@@ -20,7 +19,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
           <h1>{page.h1}</h1>
           <p className="hero-lead">{page.intro}</p>
           {page.introParagraphs?.map((paragraph) => <p className="hero-lead" key={paragraph}>{paragraph}</p>)}
-          {page.heroCta ? <a className="button button--primary" href={contact}>{page.heroCta} <ArrowRight /></a> : null}
+          {page.heroCta ? <Link className="button button--primary" to={de ? "/" : "/en"} hash={de ? "kontakt" : "contact"}>{page.heroCta} <ArrowRight /></Link> : null}
         </div>
       </section>
       <article className="content-body section-white">
@@ -54,7 +53,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
                   {s.sources.map((src) => (
                     <li key={src.href}>
                       {src.href.startsWith("/") ? (
-                        <a href={src.href}>{src.label}</a>
+                        <Link to={src.href}>{src.label}</Link>
                       ) : (
                         <a href={src.href} target="_blank" rel="noopener noreferrer">{src.label}</a>
                       )}
@@ -80,7 +79,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
             <p>{page.ctaText}</p>
             {page.ctaParagraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             {page.ctaLink ? <p>{page.ctaLink.before}<Link className="contextual-link" to={page.ctaLink.to}>{page.ctaLink.text}</Link>{page.ctaLink.after}</p> : null}
-            <a className="button button--primary" href={contact}>{page.ctaButton ?? (de ? "Kontakt aufnehmen" : "Get in touch")} <ArrowRight /></a>
+            <Link className="button button--primary" to={de ? "/" : "/en"} hash={de ? "kontakt" : "contact"}>{page.ctaButton ?? (de ? "Kontakt aufnehmen" : "Get in touch")} <ArrowRight /></Link>
           </aside>
           {page.furtherInformation ? (
             <section>
@@ -90,7 +89,7 @@ export function ContentPage({ page }: { page: SeoPage }) {
           ) : null}
           <nav className="content-related" aria-label={de ? "Weitere Themen" : "Related topics"}>
             <h2>{de ? "Weitere Themen" : "Related topics"}</h2>
-            <div>{related.map((p) => <a href={p.path} key={p.path}>{p.navLabel} <ArrowRight /></a>)}</div>
+            <div>{related.map((p) => <Link to={p.path} key={p.path}>{p.navLabel} <ArrowRight /></Link>)}</div>
           </nav>
         </div>
       </article>

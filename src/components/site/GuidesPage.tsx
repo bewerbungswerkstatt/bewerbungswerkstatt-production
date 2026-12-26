@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { SiteBreadcrumbs } from "@/components/site/SiteBreadcrumbs";
 import { ArrowRight } from "lucide-react";
 import type { Lang } from "@/lib/home-content";
@@ -24,9 +25,9 @@ export function GuidesPage({ lang }: { lang: Lang }) {
           {c.cards.map(({ page, category, title, text }) => (
             <article className="guide-card" key={page.path}>
               <p className="eyebrow">{category}</p>
-              <h2><a href={page.path}>{title}</a></h2>
+              <h2><Link to={page.path}>{title}</Link></h2>
               <p>{text}</p>
-              <a className="service-more" href={page.path} aria-label={`${de ? "Weiterlesen" : "Read more"}: ${title}`}>{de ? "Weiterlesen" : "Read more"}<ArrowRight aria-hidden="true" /></a>
+              <Link className="service-more" to={page.path} aria-label={`${de ? "Weiterlesen" : "Read more"}: ${title}`}>{de ? "Weiterlesen" : "Read more"}<ArrowRight aria-hidden="true" /></Link>
             </article>
           ))}
         </div>

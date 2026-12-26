@@ -103,7 +103,7 @@ function ServiceCard({ icon, title, children, delay = 0, href, more }: { icon: R
   return (
     <article ref={ref} className={`scroll-reveal reveal-delay-${delay} ${visible ? "scroll-reveal--visible" : ""}`}>
       <span className="service-icon">{icon}</span><h3>{title}</h3><p>{children}</p>
-      <a className="service-more" href={href}>{more} <ArrowRight /></a>
+      <Link className="service-more" to={href}>{more} <ArrowRight /></Link>
     </article>
   );
 }
@@ -149,9 +149,9 @@ function Header({ t }: { t: HomeContent }) {
         <BrandLogo dark />
         <nav aria-label={t.navLabel}>
           <OfferNavigation lang={t.switchText === "EN" ? "de" : "en"} />
-          {t.menu.map(([href, label]) => <a href={href} key={href}>{label}</a>)}
+          {t.menu.map(([href, label]) => (href.startsWith("#") ? <a href={href} key={href}>{label}</a> : <Link to={href} key={href}>{label}</Link>))}
           <Link to={t.switchText === "EN" ? "/ratgeber" : "/en/guide"}>{t.switchText === "EN" ? "Ratgeber" : "Guides"}</Link>
-          <a href={t.switchHref} className="lang-switch language-link" aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()}><Globe aria-hidden="true" />{t.switchText}</a>
+          <Link to={t.switchHref} className="lang-switch language-link" aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()}><Globe aria-hidden="true" />{t.switchText}</Link>
         </nav>
         <a className="button button--primary hero-header__cta" href={contactHref}>{t.cta}</a>
         <button
@@ -171,9 +171,9 @@ function Header({ t }: { t: HomeContent }) {
           <button className="menu-close" type="button" aria-label={t.menuClose} onClick={() => setMenuOpen(false)}><X /></button>
           <nav>
             <OfferNavigation lang={t.switchText === "EN" ? "de" : "en"} mobile onNavigate={() => setMenuOpen(false)} />
-            {t.menu.map(([href, label]) => <a href={href} key={href} onClick={() => setMenuOpen(false)}>{label}</a>)}
+            {t.menu.map(([href, label]) => (href.startsWith("#") ? <a href={href} key={href} onClick={() => setMenuOpen(false)}>{label}</a> : <Link to={href} key={href} onClick={() => setMenuOpen(false)}>{label}</Link>))}
             <Link to={t.switchText === "EN" ? "/ratgeber" : "/en/guide"} onClick={() => setMenuOpen(false)}>{t.switchText === "EN" ? "Ratgeber" : "Guides"}</Link>
-            <a className="language-link" href={t.switchHref} aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()}><Globe aria-hidden="true" />{t.switchText}</a>
+            <Link className="language-link" to={t.switchHref} aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()}><Globe aria-hidden="true" />{t.switchText}</Link>
           </nav>
           <a className="button button--primary button--wide" href={contactHref} onClick={() => setMenuOpen(false)}>{t.cta}</a>
         </aside>
@@ -182,9 +182,9 @@ function Header({ t }: { t: HomeContent }) {
         <BrandLogo />
         <nav className="sticky-header__nav" aria-label={t.navLabel}>
           <OfferNavigation lang={t.switchText === "EN" ? "de" : "en"} tabIndex={scrolled ? 0 : -1} />
-          {t.menu.map(([href, label]) => <a href={href} key={href} tabIndex={scrolled ? 0 : -1}>{label}</a>)}
+          {t.menu.map(([href, label]) => (href.startsWith("#") ? <a href={href} key={href} tabIndex={scrolled ? 0 : -1}>{label}</a> : <Link to={href} key={href} tabIndex={scrolled ? 0 : -1}>{label}</Link>))}
           <Link to={t.switchText === "EN" ? "/ratgeber" : "/en/guide"} tabIndex={scrolled ? 0 : -1}>{t.switchText === "EN" ? "Ratgeber" : "Guides"}</Link>
-          <a href={t.switchHref} className="lang-switch language-link" aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()} tabIndex={scrolled ? 0 : -1}><Globe aria-hidden="true" />{t.switchText}</a>
+          <Link to={t.switchHref} className="lang-switch language-link" aria-label={t.switchLabel} hrefLang={t.switchText.toLowerCase()} tabIndex={scrolled ? 0 : -1}><Globe aria-hidden="true" />{t.switchText}</Link>
         </nav>
         <div className="sticky-header__actions">
           <a className="button button--primary" href={contactHref}>{t.cta}</a>
@@ -362,7 +362,7 @@ export function HomePage({ lang, market }: { lang: Lang; market: LabourMarketDat
         <div className="container container--narrow">
           <SectionHeading subline={t.servicesSub}>{t.servicesTitle}</SectionHeading>
           <div className="audience-grid">
-            {t.audiences.map((audience, index) => <RevealBlock className="audience-card" delay={index} key={audience.title}><span className="service-icon">{index === 0 ? <ClipboardCheck /> : <GraduationCap />}</span><h3>{audience.title}</h3><p>{audience.text}</p><a className="service-more" href={audience.href}>{audience.link} <ArrowRight /></a></RevealBlock>)}
+            {t.audiences.map((audience, index) => <RevealBlock className="audience-card" delay={index} key={audience.title}><span className="service-icon">{index === 0 ? <ClipboardCheck /> : <GraduationCap />}</span><h3>{audience.title}</h3><p>{audience.text}</p><Link className="service-more" to={audience.href}>{audience.link} <ArrowRight /></Link></RevealBlock>)}
           </div>
           <div className="service-grid">
             {t.services.map(([title, text, href], i) => <ServiceCard icon={serviceIcons[i]} title={title} delay={i % 2} href={href} more={t.more} key={title}>{text}</ServiceCard>)}

@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { SiteBreadcrumbs } from "@/components/site/SiteBreadcrumbs";
 import { ArrowRight } from "lucide-react";
 import type { Lang } from "@/lib/home-content";
@@ -8,7 +9,6 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 export function AboutPage({ lang }: { lang: Lang }) {
   const de = lang === "de";
   const c = aboutContent[lang];
-  const contact = de ? "/#kontakt" : "/en#contact";
 
   return (
     <main className="content-page about-page">
@@ -63,7 +63,7 @@ export function AboutPage({ lang }: { lang: Lang }) {
           <aside className="content-cta">
             <h2>{c.ctaTitle}</h2>
             <p>{c.ctaText}</p>
-            <a className="button button--primary" href={contact}>{c.ctaButton} <ArrowRight /></a>
+            <Link className="button button--primary" to={de ? "/" : "/en"} hash={de ? "kontakt" : "contact"}>{c.ctaButton} <ArrowRight /></Link>
           </aside>
         </div>
       </article>

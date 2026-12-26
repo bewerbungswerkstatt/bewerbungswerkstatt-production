@@ -15,7 +15,6 @@ type ContentHeaderProps = {
 export function ContentHeader({ lang, langSwitch, guidesCurrent = false, aboutCurrent = false }: ContentHeaderProps) {
   const de = lang === "de";
   const home = de ? "/" : "/en";
-  const contact = de ? "/#kontakt" : "/en#contact";
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -42,25 +41,25 @@ export function ContentHeader({ lang, langSwitch, guidesCurrent = false, aboutCu
     <Link to="/en/guide" {...(guidesCurrent ? { "aria-current": "page" as const } : {})}>Guides</Link>
   );
   const langLink = langSwitch ? (
-    <a href={langSwitch} hrefLang={de ? "en" : "de"} aria-label={de ? "English version" : "Deutsche Version"} className="lang-switch language-link">
+    <Link to={langSwitch} hrefLang={de ? "en" : "de"} aria-label={de ? "English version" : "Deutsche Version"} className="lang-switch language-link">
       <Globe aria-hidden="true" />{de ? "EN" : "DE"}
-    </a>
+    </Link>
   ) : null;
 
   return (
     <>
       <div className="content-header-bar">
       <header className="content-header">
-        <a href={home} aria-label="Bewerbungswerkstatt"><img className="brand-logo" src="/images/logo_darkmode.png" alt="Bewerbungswerkstatt" /></a>
+        <Link to={home} aria-label="Bewerbungswerkstatt"><img className="brand-logo" src="/images/logo_darkmode.png" alt="Bewerbungswerkstatt" /></Link>
         <div className="content-header__actions">
           <nav aria-label="Navigation">
-            <a href={home}>{de ? "Startseite" : "Home"}</a>
+            <Link to={home}>{de ? "Startseite" : "Home"}</Link>
             <OfferNavigation lang={lang} />
             {aboutLink}
             {guidesLink}
             {langLink}
           </nav>
-          <a className="button button--primary" href={contact}>{de ? "Kontakt aufnehmen" : "Get in touch"}</a>
+          <Link className="button button--primary" to={de ? "/" : "/en"} hash={de ? "kontakt" : "contact"}>{de ? "Kontakt aufnehmen" : "Get in touch"}</Link>
           <button
             className="menu-toggle"
             type="button"
@@ -79,7 +78,7 @@ export function ContentHeader({ lang, langSwitch, guidesCurrent = false, aboutCu
         <aside className="mobile-menu" id="mobile-menu" aria-label={de ? "Mobile Navigation" : "Mobile navigation"}>
           <button className="menu-close" type="button" aria-label={de ? "Menü schliessen" : "Close menu"} onClick={() => setMenuOpen(false)}><X /></button>
           <nav>
-            <a href={home} onClick={() => setMenuOpen(false)}>{de ? "Startseite" : "Home"}</a>
+            <Link to={home} onClick={() => setMenuOpen(false)}>{de ? "Startseite" : "Home"}</Link>
             <OfferNavigation lang={lang} mobile onNavigate={() => setMenuOpen(false)} />
             {de ? (
               <Link to="/ueber-uns" onClick={() => setMenuOpen(false)}>Über uns</Link>
@@ -92,12 +91,12 @@ export function ContentHeader({ lang, langSwitch, guidesCurrent = false, aboutCu
               <Link to="/en/guide" onClick={() => setMenuOpen(false)}>Guides</Link>
             )}
             {langSwitch ? (
-              <a className="language-link" href={langSwitch} hrefLang={de ? "en" : "de"} aria-label={de ? "English version" : "Deutsche Version"} onClick={() => setMenuOpen(false)}>
+              <Link className="language-link" to={langSwitch} hrefLang={de ? "en" : "de"} aria-label={de ? "English version" : "Deutsche Version"} onClick={() => setMenuOpen(false)}>
                 <Globe aria-hidden="true" />{de ? "EN" : "DE"}
-              </a>
+              </Link>
             ) : null}
           </nav>
-          <a className="button button--primary button--wide" href={contact} onClick={() => setMenuOpen(false)}>{de ? "Kontakt aufnehmen" : "Get in touch"}</a>
+          <Link className="button button--primary button--wide" to={de ? "/" : "/en"} hash={de ? "kontakt" : "contact"} onClick={() => setMenuOpen(false)}>{de ? "Kontakt aufnehmen" : "Get in touch"}</Link>
         </aside>
       </div>
     </>

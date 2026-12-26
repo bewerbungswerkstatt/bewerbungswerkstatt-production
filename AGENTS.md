@@ -38,3 +38,4 @@
 - Render the German school training offer using the shared service page template with optional contact CTA labels and no invented English alternate; this preserves existing pages and metadata.
 - Keep the fixed bilingual CV-review offer in cv-check-content.ts and register it in seoPages; optional introduction, FAQ and CTA paragraphs preserve approved copy without changing older pages. Prices and durations come from verified-facts.ts.
 - Keep the approved DE/EN revisions of the CV-mistakes, reference-letter, general-application and Germany/Austria guides in guide-revisions-content.ts; register them in seoPages so existing URLs and reciprocal metadata stay intact.
+- Use TanStack `Link` for internal pages with instant scroll restoration; keep native section/external anchors so Back restores reading positions.

@@ -1,3 +1,9 @@
+# Zurücknavigation – Vorschau
+
+- [x] Interne Seitenlinks vereinheitlicht und sofortige Wiederherstellung der Scrollposition aktiviert.
+- [x] Rückkehr aus Vergleich, CV-Check und Ratgeber, Vorwärtsnavigation und Kontaktanker DE/EN bei 402/1280 px geprüft; 37 bestehende Tests bestanden.
+- [ ] Veröffentlichung wartet auf Vercel-Deployment.
+
 # Angebotsmenü – Vorschau
 
 - [x] Angebot mit Unterpunkten auf Startseite und Unterseiten in DE/EN gruppiert; Schulklassen nicht mehr als eigener Hauptpunkt.

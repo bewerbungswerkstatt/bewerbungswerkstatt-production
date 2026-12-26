@@ -20,7 +20,6 @@ export function LabourMarketPage({ lang, market }: { lang: Lang; market: LabourM
   const de = lang === "de";
   const period = formatPeriod(market.period, lang);
   const sector = formatItSector(market.itSectorCode, lang);
-  const contact = de ? "/#kontakt" : "/en#contact";
   const sourceLabel = de
     ? `SECO, Die Lage auf dem Arbeitsmarkt, ${period} – Tabellen 1, 11, 12, 18 und 24`
     : `SECO, Die Lage auf dem Arbeitsmarkt, ${period} – tables 1, 11, 12, 18 and 24 (German)`;
@@ -187,7 +186,7 @@ export function LabourMarketPage({ lang, market }: { lang: Lang; market: LabourM
           <aside className="content-cta">
             <h2>{de ? "Ihre Bewerbung soll zum Schweizer Arbeitsmarkt passen?" : "Want your application to fit the Swiss job market?"}</h2>
             <p>{de ? "Wir überarbeiten Lebenslauf und Motivationsschreiben persönlich – auf Ihre Zielbranche und Wunschstelle zugeschnitten." : "We personally revise your CV and cover letter, tailored to your target industry and desired role."}</p>
-            <a className="button button--primary" href={contact}>{de ? "Kontakt aufnehmen" : "Get in touch"}<ArrowRight /></a>
+            <Link className="button button--primary" to={de ? "/" : "/en"} hash={de ? "kontakt" : "contact"}>{de ? "Kontakt aufnehmen" : "Get in touch"}<ArrowRight /></Link>
           </aside>
           <footer className="lm-sources">
             <p>{de
