@@ -60,16 +60,12 @@ export const seoPages = {
     description: `Lebenslauf für die Schweiz schreiben lassen: persönliche CV-Beratung, klare Struktur und authentische Texte. CV-Analyse CHF ${consultationPrices.analysis} inkl. MWST, online.`,
     eyebrow: "CV-Beratung Schweiz",
     h1: "Lebenslauf schreiben lassen – ein CV, der in der Schweiz überzeugt",
-    intro: "Sie möchten Ihren Lebenslauf professionell erstellen oder überarbeiten lassen?",
-    introParagraphs: [
-      "Als erfahrene Bewerbungscoaches unterstützen wir Sie dabei, Ihre beruflichen Erfahrungen und fachlichen Stärken verständlich darzustellen. Dabei berücksichtigen wir die Schweizer Bewerbungsstandards, die Anforderungen Ihrer Wunschstelle und die technische Lesbarkeit Ihres Lebenslaufs.",
-      "Individuell gestaltet, persönlich formuliert und auf den Schweizer Arbeitsmarkt ausgerichtet.",
-    ],
+    intro: "Wir erstellen oder überarbeiten Ihren Lebenslauf individuell – professionell gestaltet, gut lesbar und auf den Schweizer Arbeitsmarkt ausgerichtet.",
     sections: [
       {
         heading: "Was ein guter Schweizer Lebenslauf braucht",
         links: [{"before": "Hinweise zur technischen Lesbarkeit finden Sie im ", "text": "Ratgeber zu ATS und KI im Bewerbungsprozess", "to": "/ratgeber/ats-lebenslauf-schweiz", "after": "."}, {"before": "Welche Unterlagen dazugehören, zeigt unser ", "text": "Ratgeber zum Bewerben in der Schweiz", "to": "/ratgeber/bewerben-in-der-schweiz", "after": "."}, {"before": "Die häufigsten Schwachstellen zeigt unser Ratgeber zu den ", "text": "7 typischen Fehlern im Schweizer Lebenslauf", "to": "/ratgeber/lebenslauf-fehler-schweiz", "after": "."}],
-        paragraphs: ["Ein Schweizer CV ist übersichtlich, vollständig und auf die Zielstelle ausgerichtet. Fliesstext wird selten gelesen – entscheidend sind klare Abschnitte und prägnante Stichworte."],
+        paragraphs: ["Als erfahrene Bewerbungscoaches achten wir neben der Gestaltung und den Schweizer Bewerbungsstandards auch auf die technische Lesbarkeit Ihres Lebenslaufs und die Anforderungen Ihrer Wunschstelle.", "Ein Schweizer CV ist übersichtlich, vollständig und auf die Zielstelle ausgerichtet. Fliesstext wird selten gelesen – entscheidend sind klare Abschnitte und prägnante Stichworte."],
         list: [
           "Eine «Das bringe ich mit»-Übersicht mit Ihren wichtigsten Stärken",
           "Lückenlose, umgekehrt chronologische Berufserfahrung",
@@ -104,7 +100,7 @@ export const seoPages = {
     description: "Motivationsschreiben für die Schweiz schreiben lassen: auf Ihre Wunschstelle zugeschnitten, ohne Floskeln und persönlich formuliert. Beratung auf DE und EN.",
     eyebrow: "Motivationsschreiben",
     h1: "Motivationsschreiben schreiben lassen – zugeschnitten auf Ihre Wunschstelle",
-    intro: "«Hiermit bewerbe ich mich…» – so beginnen unzählige Bewerbungen. Wir zeigen Ihnen, wie ein Motivationsschreiben aussieht, das aus der Masse heraussticht: direkt, konkret und in Ihrer eigenen Stimme.",
+    intro: "Wir schreiben Ihr Motivationsschreiben persönlich und individuell – abgestimmt auf Ihre Erfahrungen, das Unternehmen und die gewünschte Stelle.",
     sections: [
       {
         heading: "Typische Fehler, die wir vermeiden",
@@ -112,7 +108,7 @@ export const seoPages = {
           { before: "Weitere sprachliche Unterschiede erklärt der ", text: "Ratgeber für Bewerbungen aus Deutschland und Österreich", to: "/ratgeber/bewerben-in-der-schweiz-aus-deutschland", after: "." },
           { before: "Ausführliche Tipps zu Einstieg, Struktur und typischen Fehlern lesen Sie im ", text: "Ratgeber zum Motivationsschreiben in der Schweiz", to: "/ratgeber/motivationsschreiben-schweiz", after: "." },
         ],
-        paragraphs: ["Viele Motivationsschreiben scheitern nicht am Inhalt, sondern an austauschbaren Formulierungen."],
+        paragraphs: ["«Hiermit bewerbe ich mich…» – so beginnen unzählige Bewerbungen. Wir formulieren Ihr Motivationsschreiben direkt, konkret und in Ihrer eigenen Stimme.", "Viele Motivationsschreiben scheitern nicht am Inhalt, sondern an austauschbaren Formulierungen."],
         list: [
           "«Sehr geehrte Damen und Herren» statt einer namentlichen Anrede",
           "Leere Floskeln wie «teamfähig, motiviert und belastbar» ohne Nachweis",
@@ -142,16 +138,12 @@ export const seoPages = {
     description: "Komplette Bewerbung schreiben lassen: Lebenslauf und Motivationsschreiben neu erstellt oder überarbeitet, von Bewerbungscoaches aus der Deutschschweiz.",
     eyebrow: "Bewerbungsservice",
     h1: "Bewerbung schreiben lassen – Ihr komplettes Dossier vom Bewerbungscoach",
-    intro: "Sie möchten Ihre Bewerbung professionell schreiben lassen und dabei die Schweizer Bewerbungsstandards berücksichtigen?",
-    introParagraphs: [
-      "Bei der Bewerbungswerkstatt unterstützen wir Sie persönlich bei der Erstellung und Optimierung Ihres gesamten Bewerbungsdossiers. Wir analysieren Ihren beruflichen Werdegang, die Stellenausschreibung und das Unternehmen, damit Ihre Bewerbungsunterlagen individuell auf Ihre Wunschstelle zugeschnitten sind.",
-      "Persönlich geschrieben, nach dem Vier-Augen-Prinzip geprüft und ohne austauschbare KI-Texte.",
-    ],
+    intro: "Wir erstellen und optimieren Ihr komplettes Bewerbungsdossier nach Schweizer Bewerbungsstandards – persönlich formuliert und auf Ihre Wunschstelle abgestimmt.",
     sections: [
       {
         heading: "Was Ihr Dossier umfasst",
         links: [{"before": "Wie Sie die Beilagen einordnen, erklärt unser ", "text": "Ratgeber zu Arbeitszeugnissen in der Schweiz", "to": "/ratgeber/arbeitszeugnis-schweiz", "after": "."}],
-        paragraphs: ["Ein Schweizer Bewerbungsdossier ist mehr als ein CV. Wir sorgen dafür, dass alle Teile zusammenpassen und eine klare Geschichte erzählen."],
+        paragraphs: ["Wir analysieren Ihren beruflichen Werdegang, die Stellenausschreibung und das Unternehmen, damit Ihre Bewerbungsunterlagen individuell auf Ihre Wunschstelle zugeschnitten sind. Persönlich geschrieben und ohne austauschbare KI-Texte.", "Ein Schweizer Bewerbungsdossier ist mehr als ein CV. Wir sorgen dafür, dass alle Teile zusammenpassen und eine klare Geschichte erzählen."],
         list: ["Lebenslauf mit klarer Struktur und Kernkompetenzen", "Auf die Stelle zugeschnittenes Motivationsschreiben", "Hinweise zur Zusammenstellung von Arbeitszeugnissen und Diplomen", "Laufende Anpassungen und Feedback für weitere Bewerbungen"],
       },
       {
@@ -177,12 +169,12 @@ export const seoPages = {
     description: `Swiss CV writing and review by local consultants: clear structure and a personal profile for Swiss jobs. Online CV analysis CHF ${consultationPrices.analysis} including VAT.`,
     eyebrow: "CV consulting in Switzerland",
     h1: "Swiss CV writing – a CV that works in the Swiss job market",
-    intro: "Recruiters decide within seconds whether to keep reading your CV. We review your CV personally, sharpen its structure and key messages, and adapt it to the Swiss CV format – authentic rather than generic. In English or German.",
+    intro: "We create and optimise your CV with a professional design, clear structure and content tailored to the Swiss job market.",
     sections: [
       {
         heading: "What a Swiss CV needs",
         links: [{"before": "For guidance on technical readability, see our ", "text": "guide to ATS and AI in Swiss job applications", "to": "/en/guide/ats-cv-switzerland", "after": "."}, {"before": "For the complete set of documents, read our ", "text": "guide to applying for jobs in Switzerland", "to": "/en/guide/applying-for-jobs-in-switzerland", "after": "."}, {"before": "Avoid the ", "text": "7 common CV mistakes in Switzerland", "to": "/en/guide/cv-mistakes-switzerland", "after": " with our practical checklist."}],
-        paragraphs: ["A Swiss CV is clear, complete and focused on the target role. Long paragraphs are rarely read – clear sections and concise bullet points are what count."],
+        paragraphs: ["As experienced application coaches, we consider technical readability and the requirements of your target position alongside design and Swiss application standards. We create and optimise CVs in English or German.", "A Swiss CV is clear, complete and focused on the target role. Long paragraphs are rarely read – clear sections and concise bullet points are what count."],
         list: ["A “what I bring” summary of your key strengths", "Complete work experience in reverse chronological order", "Education, further training and language skills with levels", "A professional photo facing towards the text", "Your residence or work permit status, if you are moving from abroad"],
       },
       {
@@ -210,7 +202,7 @@ export const seoPages = {
     description: "Cover letters for jobs in Switzerland, tailored to each role and written in a human voice – in English or German, following Swiss conventions.",
     eyebrow: "Cover letters",
     h1: "Cover letters for Switzerland – tailored to the role you want",
-    intro: "Countless applications open with “I hereby apply…”. We show you what a cover letter that stands out looks like: direct, specific and in your own voice.",
+    intro: "We write personalised cover letters tailored to your experience, the company and the position you are applying for.",
     sections: [
       {
         heading: "Common mistakes we avoid",
@@ -218,7 +210,7 @@ export const seoPages = {
           { before: "Our ", text: "guide to applying from abroad", to: "/en/guide/applying-to-switzerland-from-abroad", after: " explains further Swiss conventions." },
           { before: "For practical advice on introductions, structure and common mistakes, read our ", text: "guide to cover letters in Switzerland", to: "/en/guide/cover-letter-switzerland", after: "." },
         ],
-        paragraphs: ["Many cover letters fail not because of their content, but because of interchangeable phrases."],
+        paragraphs: ["Countless applications open with “I hereby apply…”. We write your cover letter in a direct, specific way and in your own voice.", "Many cover letters fail not because of their content, but because of interchangeable phrases."],
         list: ["“Dear Sir or Madam” instead of addressing the contact person by name", "Clichés like “team player, motivated and resilient” without proof", "No link to the requirements in the job ad", "Ignoring Swiss conventions when writing in German, such as “Freundliche Grüsse” without a comma"],
       },
       {
@@ -239,12 +231,12 @@ export const seoPages = {
     description: "Have your complete Swiss job application written or revised: CV and cover letter by application coaches based in German-speaking Switzerland.",
     eyebrow: "Application service",
     h1: "Job applications for Switzerland – your complete dossier",
-    intro: "Want to renew your application documents from scratch? We revise or create your entire dossier – CV and cover letter – and choose every word carefully.",
+    intro: "We prepare your complete application dossier according to Swiss application standards – individually written and tailored to your target position.",
     sections: [
       {
         heading: "What your dossier includes",
         links: [{"before": "Our ", "text": "guide to Swiss reference letters", "to": "/en/guide/swiss-reference-letter", "after": " explains how to understand these documents."}],
-        paragraphs: ["A Swiss application dossier is more than a CV. We make sure all parts fit together and tell a clear story."],
+        paragraphs: ["We analyse your career history, the job advertisement and the company to tailor your application documents to your target position. Personally written, without interchangeable AI texts.", "A Swiss application dossier is more than a CV. We make sure all parts fit together and tell a clear story."],
         list: ["A CV with a clear structure and core competencies", "A cover letter tailored to the role", "Advice on compiling references (Arbeitszeugnisse) and diplomas", "Ongoing adjustments and feedback for further applications"],
       },
       {
@@ -910,7 +902,7 @@ export const seoPages = {
     description: "Bewerbungstraining für Oberstufenklassen: Lebenslauf, Motivationsschreiben und eigene Stärken für die Lehrstellensuche – individuell auf Ihre Klasse abgestimmt.",
     eyebrow: "Für Schulen und Oberstufenklassen",
     h1: "Bewerbungstraining für Schulklassen",
-    intro: "Der Einstieg in die Berufswelt beginnt oft mit der ersten Bewerbung. Als Bewerbungscoach unterstütze ich Schüler dabei, ihre Bewerbungsunterlagen zu erstellen, ihre Stärken zu erkennen und sich auf die Lehrstellensuche vorzubereiten. Mit praktischen Tipps, persönlicher Unterstützung und Erfahrungen aus der Bewerbungsberatung.",
+    intro: "Als Bewerbungscoach unterstütze ich Oberstufenklassen bei Lehrstellen- und Schnupperbewerbungen – mit theoretischen Grundlagen und praxisnaher Begleitung.",
     heroCta: "Bewerbungstraining anfragen",
     ctaButton: "Jetzt unverbindlich anfragen",
     sections: [

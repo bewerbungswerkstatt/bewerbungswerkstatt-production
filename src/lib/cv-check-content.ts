@@ -11,17 +11,13 @@ export const cvCheckDe: SeoPage = {
   "description": "Sie möchten Ihren Lebenslauf professionell prüfen lassen? Persönlicher CV-Check in der Schweiz mit konkretem Feedback und individueller Beratung.",
   "eyebrow": "Persönlicher CV-Check Schweiz",
   "h1": "Lebenslauf prüfen lassen – Persönlicher CV-Check in der Schweiz",
-  "intro": "Sie haben bereits einen Lebenslauf, sind sich aber unsicher, ob Ihre Erfahrungen und Stärken darin ausreichend zur Geltung kommen?",
-  "introParagraphs": [
-    "Oft ist die Grundlage bereits vorhanden. Trotzdem kann es schwierig sein, den eigenen beruflichen Werdegang aus einer neutralen Perspektive zu beurteilen.",
-    "Bei der Bewerbungswerkstatt prüfen wir Ihren Lebenslauf persönlich und zeigen Ihnen, wo Verbesserungen sinnvoll sind.",
-    "Individuell, ehrlich und auf den Schweizer Arbeitsmarkt ausgerichtet."
-  ],
+  "intro": "Wir prüfen Ihren bestehenden Lebenslauf persönlich und zeigen Ihnen konkrete Verbesserungsmöglichkeiten – ohne Verpflichtung zur anschliessenden Überarbeitung.",
   "heroCta": "Jetzt unverbindlich Kontakt aufnehmen",
   "sections": [
     {
       "heading": "Was wird bei einem professionellen CV-Check geprüft?",
       "paragraphs": [
+        "Eine objektive Sicht von aussen hilft dabei, den eigenen beruflichen Werdegang einzuschätzen. Sie erhalten ehrliches Feedback, ausgerichtet auf den Schweizer Arbeitsmarkt.",
         "Ein Lebenslauf sollte nicht nur optisch ansprechend sein. Er muss vor allem verständlich zeigen, welche Erfahrungen Sie mitbringen und weshalb Ihr Profil zur gewünschten Stelle passt.",
         "Bei unserer persönlichen CV-Analyse achten wir insbesondere auf folgende Bereiche:"
       ],
@@ -237,17 +233,13 @@ export const cvCheckEn: SeoPage = {
   "description": "Have your CV professionally reviewed for the Swiss job market. Personal feedback, expert advice and an online consultation, with optional CV optimisation.",
   "eyebrow": "Personal CV review Switzerland",
   "h1": "Professional CV Review in Switzerland – Personal Feedback & Expert Advice",
-  "intro": "Do you already have a CV but feel unsure whether it effectively highlights your professional experience and strengths?",
-  "introParagraphs": [
-    "Often, the foundation is already there. However, assessing your own career history from an objective perspective can be challenging.",
-    "At Bewerbungswerkstatt, we personally review your CV and identify areas where improvements could make a difference.",
-    "Personalised, honest and tailored to the Swiss job market."
-  ],
+  "intro": "We personally review your existing CV and identify areas for improvement, without any obligation to book further editing.",
   "heroCta": "Get in touch for a free initial consultation",
   "sections": [
     {
       "heading": "What Do We Look at During a Professional CV Review?",
       "paragraphs": [
+        "An objective outside perspective can help you assess your own career history. You receive honest feedback tailored to the Swiss job market.",
         "A CV should not only look professional. Above all, it should clearly communicate your experience, qualifications and suitability for the position you are applying for.",
         "During our personal CV review, we focus on the following areas:"
       ],

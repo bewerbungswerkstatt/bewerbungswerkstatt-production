@@ -18,6 +18,7 @@ export function AboutPage({ lang }: { lang: Lang }) {
           <SiteBreadcrumbs lang={lang} path={de ? "/ueber-uns" : "/en/about-us"} label={de ? "Über uns" : "About us"} />
           <p className="eyebrow">{c.eyebrow}</p>
           <h1>{c.h1}</h1>
+          <p className="hero-lead">{c.intro}</p>
         </div>
       </section>
       <article className="content-body section-white">

@@ -1,3 +1,11 @@
+# Einheitliche Untertitel – Vorschau
+
+- [x] Freigegebene DE/EN-Untertitel einsetzen und wichtige Details als eigene Absätze im Inhaltsbereich erhalten.
+- [x] Objektive Aussenperspektive und ehrliches Feedback beim CV-Check erhalten; Dossiertexte vereinheitlichen und unzutreffendes Vier-Augen-Prinzip auch auf Über uns entfernen.
+- [x] Entstehungsgeschichte unterhalb der Über-uns-Einleitung behalten.
+- [x] Alle elf Seiten bei 402/1280 px geprüft: Untertitel, erhaltene Details und keine Überbreite; 37 Tests und Build fehlerfrei.
+- [ ] Veröffentlichung wartet auf Freigabe und Vercel-Deployment.
+
 # Zurücknavigation – Vorschau
 
 - [x] Interne Seitenlinks vereinheitlicht und sofortige Wiederherstellung der Scrollposition aktiviert.

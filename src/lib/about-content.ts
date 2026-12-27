@@ -8,6 +8,7 @@ const SITE = "https://www.bewerbungswerkstatt.ch";
 export type AboutContent = {
   eyebrow: string;
   h1: string;
+  intro: string;
   introTitle: string;
   introParagraphs: string[];
   peopleTitle: string;
@@ -27,9 +28,9 @@ export const aboutContent: Record<Lang, AboutContent> = {
   de: {
     eyebrow: "Über uns",
     h1: "Die Menschen hinter der Bewerbungswerkstatt",
+    intro: "Wir kennen die Herausforderungen der Stellensuche aus eigener Erfahrung. Deshalb schreiben wir Bewerbungen persönlich, individuell und mit einem Blick für Ihre tatsächlichen Stärken.",
     introTitle: "Persönlich statt standardisiert.",
     introParagraphs: [
-      "Wir wissen aus eigener Erfahrung, wie frustrierend die Stellensuche sein kann. Gerade deshalb ist es uns wichtig, dass eine Bewerbung nicht einfach gut aussieht, sondern die tatsächlichen Erfahrungen und Stärken eines Menschen sichtbar macht.",
       "Die Bewerbungswerkstatt entstand aus unserer Freude am Schreiben von Bewerbungen. Was mit der Unterstützung von Freunden und Bekannten begann, entwickelte sich durch persönliche Weiterempfehlungen zu unserem heutigen Angebot.",
     ],
     peopleTitle: "Wer wir sind",
@@ -52,7 +53,6 @@ export const aboutContent: Record<Lang, AboutContent> = {
       { title: "Wir hören zuerst zu.", text: "Jede Zusammenarbeit beginnt mit einem persönlichen Gespräch. Wir möchten verstehen, wer Sie sind, was Sie können und welche beruflichen Ziele Sie verfolgen." },
       { title: "Wir beschäftigen uns mit Ihrer Wunschstelle.", text: "Wir analysieren die Stellenausschreibung und das Unternehmen, damit Ihre Bewerbung nicht nur zu Ihnen, sondern auch zur angestrebten Position passt." },
       { title: "Wir schreiben selbst.", text: "Unsere Bewerbungstexte lassen wir nicht von KI generieren. Wir legen Wert auf persönliche Formulierungen, authentische Inhalte und die Schweizer Bewerbungsstandards – von einer klaren Gestaltung bis zur korrekten Schweizer Rechtschreibung." },
-      { title: "Wir arbeiten nach dem Vier-Augen-Prinzip.", text: "Wir besprechen Bewerbungsunterlagen gemeinsam und lesen sie gegenseitig gegen. Unterschiedliche Perspektiven helfen uns, wichtige Details zu erkennen." },
     ],
     goalTitle: "Unser Ziel",
     goalParagraphs: [
@@ -68,9 +68,9 @@ export const aboutContent: Record<Lang, AboutContent> = {
   en: {
     eyebrow: "About us",
     h1: "The people behind Bewerbungswerkstatt",
+    intro: "We know the challenges of job searching first-hand. That's why we write personal, individual applications that reflect your actual strengths.",
     introTitle: "Personal rather than standardised.",
     introParagraphs: [
-      "We know from our own experience how frustrating looking for a job can be. That is why we believe an application should do more than simply look good: it should make a person's actual experience and strengths visible.",
       "Bewerbungswerkstatt grew out of our enjoyment of writing job applications. What began with supporting friends and acquaintances developed through personal recommendations into the service we offer today.",
     ],
     peopleTitle: "Who we are",
@@ -93,7 +93,6 @@ export const aboutContent: Record<Lang, AboutContent> = {
       { title: "We listen first.", text: "Every collaboration begins with a personal conversation. We want to understand who you are, what you can do and which professional goals you are pursuing." },
       { title: "We take a close look at your desired role.", text: "We analyse the job advertisement and the company so that your application suits both you and the position you are aiming for." },
       { title: "We write everything ourselves.", text: "We do not use AI to generate our application texts. We value personal wording, authentic content and Swiss application standards – from a clear layout to correct Swiss German spelling conventions." },
-      { title: "We use a four-eyes review process.", text: "We discuss application documents together and proofread each other's work. Different perspectives help us identify important details." },
     ],
     goalTitle: "Our goal",
     goalParagraphs: [
